@@ -70,7 +70,7 @@ export async function sauvegarde(): Promise<HTMLElement> {
       } catch {
         return dire('Ce fichier n’est pas du JSON lisible.', 'erreur')
       }
-      const problemes = validerSauvegarde(donnees)
+      const problemes = validerSauvegarde(donnees, themes.map((t) => t.id))
       if (problemes.length) {
         message.replaceChildren(h('p', { class: 'verdict faux' }, 'Fichier refusé :'), h('ul', {}, problemes.map((p) => h('li', {}, p))))
         return
@@ -78,10 +78,16 @@ export async function sauvegarde(): Promise<HTMLElement> {
       const s = donnees as Sauvegarde
       message.replaceChildren()
       const appliquer = async (mode: 'fusion' | 'remplacement') => {
-        const local = await toutLire()
-        await toutRemplacer(mode === 'fusion' ? fusionner(local, s) : s)
-        definirMotsPerso(await lireMotsPerso())
         zoneImport.replaceChildren()
+        try {
+          const local = await toutLire()
+          await toutRemplacer(mode === 'fusion' ? fusionner(local, s) : s)
+          definirMotsPerso(await lireMotsPerso())
+        } catch (e) {
+          // La transaction est annulée en bloc : la progression locale reste intacte.
+          console.error(e)
+          return dire('L’import a échoué, ta progression n’a pas été modifiée.', 'erreur')
+        }
         dire(mode === 'fusion' ? 'Sauvegarde fusionnée avec ta progression.' : 'Progression remplacée par la sauvegarde.')
       }
       zoneImport.replaceChildren(

@@ -163,14 +163,23 @@ export async function reviser(): Promise<HTMLElement> {
           deja = true
           document.removeEventListener('keydown', raccourcis)
           const nouvelle = noter(m.id, etat, note, maintenant)
+          try {
+            await enregistrerReponse(nouvelle, {
+              idMot: m.id,
+              date: maintenant.toISOString(),
+              mode: exercice.mode,
+              note,
+              ...(r.saisie !== undefined ? { saisie: r.saisie } : {}),
+            })
+          } catch (e) {
+            // Stockage plein ou bloqué (navigation privée) : on le dit au lieu de rester figé.
+            console.error(e)
+            notation.replaceChildren(
+              h('p', { class: 'verdict faux' }, 'Impossible d’enregistrer la réponse dans ce navigateur (stockage plein ou bloqué).'),
+            )
+            return
+          }
           cartes.set(m.id, nouvelle)
-          await enregistrerReponse(nouvelle, {
-            idMot: m.id,
-            date: maintenant.toISOString(),
-            mode: exercice.mode,
-            note,
-            ...(r.saisie !== undefined ? { saisie: r.saisie } : {}),
-          })
           notes.push(note)
           faits++
           if (new Date(nouvelle.due).getTime() - maintenant.getTime() < REVIENT_SI_MOINS_DE_MS) file.push(m)

@@ -79,3 +79,30 @@ test('identifiant d’un nouveau mot : sans accents, unique', () => {
   assert.equal(nouvelId('casino', 'Lotería instantánea', new Set()), 'casino-loteria-instantanea')
   assert.equal(nouvelId('casino', 'ruleta', new Set(['casino-ruleta'])), 'casino-ruleta-2')
 })
+
+test('import : une carte incomplète ou une date illisible est refusée', () => {
+  const s = JSON.parse(JSON.stringify(construireSauvegarde(local, t2)))
+  delete s.cartes[0].difficulty
+  s.reponses[0].date = 'hier'
+  const erreurs = validerSauvegarde(s)
+  assert.ok(erreurs.some((e) => e.startsWith('Carte 1')))
+  assert.ok(erreurs.some((e) => e.startsWith('Réponse 1')))
+})
+
+test('import : un mode d’exercice inconnu est refusé', () => {
+  const s = JSON.parse(JSON.stringify(construireSauvegarde(local, t2)))
+  s.reponses[1].mode = 'dictee'
+  assert.ok(validerSauvegarde(s).some((e) => e.startsWith('Réponse 2')))
+})
+
+test('import : un mot ajouté doit appartenir à un thème connu', () => {
+  const s = JSON.parse(JSON.stringify(construireSauvegarde(local, t2)))
+  assert.deepEqual(validerSauvegarde(s, ['t']), [])
+  assert.ok(validerSauvegarde(s, ['loterias']).some((e) => e.includes('thème inconnu')))
+})
+
+test('import : la date de la sauvegarde est obligatoire', () => {
+  const s = JSON.parse(JSON.stringify(construireSauvegarde(local, t2)))
+  delete s.date
+  assert.ok(validerSauvegarde(s).some((e) => e.includes('Date')))
+})

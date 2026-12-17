@@ -96,6 +96,17 @@ Pour verser dans le dépôt des mots ajoutés depuis l'application : écran Sauv
 
 Pour ajouter un thème, il suffit de créer un nouveau fichier dans `data/` : il apparaît tout seul dans l'application.
 
+## Tests
+
+`npm test` lance 56 tests (`node --test`, sans dépendance supplémentaire) :
+
+- **vocabulaire** : chaque fichier de `data/` respecte le format, les ids sont uniques, les renvois `voir` existent, chaque entrée a une phrase à trous ;
+- **révision** : intervalles FSRS, file du jour et quota de mots nouveaux, tolérance aux accents, recherche des formes fléchies, choix des distracteurs du QCM ;
+- **sauvegarde** : aller-retour export → import, fusion, refus des fichiers abîmés (carte incomplète, date illisible, thème inconnu…) ;
+- **stats** : série de jours, mots maîtrisés.
+
+Le workflow de déploiement lance ces tests avant le build : un test qui échoue bloque la mise en ligne.
+
 ## Déploiement
 
 Le déploiement passe par GitHub Actions avec les actions officielles `upload-pages-artifact` et `deploy-pages`. Si `deploy-pages` échoue, ce qui arrive parfois sans raison, le workflow attend une minute et retente.
