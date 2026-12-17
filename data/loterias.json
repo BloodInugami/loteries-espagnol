@@ -39,7 +39,7 @@
       "attention": null,
       "voir": [],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/sorteo (acepción 1)"
     },
     {
       "id": "loterias-loteria",
@@ -69,7 +69,7 @@
       "attention": null,
       "voir": [],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/loter%C3%ADa (acepción 1)"
     },
     {
       "id": "loterias-sorteo-navidad",
@@ -696,7 +696,7 @@
         "loterias-numero-premiado"
       ],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/agraciado (acepción 3)"
     },
     {
       "id": "loterias-tocar",
@@ -727,7 +727,7 @@
       "attention": "Construction inversée : le gagnant est le complément indirect (« me tocó el Gordo » = j’ai gagné le gros lot), pas le sujet.",
       "voir": [],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/tocar (acepción 19)"
     },
     {
       "id": "loterias-caer-premio",
@@ -799,7 +799,7 @@
         "loterias-combinacion-ganadora"
       ],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/acertante (acepción 1)"
     },
     {
       "id": "loterias-bote",
@@ -899,7 +899,7 @@
         "loterias-decimo"
       ],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/boleto (acepción 3)"
     },
     {
       "id": "loterias-combinacion-ganadora",
@@ -1391,7 +1391,7 @@
         "loterias-tombola"
       ],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/rifa (acepción 1)"
     },
     {
       "id": "loterias-tombola",
@@ -1423,7 +1423,7 @@
         "loterias-rifa"
       ],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/t%C3%B3mbola (acepción 1)"
     },
     {
       "id": "loterias-cobrar-premio",
@@ -1490,7 +1490,7 @@
         "loterias-cobrar-premio"
       ],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/caducar (acepción 3)"
     }
   ]
 }

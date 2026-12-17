@@ -167,7 +167,7 @@
         "prediccion-precio"
       ],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/cotizar (acepción 3)"
     },
     {
       "id": "prediccion-liquidez",
@@ -326,7 +326,7 @@
       "attention": "Autres sens : liquider (une entreprise), solder, et familièrement « tuer ».",
       "voir": [],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/liquidar (acepción 7)"
     },
     {
       "id": "prediccion-cobertura",
@@ -386,7 +386,7 @@
       "attention": "Aussi : arbitrage juridique, et arbitrage sportif (« el arbitraje del partido »).",
       "voir": [],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/arbitraje (acepción 4)"
     },
     {
       "id": "prediccion-contrato-de-futuros",
@@ -452,7 +452,7 @@
         "prediccion-contrato-de-futuros"
       ],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/derivado (acepción 4)"
     },
     {
       "id": "prediccion-criptomoneda",
@@ -641,7 +641,7 @@
       "attention": "Dans l’usage soigné espagnol, on préfère parfois « acontecimiento » ; « evento » est très courant, surtout en Amérique latine.",
       "voir": [],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/evento (acepción 2)"
     },
     {
       "id": "prediccion-orden-de-mercado",
@@ -704,7 +704,7 @@
       "attention": "Aussi : commission (comité), et commission au sens de pot-de-vin (« cobrar comisiones »).",
       "voir": [],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/comisi%C3%B3n (acepción 4)"
     },
     {
       "id": "prediccion-informacion-privilegiada",
@@ -802,7 +802,7 @@
       "attention": "Synonyme fréquent : « sondeo ». Une « encuesta a pie de urna » est un sondage sortie des urnes.",
       "voir": [],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/encuesta (acepción 2)"
     },
     {
       "id": "prediccion-rentabilidad",
@@ -833,7 +833,7 @@
       "attention": null,
       "voir": [],
       "confiance": "verifie",
-      "source": null
+      "source": "https://es.wiktionary.org/wiki/rentabilidad (acepción 2)"
     }
   ]
 }
