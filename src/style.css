@@ -1,0 +1,121 @@
+/* Thème sombre, une seule colonne, pensé d'abord pour le téléphone (375 px). */
+:root {
+  --fond: #12161c;
+  --surface: #1c222b;
+  --surface-2: #252d38;
+  --texte: #e8ecf1;
+  --discret: #9aa5b4;
+  --accent: #f2b84b;
+  --accent-texte: #1a1300;
+  --lien: #8cc4ff;
+  --piege: #ff9e7a;
+  --verifier: #c9a7ff;
+  --bord: #313b48;
+  --rayon: 12px;
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  background: var(--fond);
+  color: var(--texte);
+}
+
+* { box-sizing: border-box; }
+/* L'attribut hidden doit gagner sur les display: des classes (.bouton, etc.). */
+[hidden] { display: none !important; }
+body { margin: 0; }
+a { color: var(--lien); }
+h1 { font-size: 1.6rem; margin: 0.5rem 0 1rem; line-height: 1.25; }
+h2 { font-size: 1.05rem; margin: 1.5rem 0 0.4rem; color: var(--discret); text-transform: uppercase; letter-spacing: 0.04em; }
+
+header {
+  position: sticky; top: 0; z-index: 1;
+  display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--bord);
+}
+header .logo { color: var(--texte); text-decoration: none; font-weight: 700; }
+
+main { max-width: 40rem; margin: 0 auto; padding: 1rem 1rem 4rem; }
+
+select, input[type='search'], input[type='text'], textarea {
+  font: inherit; color: var(--texte);
+  background: var(--surface-2); border: 1px solid var(--bord); border-radius: 8px;
+  padding: 0.5rem 0.6rem;
+}
+
+.intro, .discret, .compteur, .nature, .progression { color: var(--discret); }
+
+.actions { display: grid; gap: 0.6rem; margin: 1rem 0; }
+.bouton {
+  display: block; width: 100%; text-align: center; text-decoration: none;
+  font: inherit; font-weight: 600; cursor: pointer;
+  padding: 0.85rem 1rem; min-height: 48px;
+  border-radius: var(--rayon); border: 1px solid var(--bord);
+  background: var(--surface-2); color: var(--texte);
+}
+.bouton.principal { background: var(--accent); color: var(--accent-texte); border-color: var(--accent); }
+.bouton:focus-visible, a:focus-visible, button:focus-visible { outline: 3px solid var(--lien); outline-offset: 2px; }
+
+.themes, .mots, .voir { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.themes a, .mots a {
+  display: grid; gap: 0.15rem;
+  padding: 0.75rem 0.9rem; border-radius: var(--rayon);
+  background: var(--surface); color: var(--texte); text-decoration: none;
+  border: 1px solid var(--bord);
+}
+.themes span, .mots .traduction { color: var(--discret); font-size: 0.95rem; }
+.mots .terme { font-weight: 600; font-size: 1.05rem; }
+
+.recherche { width: 100%; margin-bottom: 0.6rem; }
+.filtres { background: var(--surface); border: 1px solid var(--bord); border-radius: var(--rayon); padding: 0.5rem 0.9rem; margin-bottom: 0.8rem; }
+.filtres summary { cursor: pointer; font-weight: 600; padding: 0.2rem 0; }
+.filtre { display: grid; grid-template-columns: 6rem 1fr; align-items: center; gap: 0.5rem; margin: 0.5rem 0; }
+.filtre.case { display: flex; }
+
+.badges { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.3rem; }
+.badge { font-size: 0.75rem; padding: 0.05rem 0.45rem; border-radius: 999px; border: 1px solid var(--bord); color: var(--discret); }
+.badge.piege { color: var(--piege); border-color: var(--piege); }
+.badge.verifier { color: var(--verifier); border-color: var(--verifier); }
+
+.audio {
+  font-size: 1rem; line-height: 1; vertical-align: middle;
+  min-width: 40px; min-height: 40px; padding: 0.3rem;
+  border-radius: 999px; border: 1px solid var(--bord);
+  background: var(--surface-2); cursor: pointer;
+}
+
+.fiche .traduction { font-size: 1.15rem; }
+.attention {
+  margin: 1rem 0; padding: 0.7rem 0.9rem;
+  border-left: 4px solid var(--piege); background: #2b1f1b; border-radius: 6px;
+}
+.exemple { margin: 0.6rem 0; padding: 0.6rem 0.9rem; background: var(--surface); border-radius: var(--rayon); border: 1px solid var(--bord); }
+.exemple p { margin: 0.2rem 0; }
+.exemple .fr, .fr { color: var(--discret); font-style: italic; }
+.exemple small { color: var(--discret); }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.3rem 0.8rem; }
+dt { color: var(--discret); }
+dd { margin: 0; }
+.source { word-break: break-word; font-size: 0.9rem; }
+.retour { display: inline-block; margin-bottom: 0.3rem; }
+
+.zone-carte { display: grid; gap: 0.8rem; }
+.carte {
+  padding: 1.5rem 1.1rem; min-height: 12rem;
+  background: var(--surface); border: 1px solid var(--bord); border-radius: 16px;
+}
+.carte .recto { font-size: 1.7rem; font-weight: 700; margin: 0 0 0.3rem; }
+.carte .verso { margin-top: 1rem; border-top: 1px solid var(--bord); padding-top: 0.8rem; }
+.carte .verso .traduction { font-size: 1.25rem; font-weight: 600; margin: 0; }
+.exemple-court { margin: 0.4rem 0; }
+.fin { font-size: 1.2rem; }
+
+/* Sélecteur de sens des flashcards (ES → FR / FR → ES). */
+.choix-sens { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; margin-bottom: 0.8rem; }
+.choix-sens button {
+  font: inherit; font-weight: 600; min-height: 44px; cursor: pointer;
+  border-radius: var(--rayon); border: 1px solid var(--bord);
+  background: var(--surface); color: var(--discret);
+}
+.choix-sens button.actif { background: var(--surface-2); color: var(--texte); border-color: var(--accent); }

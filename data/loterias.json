@@ -1,0 +1,1590 @@
+{
+  "theme": {
+    "id": "loterias",
+    "titre_es": "Loterías y sorteos",
+    "titre_fr": "Loteries et tirages"
+  },
+  "entrees": [
+    {
+      "id": "loterias-sorteo",
+      "terme": "sorteo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "tirage au sort",
+        "tirage"
+      ],
+      "definition_es": "Acto en el que se decide al azar quién gana un premio, por ejemplo sacando bolas numeradas.",
+      "exemples": [
+        {
+          "es": "El sorteo se celebrará el sábado a las nueve de la noche y se retransmitirá en directo.",
+          "fr": "Le tirage aura lieu samedi à vingt et une heures et sera retransmis en direct.",
+          "style": "presse"
+        },
+        {
+          "es": "Los sorteos serán públicos y se realizarán ante notario.",
+          "fr": "Les tirages seront publics et se dérouleront devant notaire.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "tirage"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-loteria",
+      "terme": "lotería",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "loterie"
+      ],
+      "definition_es": "Juego de azar en el que se compran números y se premian los que salen en un sorteo.",
+      "exemples": [
+        {
+          "es": "La venta de lotería ha crecido un 4 % respecto al año anterior.",
+          "fr": "Les ventes de loterie ont progressé de 4 % par rapport à l’année précédente.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-loteria-nacional"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-loteria-nacional",
+      "terme": "Lotería Nacional",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "Loterie nationale (espagnole)"
+      ],
+      "definition_es": "Lotería pública española de números de cinco cifras, con sorteos los jueves y los sábados y varios sorteos extraordinarios.",
+      "exemples": [
+        {
+          "es": "La Lotería Nacional sigue siendo el juego preferido de los mayores de 55 años.",
+          "fr": "La Loterie nationale reste le jeu préféré des plus de 55 ans.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie",
+        "institution"
+      ],
+      "attention": "Plusieurs pays d’Amérique latine ont aussi une « Lotería Nacional » (Mexique, par exemple) : le nom seul ne dit pas de quel pays il s’agit.",
+      "voir": [],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "loterias-sorteo-navidad",
+      "terme": "Sorteo Extraordinario de Navidad",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "tirage extraordinaire de Noël",
+        "loterie de Noël (espagnole)"
+      ],
+      "definition_es": "Gran sorteo de la Lotería Nacional que se celebra cada 22 de diciembre; también se llama Lotería de Navidad.",
+      "exemples": [
+        {
+          "es": "El Sorteo Extraordinario de Navidad reparte este año más premios que nunca.",
+          "fr": "Le tirage extraordinaire de Noël distribue cette année plus de lots que jamais.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie",
+        "Noël",
+        "institution"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-gordo",
+        "loterias-sorteo-nino"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-sorteo-nino",
+      "terme": "Sorteo del Niño",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "tirage de l’Épiphanie (« del Niño »)"
+      ],
+      "definition_es": "Sorteo Extraordinario de la Lotería Nacional que se celebra cada 6 de enero.",
+      "exemples": [
+        {
+          "es": "Muchos jugadores que no tuvieron suerte en Navidad lo intentan de nuevo en el Sorteo del Niño.",
+          "fr": "Beaucoup de joueurs malchanceux à Noël retentent leur chance au tirage « del Niño ».",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie",
+        "institution"
+      ],
+      "attention": "« El Niño » désigne ici l’Enfant Jésus (6 janvier), pas un enfant ni le phénomène climatique.",
+      "voir": [
+        "loterias-sorteo-navidad"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-gordo",
+      "terme": "Gordo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "gros lot",
+        "premier prix (de la loterie de Noël)"
+      ],
+      "definition_es": "Primer premio de la Lotería de Navidad; por extensión, el premio principal de otros sorteos.",
+      "exemples": [
+        {
+          "es": "El Gordo, dotado con 400.000 euros al décimo, ha caído en una administración del centro de la ciudad.",
+          "fr": "Le gros lot, doté de 400 000 euros par dixième, est tombé dans un point de vente du centre-ville.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie",
+        "prix",
+        "Noël"
+      ],
+      "attention": "Littéralement « le gros ». Toujours avec l’article et la majuscule quand il s’agit du premier prix de Noël.",
+      "voir": [
+        "loterias-sorteo-navidad",
+        "loterias-premio-mayor"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-billete",
+      "terme": "billete",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "billet entier (de loterie)"
+      ],
+      "definition_es": "En la Lotería Nacional, conjunto de diez décimos del mismo número y serie.",
+      "exemples": [
+        {
+          "es": "En el sorteo de Navidad, el billete cuesta 200 euros y se divide en décimos de 20 euros.",
+          "fr": "Au tirage de Noël, le billet entier coûte 200 euros et se divise en dixièmes de 20 euros.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie",
+        "support"
+      ],
+      "attention": "Piège : dans la loterie espagnole, le « billete » est le billet complet de dix dixièmes, pas ce que l’on achète d’habitude (le décimo). Ailleurs, « billete » veut aussi dire billet de banque ou de transport.",
+      "voir": [
+        "loterias-decimo",
+        "loterias-serie",
+        "loterias-fraccion"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-decimo",
+      "terme": "décimo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "dixième (de billet de loterie)"
+      ],
+      "definition_es": "Cada una de las diez partes en que se divide un billete de la Lotería Nacional.",
+      "exemples": [
+        {
+          "es": "Las colas para comprar un décimo de Navidad empiezan ya en el mes de julio.",
+          "fr": "Les files d’attente pour acheter un dixième de Noël commencent dès le mois de juillet.",
+          "style": "presse"
+        },
+        {
+          "es": "El premio se abonará al portador del décimo premiado.",
+          "fr": "Le lot sera versé au porteur du dixième gagnant.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie",
+        "support"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-billete",
+        "loterias-participacion"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « décimo », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/d%C3%A9cimo ; Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-serie",
+      "terme": "serie",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "série"
+      ],
+      "definition_es": "En la Lotería Nacional, cada una de las emisiones completas de todos los números; un mismo número se vende en varias series.",
+      "exemples": [
+        {
+          "es": "Este año se han emitido más series, por lo que hay más billetes a la venta de cada número.",
+          "fr": "Cette année, davantage de séries ont été émises : chaque numéro est donc vendu en plus d’exemplaires.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "technique",
+      "tags": [
+        "loterie",
+        "support"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-billete",
+        "loterias-fraccion"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-fraccion",
+      "terme": "fracción",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "fraction (numéro du dixième)"
+      ],
+      "definition_es": "Número que identifica cada décimo dentro de un billete; no influye en el premio ordinario.",
+      "exemples": [
+        {
+          "es": "Cada décimo lleva impresos el número, la serie y la fracción.",
+          "fr": "Chaque dixième porte imprimés le numéro, la série et la fraction.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "technique",
+      "tags": [
+        "loterie",
+        "support"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-billete",
+        "loterias-serie"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-participacion",
+      "terme": "participación",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "participation (part d’un dixième revendue)"
+      ],
+      "definition_es": "Papeleta que emite una asociación, un bar o una empresa y que da derecho a una parte de un décimo que esa entidad ha comprado.",
+      "exemples": [
+        {
+          "es": "La peña vende participaciones de cinco euros, de las que uno es donativo.",
+          "fr": "L’association vend des participations de cinq euros, dont un euro de don.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie",
+        "support"
+      ],
+      "attention": "Sens spécialisé : ce n’est pas le billet officiel, mais un reçu émis par un particulier ou une association.",
+      "voir": [
+        "loterias-decimo"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-pedrea",
+      "terme": "pedrea",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "petits lots (de la loterie de Noël)"
+      ],
+      "definition_es": "Conjunto de premios pequeños que se reparten en un sorteo de la Lotería Nacional, sobre todo en Navidad.",
+      "exemples": [
+        {
+          "es": "Aunque no le tocó el Gordo, su décimo salió en la pedrea y recuperó cinco veces lo jugado.",
+          "fr": "Il n’a pas eu le gros lot, mais son dixième est sorti parmi les petits lots : il a récupéré cinq fois sa mise.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie",
+        "prix",
+        "Noël"
+      ],
+      "attention": "Sens premier : « jet de pierres » ou « grêle ». Le sens de loterie est propre à l’Espagne.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « pedrea », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/pedrea ; Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-reintegro",
+      "terme": "reintegro",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "remboursement (de la mise)"
+      ],
+      "definition_es": "Premio que devuelve al jugador lo que pagó, cuando su número termina en la misma cifra que el primer premio.",
+      "exemples": [
+        {
+          "es": "Uno de cada diez décimos obtiene al menos el reintegro.",
+          "fr": "Un dixième sur dix obtient au moins le remboursement.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "technique",
+      "tags": [
+        "loterie",
+        "prix"
+      ],
+      "attention": "Faux ami : ce n’est pas une « réintégration ». Hors loterie, « reintegro » veut dire remboursement ou retrait d’argent.",
+      "voir": [
+        "loterias-terminacion"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-aproximacion",
+      "terme": "aproximación",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "lot de proximité (numéro voisin)"
+      ],
+      "definition_es": "Premio para los números inmediatamente anterior y posterior a uno de los primeros premios.",
+      "exemples": [
+        {
+          "es": "Los números anterior y posterior al primer premio obtendrán un premio por aproximación.",
+          "fr": "Les numéros précédant et suivant le premier prix recevront un lot de proximité.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "technique",
+      "tags": [
+        "loterie",
+        "prix"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-terminacion",
+        "loterias-centena"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-terminacion",
+      "terme": "terminación",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "terminaison (derniers chiffres)"
+      ],
+      "definition_es": "Últimas cifras de un número; hay premios para los números cuya terminación coincide con la de un premio mayor.",
+      "exemples": [
+        {
+          "es": "La terminación en 5 es una de las más demandadas en las administraciones.",
+          "fr": "Les numéros finissant par 5 sont parmi les plus demandés dans les points de vente.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie",
+        "prix"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-reintegro",
+        "loterias-aproximacion"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-centena",
+      "terme": "centena",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "centaine (lot attribué aux numéros de la même centaine)"
+      ],
+      "definition_es": "Premio para los números que comparten las tres primeras cifras con uno de los premios mayores.",
+      "exemples": [
+        {
+          "es": "Corresponderá un premio a los 99 números restantes de la centena del primer premio.",
+          "fr": "Un lot reviendra aux 99 autres numéros de la centaine du premier prix.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "technique",
+      "tags": [
+        "loterie",
+        "prix"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-aproximacion"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-bombo",
+      "terme": "bombo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "sphère de tirage",
+        "boulier"
+      ],
+      "definition_es": "Recipiente giratorio donde se mezclan las bolas de un sorteo.",
+      "exemples": [
+        {
+          "es": "En el sorteo de Navidad hay dos bombos: uno con los números y otro con los premios.",
+          "fr": "Au tirage de Noël, il y a deux sphères : l’une avec les numéros, l’autre avec les lots.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "tirage"
+      ],
+      "attention": "Faux ami : ce n’est pas une bombe. « Bombo » veut aussi dire grosse caisse (tambour) et, au figuré, battage médiatique (« a bombo y platillo »).",
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-ninos-san-ildefonso",
+      "terme": "niños de San Ildefonso",
+      "article": "los",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "enfants de San Ildefonso (qui chantent les numéros)"
+      ],
+      "definition_es": "Alumnos del Colegio de San Ildefonso de Madrid que extraen las bolas y cantan los números y premios de la Lotería Nacional.",
+      "exemples": [
+        {
+          "es": "Los niños de San Ildefonso cantaron el Gordo poco antes de las doce.",
+          "fr": "Les enfants de San Ildefonso ont chanté le gros lot peu avant midi.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie",
+        "Noël",
+        "institution"
+      ],
+      "attention": "« Cantar » un numéro = l’annoncer en le chantant, selon la tradition du tirage.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "loterias-administracion",
+      "terme": "administración de loterías",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "point de vente officiel de loterie"
+      ],
+      "definition_es": "Establecimiento autorizado para vender los juegos de la lotería pública y pagar premios.",
+      "exemples": [
+        {
+          "es": "La administración que vendió el Gordo ya ha colgado el cartel con el número premiado.",
+          "fr": "Le point de vente qui a vendu le gros lot a déjà affiché le numéro gagnant.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie",
+        "distribution"
+      ],
+      "attention": "Faux ami : rien à voir avec l’administration publique. Souvent abrégé en « administración ».",
+      "voir": [
+        "loterias-lotero"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-lotero",
+      "terme": "lotero",
+      "article": "el",
+      "genre": "m/f",
+      "categorie": "nom",
+      "traductions": [
+        "vendeur de loterie",
+        "buraliste (loterie)"
+      ],
+      "definition_es": "Persona que vende lotería o que regenta una administración de loterías. Femenino: lotera.",
+      "exemples": [
+        {
+          "es": "Los loteros reclaman una comisión más alta por cada décimo vendido.",
+          "fr": "Les vendeurs de loterie réclament une commission plus élevée sur chaque dixième vendu.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie",
+        "distribution"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-administracion"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-numero-premiado",
+      "terme": "número premiado",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "numéro gagnant"
+      ],
+      "definition_es": "Número que obtiene un premio en un sorteo.",
+      "exemples": [
+        {
+          "es": "El número premiado se ha vendido íntegramente en una sola provincia.",
+          "fr": "Le numéro gagnant a été vendu en totalité dans une seule province.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "prix"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-agraciado"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-agraciado",
+      "terme": "agraciado",
+      "article": null,
+      "genre": null,
+      "categorie": "adjectif",
+      "traductions": [
+        "gagnant",
+        "favorisé par le sort"
+      ],
+      "definition_es": "Que ha obtenido un premio en un sorteo. Se usa mucho en la prensa: «el número agraciado con el primer premio».",
+      "exemples": [
+        {
+          "es": "El número agraciado con el segundo premio ha repartido suerte en tres comunidades.",
+          "fr": "Le numéro qui a remporté le deuxième prix a fait des heureux dans trois régions.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "prix",
+        "presse"
+      ],
+      "attention": "Dans la langue courante, « agraciado » veut surtout dire « gracieux, joli ». Le sens « gagnant » est propre aux tirages.",
+      "voir": [
+        "loterias-numero-premiado"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-tocar",
+      "terme": "tocar",
+      "article": null,
+      "genre": null,
+      "categorie": "verbe",
+      "traductions": [
+        "gagner (à la loterie)",
+        "échoir (un lot)"
+      ],
+      "definition_es": "Corresponder a alguien un premio en un sorteo: «le ha tocado la lotería».",
+      "exemples": [
+        {
+          "es": "A más de la mitad de los vecinos del pueblo les ha tocado algún premio.",
+          "fr": "Plus de la moitié des habitants du village ont gagné un lot.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "prix"
+      ],
+      "attention": "Construction inversée : le gagnant est le complément indirect (« me tocó el Gordo » = j’ai gagné le gros lot), pas le sujet.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-caer-premio",
+      "terme": "caer en",
+      "article": null,
+      "genre": null,
+      "categorie": "expression",
+      "traductions": [
+        "tomber (un lot à tel endroit)"
+      ],
+      "definition_es": "Dicho de un premio: ser vendido en un lugar determinado. «El Gordo ha caído en Soria».",
+      "exemples": [
+        {
+          "es": "El tercer premio ha caído íntegramente en una pequeña localidad del interior.",
+          "fr": "Le troisième prix est tombé en totalité dans une petite commune de l’intérieur.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "prix",
+        "presse"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-tocar"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-acertante",
+      "terme": "acertante",
+      "article": "el",
+      "genre": "m/f",
+      "categorie": "nom",
+      "traductions": [
+        "gagnant (qui a trouvé la bonne combinaison)"
+      ],
+      "definition_es": "Persona que acierta el resultado o la combinación de un juego de azar o de pronósticos.",
+      "exemples": [
+        {
+          "es": "El bote sigue creciendo porque no hubo ningún acertante de primera categoría.",
+          "fr": "La cagnotte continue de grossir faute de gagnant au premier rang.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "prix",
+        "presse"
+      ],
+      "attention": "S’emploie surtout pour les jeux de combinaisons et de pronostics (loto, quiniela), moins pour la loterie à numéros.",
+      "voir": [
+        "loterias-bote",
+        "loterias-combinacion-ganadora"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-bote",
+      "terme": "bote",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "cagnotte",
+        "jackpot"
+      ],
+      "definition_es": "Dinero de un premio que nadie ha ganado y que se acumula para el sorteo siguiente.",
+      "exemples": [
+        {
+          "es": "El bote acumulado supera ya los 100 millones de euros tras diez sorteos sin acertantes.",
+          "fr": "La cagnotte dépasse déjà les 100 millions d’euros après dix tirages sans gagnant.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "prix",
+        "loto"
+      ],
+      "attention": "Autres sens : boîte de conserve, bocal, canot, bond. En Amérique latine, on dit plutôt « pozo ».",
+      "voir": [
+        "loterias-pozo",
+        "loterias-acertante"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « bote », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/bote"
+    },
+    {
+      "id": "loterias-pozo",
+      "terme": "pozo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "cagnotte",
+        "jackpot"
+      ],
+      "definition_es": "En América Latina, dinero acumulado del premio mayor de un juego cuando nadie lo gana.",
+      "exemples": [
+        {
+          "es": "El pozo del próximo sorteo llegará a una cifra récord.",
+          "fr": "La cagnotte du prochain tirage atteindra un montant record.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "prix",
+        "loto"
+      ],
+      "attention": "Sens premier : « puits ». En Espagne, on dit « bote ».",
+      "voir": [
+        "loterias-bote"
+      ],
+      "confiance": "a_verifier",
+      "source": "Wiktionary (es), entrée « bote », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/bote (donne « pozo » comme synonyme, sans préciser les pays)"
+    },
+    {
+      "id": "loterias-premio-mayor",
+      "terme": "premio mayor",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "gros lot",
+        "premier prix"
+      ],
+      "definition_es": "Premio más alto de un sorteo de lotería.",
+      "exemples": [
+        {
+          "es": "El premio mayor de la lotería navideña quedó en manos de un grupo de trabajadores.",
+          "fr": "Le gros lot de la loterie de Noël est revenu à un groupe de salariés.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "LATAM",
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "prix"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-gordo"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-boleto",
+      "terme": "boleto",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "bulletin (de jeu)",
+        "ticket"
+      ],
+      "definition_es": "Papel o resguardo con el que se participa en un juego de azar como la Primitiva o la quiniela.",
+      "exemples": [
+        {
+          "es": "Un único boleto validado en Valencia se lleva el bote de la Primitiva.",
+          "fr": "Un seul bulletin validé à Valence remporte la cagnotte de la Primitiva.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "support",
+        "loto"
+      ],
+      "attention": "En Espagne, on joue la loterie nationale avec un « décimo », mais le loto (Primitiva, Euromillones) avec un « boleto ». En Amérique latine, « boleto » sert aussi pour les billets de transport ou de spectacle.",
+      "voir": [
+        "loterias-decimo",
+        "loterias-resguardo"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-resguardo",
+      "terme": "resguardo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "reçu (de jeu)",
+        "récépissé"
+      ],
+      "definition_es": "Comprobante que entrega el punto de venta al validar una apuesta y que se necesita para cobrar el premio.",
+      "exemples": [
+        {
+          "es": "Para el cobro del premio será imprescindible presentar el resguardo original.",
+          "fr": "La présentation du reçu original sera indispensable pour encaisser le lot.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "technique",
+      "tags": [
+        "support"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-boleto"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "loterias-combinacion-ganadora",
+      "terme": "combinación ganadora",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "combinaison gagnante"
+      ],
+      "definition_es": "Conjunto de números extraídos en un sorteo de tipo lotto.",
+      "exemples": [
+        {
+          "es": "La combinación ganadora del sorteo de ayer fue 4, 12, 19, 27, 33 y 41.",
+          "fr": "La combinaison gagnante du tirage d’hier était 4, 12, 19, 27, 33 et 41.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loto",
+        "tirage"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-numero-complementario"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-numero-complementario",
+      "terme": "número complementario",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "numéro complémentaire"
+      ],
+      "definition_es": "Número extra que se extrae en algunos juegos de lotería y que da acceso a una categoría de premio especial.",
+      "exemples": [
+        {
+          "es": "Los acertantes de cinco números y el complementario percibirán el premio de segunda categoría.",
+          "fr": "Les gagnants ayant cinq numéros et le complémentaire toucheront le lot du deuxième rang.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "technique",
+      "tags": [
+        "loto"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-primitiva"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-primitiva",
+      "terme": "Primitiva",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "la Primitiva (loto espagnol)"
+      ],
+      "definition_es": "Juego de lotería pública española en el que se eligen seis números del 1 al 49.",
+      "exemples": [
+        {
+          "es": "La Primitiva celebra sorteos los lunes, jueves y sábados.",
+          "fr": "La Primitiva organise des tirages le lundi, le jeudi et le samedi.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loto",
+        "institution"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-bonoloto",
+        "loterias-euromillones",
+        "loterias-numero-complementario"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "loterias-bonoloto",
+      "terme": "Bonoloto",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "la Bonoloto (loto espagnol quotidien)"
+      ],
+      "definition_es": "Juego de lotería pública española parecido a la Primitiva, con sorteos casi diarios y apuesta más barata.",
+      "exemples": [
+        {
+          "es": "La Bonoloto deja un premio de primera categoría en un municipio de Toledo.",
+          "fr": "La Bonoloto attribue un lot de premier rang dans une commune de la province de Tolède.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loto",
+        "institution"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-primitiva"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "loterias-euromillones",
+      "terme": "Euromillones",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "EuroMillions"
+      ],
+      "definition_es": "Lotería europea compartida por varios países, en la que se eligen cinco números y dos estrellas.",
+      "exemples": [
+        {
+          "es": "El Euromillones pone en juego esta semana un bote de 130 millones.",
+          "fr": "L’EuroMillions met en jeu cette semaine une cagnotte de 130 millions.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loto",
+        "institution"
+      ],
+      "attention": "Masculin en espagnol (« el Euromillones ») malgré la forme plurielle.",
+      "voir": [
+        "loterias-primitiva"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-quiniela-es",
+      "terme": "quiniela",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "pari mutuel sur les matchs de football",
+        "grille de pronostics"
+      ],
+      "definition_es": "En España, apuesta pública en la que se pronostica el resultado (1, X o 2) de quince partidos de fútbol.",
+      "exemples": [
+        {
+          "es": "La recaudación de la quiniela ha caído con el auge de las apuestas en línea.",
+          "fr": "Les mises de la quiniela ont baissé avec l’essor des paris en ligne.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "pronostics",
+        "football"
+      ],
+      "attention": "Piège régional : en Argentine et en Uruguay, « quiniela » est une loterie de numéros, pas un pari sur le football.",
+      "voir": [
+        "loterias-quiniela-ar",
+        "loterias-pleno-al-15",
+        "loterias-prode"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « quiniela », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/quiniela ; Wikipedia (es), page « Quiniela », consultée le 17/12/2026 : https://es.wikipedia.org/wiki/Quiniela"
+    },
+    {
+      "id": "loterias-quiniela-ar",
+      "terme": "quiniela",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "loterie de numéros (Argentine, Uruguay)"
+      ],
+      "definition_es": "En Argentina, Uruguay y la República Dominicana, juego en el que se apuesta a las últimas cifras de los números premiados en un sorteo de lotería.",
+      "exemples": [
+        {
+          "es": "La quiniela provincial mantiene varios sorteos diarios, de la mañana a la noche.",
+          "fr": "La quiniela de la province propose plusieurs tirages par jour, du matin au soir.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "AR",
+        "UY",
+        "DO"
+      ],
+      "registre": "courant",
+      "tags": [
+        "loterie"
+      ],
+      "attention": "Piège régional : en Espagne et au Mexique, « quiniela » désigne un pari sur le football.",
+      "voir": [
+        "loterias-quiniela-es"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « quiniela », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/quiniela ; Wikipedia (es), page « Quiniela », consultée le 17/12/2026 : https://es.wikipedia.org/wiki/Quiniela"
+    },
+    {
+      "id": "loterias-pleno-al-15",
+      "terme": "pleno al quince",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "quinzième pronostic de la quiniela"
+      ],
+      "definition_es": "En la quiniela española, pronóstico del partido número quince, que se hace sobre el número de goles de cada equipo.",
+      "exemples": [
+        {
+          "es": "Ningún boleto acertó los catorce resultados y el pleno al quince.",
+          "fr": "Aucun bulletin n’a trouvé les quatorze résultats et le « pleno al quince ».",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "technique",
+      "tags": [
+        "pronostics",
+        "football"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-quiniela-es"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "loterias-prode",
+      "terme": "Prode",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "pronostics de football (Argentine)"
+      ],
+      "definition_es": "En Argentina, juego oficial de pronósticos sobre resultados de partidos de fútbol.",
+      "exemples": [
+        {
+          "es": "El Prode fue durante décadas el juego de pronósticos más popular del país.",
+          "fr": "Le Prode a été pendant des décennies le jeu de pronostics le plus populaire du pays.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "AR"
+      ],
+      "registre": "courant",
+      "tags": [
+        "pronostics",
+        "football"
+      ],
+      "attention": "Équivalent argentin de la quiniela espagnole, alors que la « quiniela » argentine est une loterie.",
+      "voir": [
+        "loterias-quiniela-es",
+        "loterias-quiniela-ar"
+      ],
+      "confiance": "a_verifier",
+      "source": "Wiktionary (es), entrée « quiniela », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/quiniela (donne « prode » comme synonyme, sans préciser le pays)"
+    },
+    {
+      "id": "loterias-raspadita",
+      "terme": "raspadita",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "jeu de grattage",
+        "ticket à gratter"
+      ],
+      "definition_es": "Juego de azar en el que se raspa una tarjeta para descubrir si tiene premio.",
+      "exemples": [
+        {
+          "es": "Las ventas de raspaditas aumentaron en los kioscos durante el verano.",
+          "fr": "Les ventes de tickets à gratter ont augmenté dans les kiosques cet été.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "AR",
+        "UY"
+      ],
+      "registre": "courant",
+      "tags": [
+        "grattage"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-rasca",
+        "loterias-loteria-instantanea"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « raspadita », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/raspadita"
+    },
+    {
+      "id": "loterias-rasca",
+      "terme": "rasca",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "ticket à gratter (familier)"
+      ],
+      "definition_es": "En España, nombre coloquial del billete de lotería instantánea que se raspa («rasca y gana»).",
+      "exemples": [
+        {
+          "es": "Los rascas se han convertido en el regalo de última hora más vendido.",
+          "fr": "Les tickets à gratter sont devenus le cadeau de dernière minute le plus vendu.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "familier",
+      "tags": [
+        "grattage"
+      ],
+      "attention": "Ce sens n’apparaît pas dans le Wiktionnaire consulté. En Argentine, « rasca » est un adjectif qui veut dire radin.",
+      "voir": [
+        "loterias-raspadita",
+        "loterias-loteria-instantanea"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "loterias-loteria-instantanea",
+      "terme": "lotería instantánea",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "loterie instantanée",
+        "jeux de grattage"
+      ],
+      "definition_es": "Modalidad de lotería en la que el jugador sabe al momento si ha ganado, normalmente raspando un billete.",
+      "exemples": [
+        {
+          "es": "La lotería instantánea podrá comercializarse en soporte físico o por medios electrónicos.",
+          "fr": "La loterie instantanée pourra être commercialisée sur support physique ou par voie électronique.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "grattage"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-raspadita",
+        "loterias-rasca"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-once",
+      "terme": "ONCE",
+      "article": "la",
+      "genre": "f",
+      "categorie": "sigle",
+      "traductions": [
+        "ONCE (Organisation nationale des aveugles d’Espagne)"
+      ],
+      "definition_es": "Organización Nacional de Ciegos Españoles, entidad que tiene autorizada su propia lotería para financiar sus servicios sociales.",
+      "exemples": [
+        {
+          "es": "La ONCE financia buena parte de sus servicios sociales con la venta de sus productos de lotería.",
+          "fr": "L’ONCE finance une bonne partie de ses services sociaux grâce à la vente de ses jeux de loterie.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "institution",
+        "loterie"
+      ],
+      "attention": "Se lit comme le nombre « once » (onze). Le contexte permet de distinguer.",
+      "voir": [
+        "loterias-cupon"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "loterias-cupon",
+      "terme": "cupón",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "billet de loterie de l’ONCE"
+      ],
+      "definition_es": "Billete de los sorteos de la ONCE, vendido sobre todo por vendedores en la calle y en quioscos.",
+      "exemples": [
+        {
+          "es": "El cupón del viernes reparte un premio especial de varios millones.",
+          "fr": "Le « cupón » du vendredi distribue un lot spécial de plusieurs millions.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "support",
+        "loterie"
+      ],
+      "attention": "Hors de ce contexte, « cupón » veut dire coupon, bon de réduction.",
+      "voir": [
+        "loterias-once"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-rifa",
+      "terme": "rifa",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "tombola",
+        "loterie privée"
+      ],
+      "definition_es": "Sorteo de un objeto o premio entre quienes compran papeletas, a menudo con fines benéficos.",
+      "exemples": [
+        {
+          "es": "Las rifas y tómbolas organizadas por entidades sin ánimo de lucro requerirán autorización previa.",
+          "fr": "Les tombolas organisées par des associations à but non lucratif seront soumises à autorisation préalable.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "tirage"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-tombola"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-tombola",
+      "terme": "tómbola",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "tombola"
+      ],
+      "definition_es": "Rifa pública de objetos, normalmente en una fiesta o para una causa benéfica, donde se saca un boleto y se recibe el premio al momento.",
+      "exemples": [
+        {
+          "es": "La tómbola de las fiestas recaudó fondos para el comedor social.",
+          "fr": "La tombola de la fête a récolté des fonds pour le restaurant solidaire.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "tirage"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-rifa"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-cobrar-premio",
+      "terme": "cobrar un premio",
+      "article": null,
+      "genre": null,
+      "categorie": "expression",
+      "traductions": [
+        "encaisser un lot",
+        "toucher un gain"
+      ],
+      "definition_es": "Recibir el dinero de un premio ganado.",
+      "exemples": [
+        {
+          "es": "Los premios superiores a 2.000 euros se cobrarán en las entidades bancarias autorizadas.",
+          "fr": "Les lots supérieurs à 2 000 euros seront payés dans les banques agréées.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "prix"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-caducar"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "loterias-caducar",
+      "terme": "caducar",
+      "article": null,
+      "genre": null,
+      "categorie": "verbe",
+      "traductions": [
+        "expirer",
+        "être prescrit (lot non réclamé)"
+      ],
+      "definition_es": "Perder validez un premio cuando no se cobra dentro del plazo fijado.",
+      "exemples": [
+        {
+          "es": "Cada año caducan premios por valor de varios millones que nadie reclama.",
+          "fr": "Chaque année, des lots de plusieurs millions expirent sans que personne ne les réclame.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "prix",
+        "droit"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-cobrar-premio"
+      ],
+      "confiance": "verifie",
+      "source": null
+    }
+  ]
+}
