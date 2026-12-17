@@ -1,0 +1,1140 @@
+{
+  "theme": {
+    "id": "prediccion",
+    "titre_es": "Mercados de predicción",
+    "titre_fr": "Marchés prédictifs"
+  },
+  "entrees": [
+    {
+      "id": "prediccion-mercado-de-prediccion",
+      "terme": "mercado de predicción",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "marché prédictif",
+        "prediction market"
+      ],
+      "definition_es": "Mercado en el que se compran y venden contratos cuyo valor depende de si ocurre o no un acontecimiento futuro; su precio se interpreta como una probabilidad.",
+      "exemples": [
+        {
+          "es": "Los mercados de predicción daban una ventaja clara al candidato opositor la víspera de las elecciones.",
+          "fr": "Les marchés prédictifs donnaient un net avantage au candidat de l’opposition la veille des élections.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "marché"
+      ],
+      "attention": "Le statut juridique varie : selon les pays, ces marchés sont traités comme des paris, comme des produits financiers, ou interdits.",
+      "voir": [
+        "prediccion-precio",
+        "apuestas-apuesta-cruzada"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Mercados de predicción », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Mercado_de_predicci%C3%B3n ; Wikipedia (es), « Polymarket », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Polymarket"
+    },
+    {
+      "id": "prediccion-especulativo",
+      "terme": "especulativo",
+      "article": null,
+      "genre": null,
+      "categorie": "adjectif",
+      "traductions": [
+        "spéculatif"
+      ],
+      "definition_es": "Que busca obtener beneficio de la variación de los precios. Wikipedia define los mercados de predicción como «mercados especulativos».",
+      "exemples": [
+        {
+          "es": "Los críticos ven en estas plataformas un mercado especulativo disfrazado de herramienta de información.",
+          "fr": "Les critiques voient dans ces plateformes un marché spéculatif déguisé en outil d’information.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Mercados de predicción », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Mercado_de_predicci%C3%B3n"
+    },
+    {
+      "id": "prediccion-accion",
+      "terme": "acción",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "part",
+        "action (d’un résultat)"
+      ],
+      "definition_es": "En un mercado de predicción, título que paga una cantidad fija si ocurre un resultado concreto (por ejemplo, «sí») y nada si no ocurre.",
+      "exemples": [
+        {
+          "es": "Los usuarios negocian acciones que representan la probabilidad de cada resultado.",
+          "fr": "Les utilisateurs échangent des parts qui représentent la probabilité de chaque résultat.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "marché"
+      ],
+      "attention": "Ce n’est pas une action d’entreprise : la part ne vaut quelque chose que si le résultat se réalise.",
+      "voir": [
+        "prediccion-contrato-de-evento",
+        "prediccion-precio"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Polymarket », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Polymarket"
+    },
+    {
+      "id": "prediccion-contrato-de-evento",
+      "terme": "contrato de evento",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "contrat sur événement (event contract)"
+      ],
+      "definition_es": "Contrato que paga según se produzca o no un acontecimiento determinado, como el resultado de unas elecciones.",
+      "exemples": [
+        {
+          "es": "El regulador estadounidense estudia si los contratos de evento deportivos son apuestas encubiertas.",
+          "fr": "Le régulateur américain examine si les contrats sur événements sportifs sont des paris déguisés.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "marché",
+        "droit"
+      ],
+      "attention": "Calque de l’anglais « event contract », surtout employé à propos du débat réglementaire aux États-Unis.",
+      "voir": [
+        "prediccion-accion",
+        "prediccion-contrato-binario"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "prediccion-contrato-binario",
+      "terme": "contrato binario",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "contrat binaire"
+      ],
+      "definition_es": "Contrato con solo dos resultados posibles: paga una cantidad fija o no paga nada.",
+      "exemples": [
+        {
+          "es": "Cada contrato binario se liquida a un dólar si el resultado es «sí» y a cero si es «no».",
+          "fr": "Chaque contrat binaire est réglé un dollar si le résultat est « oui » et zéro si c’est « non ».",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "marché"
+      ],
+      "attention": null,
+      "voir": [
+        "prediccion-contrato-de-evento",
+        "prediccion-liquidar"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "prediccion-precio",
+      "terme": "precio",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "prix"
+      ],
+      "definition_es": "En un mercado de predicción, cotización de un contrato, que se interpreta como la probabilidad que el mercado atribuye al resultado.",
+      "exemples": [
+        {
+          "es": "Un precio de 62 centavos equivale a una probabilidad del 62 % según el mercado.",
+          "fr": "Un prix de 62 cents équivaut à une probabilité de 62 % selon le marché.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "marché",
+        "probabilité"
+      ],
+      "attention": null,
+      "voir": [
+        "apuestas-probabilidad",
+        "prediccion-cotizar"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Mercados de predicción », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Mercado_de_predicci%C3%B3n"
+    },
+    {
+      "id": "prediccion-cotizar",
+      "terme": "cotizar",
+      "article": null,
+      "genre": null,
+      "categorie": "verbe",
+      "traductions": [
+        "coter",
+        "s’échanger à"
+      ],
+      "definition_es": "Tener un precio determinado en un mercado: «el contrato cotiza a 40 centavos».",
+      "exemples": [
+        {
+          "es": "El contrato sobre la bajada de tipos cotizaba a 70 centavos antes de la reunión del banco central.",
+          "fr": "Le contrat sur la baisse des taux s’échangeait à 70 cents avant la réunion de la banque centrale.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "finance"
+      ],
+      "attention": "Autre sens courant : cotiser (à la sécurité sociale).",
+      "voir": [
+        "prediccion-precio"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-liquidez",
+      "terme": "liquidez",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "liquidité"
+      ],
+      "definition_es": "Facilidad para comprar o vender sin mover mucho el precio, gracias a que hay suficientes compradores y vendedores.",
+      "exemples": [
+        {
+          "es": "Los mercados con poca liquidez son fáciles de manipular con apuestas grandes.",
+          "fr": "Les marchés peu liquides sont faciles à manipuler avec de grosses mises.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [
+        "prediccion-creador-de-mercado"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « liquidez », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/liquidez ; Wikipedia (es), « Mercados de predicción », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Mercado_de_predicci%C3%B3n"
+    },
+    {
+      "id": "prediccion-creador-de-mercado",
+      "terme": "creador de mercado",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "teneur de marché (market maker)"
+      ],
+      "definition_es": "Participante que ofrece de forma continua precios de compra y de venta para dar liquidez al mercado.",
+      "exemples": [
+        {
+          "es": "La plataforma paga incentivos a los creadores de mercado para estrechar los precios.",
+          "fr": "La plateforme verse des incitations aux teneurs de marché pour resserrer les prix.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [
+        "prediccion-liquidez",
+        "prediccion-horquilla"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-libro-de-ordenes",
+      "terme": "libro de órdenes",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "carnet d’ordres"
+      ],
+      "definition_es": "Lista de las órdenes de compra y de venta pendientes, ordenadas por precio.",
+      "exemples": [
+        {
+          "es": "El libro de órdenes mostraba muy pocas ofertas por encima de 50 centavos.",
+          "fr": "Le carnet d’ordres montrait très peu d’offres au-dessus de 50 cents.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [
+        "prediccion-orden-limitada"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-orden-limitada",
+      "terme": "orden limitada",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "ordre à cours limité"
+      ],
+      "definition_es": "Orden de compra o de venta que solo se ejecuta a un precio igual o mejor que el fijado.",
+      "exemples": [
+        {
+          "es": "Para no pagar de más, conviene usar una orden limitada.",
+          "fr": "Pour ne pas payer trop cher, mieux vaut passer un ordre à cours limité.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [
+        "prediccion-libro-de-ordenes"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-horquilla",
+      "terme": "horquilla",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "fourchette (écart achat-vente, spread)"
+      ],
+      "definition_es": "Diferencia entre el mejor precio de compra y el mejor precio de venta de un contrato.",
+      "exemples": [
+        {
+          "es": "En los mercados menos negociados, la horquilla supera a menudo los cinco centavos.",
+          "fr": "Sur les marchés les moins actifs, la fourchette dépasse souvent cinq cents.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": "Sens premier : fourche. On lit aussi « diferencial » et l’anglicisme « spread », plus fréquent en Amérique latine.",
+      "voir": [
+        "prediccion-creador-de-mercado"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "prediccion-resolucion",
+      "terme": "resolución",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "résolution (d’un marché)"
+      ],
+      "definition_es": "Momento en que se determina oficialmente qué resultado se ha producido y qué contratos cobran.",
+      "exemples": [
+        {
+          "es": "La resolución del mercado se retrasó porque el recuento electoral seguía abierto.",
+          "fr": "La résolution du marché a été retardée parce que le dépouillement était toujours en cours.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "marché"
+      ],
+      "attention": "Faux ami partiel : ce n’est pas une « résolution » au sens de décision prise, mais le dénouement du contrat. « Resolución » veut aussi dire décision administrative ou judiciaire.",
+      "voir": [
+        "prediccion-oraculo",
+        "prediccion-liquidar",
+        "prediccion-disputa"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "prediccion-oraculo",
+      "terme": "oráculo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "oracle"
+      ],
+      "definition_es": "En las plataformas basadas en cadena de bloques, sistema que aporta un dato del mundo real (por ejemplo, un resultado) para resolver los contratos.",
+      "exemples": [
+        {
+          "es": "La disputa se originó porque el oráculo validó un resultado que muchos usuarios consideraban dudoso.",
+          "fr": "Le litige est né parce que l’oracle a validé un résultat que beaucoup d’utilisateurs jugeaient douteux.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "crypto",
+        "marché"
+      ],
+      "attention": null,
+      "voir": [
+        "prediccion-resolucion",
+        "prediccion-cadena-de-bloques"
+      ],
+      "confiance": "a_verifier",
+      "source": "Wiktionary (es), entrée « oráculo », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/or%C3%A1culo (sans ce sens technique)"
+    },
+    {
+      "id": "prediccion-disputa",
+      "terme": "disputa",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "contestation",
+        "litige"
+      ],
+      "definition_es": "Procedimiento por el que los usuarios impugnan la resolución de un mercado.",
+      "exemples": [
+        {
+          "es": "Los titulares de acciones del «no» abrieron una disputa sobre la redacción de la pregunta.",
+          "fr": "Les détenteurs de parts « non » ont contesté la formulation de la question.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "marché"
+      ],
+      "attention": null,
+      "voir": [
+        "prediccion-resolucion"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "prediccion-liquidar",
+      "terme": "liquidar",
+      "article": null,
+      "genre": null,
+      "categorie": "verbe",
+      "traductions": [
+        "régler (un contrat)",
+        "dénouer"
+      ],
+      "definition_es": "Pagar a cada parte lo que le corresponde cuando vence o se resuelve un contrato.",
+      "exemples": [
+        {
+          "es": "Los contratos se liquidan en dólares digitales en cuanto se conoce el resultado.",
+          "fr": "Les contrats sont réglés en dollars numériques dès que le résultat est connu.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": "Autres sens : liquider (une entreprise), solder, et familièrement « tuer ».",
+      "voir": [
+        "prediccion-resolucion"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-cobertura",
+      "terme": "cobertura",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "couverture (contre un risque)"
+      ],
+      "definition_es": "Operación que reduce el riesgo de una posición tomando otra en sentido contrario.",
+      "exemples": [
+        {
+          "es": "Algunas empresas usan estos contratos como cobertura frente a cambios regulatorios.",
+          "fr": "Certaines entreprises utilisent ces contrats comme couverture contre les changements réglementaires.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": "Sens courants : couverture médiatique, couverture réseau.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-arbitraje",
+      "terme": "arbitraje",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "arbitrage"
+      ],
+      "definition_es": "Estrategia que aprovecha diferencias de precio de un mismo resultado entre dos mercados para ganar sin riesgo.",
+      "exemples": [
+        {
+          "es": "Las diferencias de precio entre plataformas abren oportunidades de arbitraje.",
+          "fr": "Les écarts de prix entre plateformes ouvrent des occasions d’arbitrage.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": "Aussi : arbitrage juridique, et arbitrage sportif (« el arbitraje del partido »).",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-contrato-de-futuros",
+      "terme": "contrato de futuros",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "contrat à terme"
+      ],
+      "definition_es": "Acuerdo para comprar o vender algo a un precio fijado hoy con entrega en una fecha futura.",
+      "exemples": [
+        {
+          "es": "El regulador de los contratos de futuros reclama competencia sobre los mercados de predicción.",
+          "fr": "Le régulateur des contrats à terme revendique sa compétence sur les marchés prédictifs.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance",
+        "droit"
+      ],
+      "attention": "On dit aussi simplement « futuros » (« el mercado de futuros »).",
+      "voir": [
+        "prediccion-derivado"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Mercados de predicción », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Mercado_de_predicci%C3%B3n"
+    },
+    {
+      "id": "prediccion-derivado",
+      "terme": "derivado",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "produit dérivé"
+      ],
+      "definition_es": "Instrumento financiero cuyo valor depende de otro activo o de un acontecimiento.",
+      "exemples": [
+        {
+          "es": "El debate es si estos contratos son derivados financieros o simples apuestas.",
+          "fr": "Le débat porte sur la question de savoir si ces contrats sont des dérivés financiers ou de simples paris.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance",
+        "droit"
+      ],
+      "attention": null,
+      "voir": [
+        "prediccion-contrato-de-futuros"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-criptomoneda",
+      "terme": "criptomoneda",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "cryptomonnaie"
+      ],
+      "definition_es": "Moneda digital que funciona sobre una cadena de bloques, sin banco central.",
+      "exemples": [
+        {
+          "es": "Varios mercados de predicción funcionan con criptomonedas para operar fuera del sistema bancario.",
+          "fr": "Plusieurs marchés prédictifs fonctionnent en cryptomonnaies pour opérer hors du système bancaire.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "crypto"
+      ],
+      "attention": null,
+      "voir": [
+        "prediccion-cadena-de-bloques",
+        "prediccion-moneda-estable"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Polymarket », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Polymarket"
+    },
+    {
+      "id": "prediccion-cadena-de-bloques",
+      "terme": "cadena de bloques",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "chaîne de blocs (blockchain)"
+      ],
+      "definition_es": "Registro digital compartido en el que las operaciones quedan anotadas de forma que no se pueden alterar.",
+      "exemples": [
+        {
+          "es": "Cada apuesta queda registrada en la cadena de bloques y cualquiera puede consultarla.",
+          "fr": "Chaque pari est enregistré sur la chaîne de blocs et chacun peut le consulter.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "crypto"
+      ],
+      "attention": "L’anglicisme « blockchain » est plus fréquent dans la presse que « cadena de bloques ».",
+      "voir": [
+        "prediccion-criptomoneda",
+        "prediccion-oraculo"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-moneda-estable",
+      "terme": "moneda estable",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "stablecoin",
+        "cryptomonnaie stable"
+      ],
+      "definition_es": "Criptomoneda cuyo valor está ligado a una moneda tradicional, normalmente el dólar.",
+      "exemples": [
+        {
+          "es": "Las apuestas se realizan en una moneda estable vinculada al dólar.",
+          "fr": "Les paris se font dans une cryptomonnaie stable adossée au dollar.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "crypto"
+      ],
+      "attention": "L’anglicisme « stablecoin » domine dans la presse spécialisée.",
+      "voir": [
+        "prediccion-criptomoneda"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "prediccion-volumen-negociado",
+      "terme": "volumen negociado",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "volume échangé"
+      ],
+      "definition_es": "Cantidad total de dinero que ha cambiado de manos en un mercado durante un periodo.",
+      "exemples": [
+        {
+          "es": "El volumen negociado en los mercados electorales se multiplicó por diez en el último mes de campaña.",
+          "fr": "Le volume échangé sur les marchés électoraux a été multiplié par dix au dernier mois de campagne.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [
+        "prediccion-negociar"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-negociar",
+      "terme": "negociar",
+      "article": null,
+      "genre": null,
+      "categorie": "verbe",
+      "traductions": [
+        "échanger",
+        "négocier (des titres)"
+      ],
+      "definition_es": "Comprar y vender títulos o contratos en un mercado.",
+      "exemples": [
+        {
+          "es": "En la plataforma se negocian acciones sobre elecciones, deportes y datos económicos.",
+          "fr": "Sur la plateforme s’échangent des parts sur des élections, des sports et des données économiques.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "finance"
+      ],
+      "attention": "Faux ami partiel : en finance, « negociar » veut dire échanger, traiter (des titres), pas seulement « négocier » un accord.",
+      "voir": [
+        "prediccion-volumen-negociado"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Polymarket », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Polymarket"
+    },
+    {
+      "id": "prediccion-posicion",
+      "terme": "posición",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "position"
+      ],
+      "definition_es": "Conjunto de contratos que tiene un participante a favor de un resultado; se puede cerrar vendiéndolos antes de la resolución.",
+      "exemples": [
+        {
+          "es": "Un solo usuario acumulaba una posición de varios millones a favor del «sí».",
+          "fr": "Un seul utilisateur cumulait une position de plusieurs millions en faveur du « oui ».",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-interes-abierto",
+      "terme": "interés abierto",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "intérêt ouvert (open interest)",
+        "positions ouvertes"
+      ],
+      "definition_es": "Número o valor total de contratos todavía abiertos en un mercado, sin liquidar.",
+      "exemples": [
+        {
+          "es": "El interés abierto en el mercado sobre la final superaba los veinte millones.",
+          "fr": "L’intérêt ouvert sur le marché de la finale dépassait les vingt millions.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "prediccion-sabiduria-de-las-masas",
+      "terme": "sabiduría de las masas",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "sagesse des foules"
+      ],
+      "definition_es": "Idea de que la estimación conjunta de muchas personas suele ser más acertada que la de un experto aislado.",
+      "exemples": [
+        {
+          "es": "Sus defensores invocan la sabiduría de las masas para justificar el valor informativo de los precios.",
+          "fr": "Leurs défenseurs invoquent la sagesse des foules pour justifier la valeur informative des prix.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "théorie"
+      ],
+      "attention": "On trouve aussi « sabiduría de los grupos » ou « de las multitudes ».",
+      "voir": [],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "prediccion-evento",
+      "terme": "evento",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "événement"
+      ],
+      "definition_es": "Acontecimiento futuro sobre el que se abre un mercado o se ofrecen apuestas.",
+      "exemples": [
+        {
+          "es": "La plataforma lista eventos sobre política, economía, deporte y cultura.",
+          "fr": "La plateforme propose des événements sur la politique, l’économie, le sport et la culture.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "marché"
+      ],
+      "attention": "Dans l’usage soigné espagnol, on préfère parfois « acontecimiento » ; « evento » est très courant, surtout en Amérique latine.",
+      "voir": [
+        "prediccion-contrato-de-evento"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-orden-de-mercado",
+      "terme": "orden de mercado",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "ordre au marché"
+      ],
+      "definition_es": "Orden de compra o de venta que se ejecuta de inmediato al mejor precio disponible.",
+      "exemples": [
+        {
+          "es": "Una orden de mercado grande puede mover mucho el precio si hay poca liquidez.",
+          "fr": "Un gros ordre au marché peut faire beaucoup bouger le prix s’il y a peu de liquidité.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [
+        "prediccion-orden-limitada",
+        "prediccion-liquidez"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-comision",
+      "terme": "comisión",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "commission (frais)"
+      ],
+      "definition_es": "Cantidad o porcentaje que cobra una plataforma por cada operación.",
+      "exemples": [
+        {
+          "es": "La plataforma no cobra comisión por operar, pero sí por retirar fondos.",
+          "fr": "La plateforme ne prend pas de commission sur les transactions, mais en prend une sur les retraits.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "finance"
+      ],
+      "attention": "Aussi : commission (comité), et commission au sens de pot-de-vin (« cobrar comisiones »).",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-informacion-privilegiada",
+      "terme": "información privilegiada",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "information privilégiée"
+      ],
+      "definition_es": "Información no pública que da ventaja a quien la tiene para comprar o vender; usarla es ilegal en los mercados financieros.",
+      "exemples": [
+        {
+          "es": "Las apuestas masivas horas antes del anuncio hicieron sospechar del uso de información privilegiada.",
+          "fr": "Les mises massives quelques heures avant l’annonce ont fait soupçonner l’usage d’informations privilégiées.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "finance",
+        "fraude"
+      ],
+      "attention": "Le délit lui-même se dit souvent « uso de información privilegiada » (délit d’initié).",
+      "voir": [
+        "prediccion-manipulacion-del-mercado"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-manipulacion-del-mercado",
+      "terme": "manipulación del mercado",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "manipulation de marché"
+      ],
+      "definition_es": "Operaciones destinadas a alterar artificialmente los precios para engañar a otros participantes.",
+      "exemples": [
+        {
+          "es": "Los expertos advierten del riesgo de manipulación del mercado en las apuestas electorales con poca liquidez.",
+          "fr": "Les experts mettent en garde contre le risque de manipulation de marché dans les paris électoraux peu liquides.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "finance",
+        "fraude"
+      ],
+      "attention": null,
+      "voir": [
+        "prediccion-informacion-privilegiada",
+        "prediccion-liquidez"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-encuesta",
+      "terme": "encuesta",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "sondage",
+        "enquête d’opinion"
+      ],
+      "definition_es": "Estudio de opinión hecho preguntando a una muestra de personas; se compara a menudo con los mercados de predicción.",
+      "exemples": [
+        {
+          "es": "Los mercados de predicción y las encuestas coincidían en dar por ganador al mismo candidato.",
+          "fr": "Les marchés prédictifs et les sondages s’accordaient à donner le même candidat gagnant.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "élections"
+      ],
+      "attention": "Synonyme fréquent : « sondeo ». Une « encuesta a pie de urna » est un sondage sortie des urnes.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "prediccion-rentabilidad",
+      "terme": "rentabilidad",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "rendement",
+        "rentabilité"
+      ],
+      "definition_es": "Ganancia que produce una inversión en relación con lo invertido, expresada en porcentaje.",
+      "exemples": [
+        {
+          "es": "Comprar el «sí» a 20 centavos ofrece una rentabilidad del 400 % si el resultado se cumple.",
+          "fr": "Acheter le « oui » à 20 cents offre un rendement de 400 % si le résultat se réalise.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    }
+  ]
+}

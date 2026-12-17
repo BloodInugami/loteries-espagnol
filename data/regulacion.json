@@ -1,0 +1,1162 @@
+{
+  "theme": {
+    "id": "regulacion",
+    "titre_es": "Regulación y juego responsable",
+    "titre_fr": "Régulation et jeu responsable"
+  },
+  "entrees": [
+    {
+      "id": "regulacion-regulacion-del-juego",
+      "terme": "regulación del juego",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "régulation des jeux d’argent"
+      ],
+      "definition_es": "Conjunto de normas que ordenan la actividad de juego; en España, su ley estatal es la Ley 13/2011.",
+      "exemples": [
+        {
+          "es": "La reforma de la regulación del juego endurece las reglas de publicidad.",
+          "fr": "La réforme de la régulation des jeux d’argent durcit les règles de publicité.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "droit"
+      ],
+      "attention": "« Juego » seul désigne souvent, dans la presse, les jeux d’argent dans leur ensemble (« el sector del juego »).",
+      "voir": [
+        "regulacion-ordenacion-del-juego"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), titre de la loi, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-ordenacion-del-juego",
+      "terme": "ordenación del juego",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "régulation (encadrement) des jeux"
+      ],
+      "definition_es": "Organización y control público de la actividad de juego; da nombre al organismo regulador español.",
+      "exemples": [
+        {
+          "es": "La ordenación del juego corresponde al órgano competente de la Administración General del Estado.",
+          "fr": "L’encadrement des jeux relève de l’organe compétent de l’Administration générale de l’État.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "droit",
+        "institution"
+      ],
+      "attention": "Faux ami : « ordenación » n’a rien à voir avec l’ordination religieuse ; c’est l’organisation, l’encadrement.",
+      "voir": [
+        "regulacion-dgoj"
+      ],
+      "confiance": "verifie",
+      "source": "Site de la DGOJ, page d’accueil, consulté le 17/12/2026 : https://www.ordenacionjuego.es/"
+    },
+    {
+      "id": "regulacion-dgoj",
+      "terme": "DGOJ",
+      "article": "la",
+      "genre": "f",
+      "categorie": "sigle",
+      "traductions": [
+        "Direction générale de la régulation des jeux (Espagne)"
+      ],
+      "definition_es": "Dirección General de Ordenación del Juego: autoridad que regula, autoriza y supervisa el juego de ámbito estatal en España.",
+      "exemples": [
+        {
+          "es": "La DGOJ ha abierto un expediente sancionador a un operador sin licencia.",
+          "fr": "La DGOJ a ouvert une procédure de sanction contre un opérateur sans licence.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "institution"
+      ],
+      "attention": "Rattachée en 2026 au ministère des Droits sociaux, de la Consommation et de l’Agenda 2030 ; le ministère de tutelle a changé plusieurs fois.",
+      "voir": [
+        "regulacion-comision-nacional-del-juego",
+        "regulacion-ordenacion-del-juego"
+      ],
+      "confiance": "verifie",
+      "source": "Site de la DGOJ, page d’accueil, consulté le 17/12/2026 : https://www.ordenacionjuego.es/ ; Real Decreto 958/2020 de comunicaciones comerciales de las actividades de juego (BOE), art. 3 f, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2020-13495"
+    },
+    {
+      "id": "regulacion-comision-nacional-del-juego",
+      "terme": "Comisión Nacional del Juego",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "Commission nationale des jeux (prévue par la loi de 2011)"
+      ],
+      "definition_es": "Organismo regulador previsto por la Ley 13/2011; sus funciones las ejerce la Dirección General de Ordenación del Juego.",
+      "exemples": [
+        {
+          "es": "Son funciones de la Comisión Nacional del Juego otorgar los títulos habilitantes y velar por el cumplimiento de la ley.",
+          "fr": "La Commission nationale des jeux a pour fonctions d’accorder les titres d’autorisation et de veiller au respect de la loi.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "institution"
+      ],
+      "attention": "Le nom figure toujours dans la loi, mais c’est la DGOJ qui exerce ces fonctions en pratique.",
+      "voir": [
+        "regulacion-dgoj"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 21 et disposition additionnelle 9, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-operador",
+      "terme": "operador",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "opérateur (de jeux)"
+      ],
+      "definition_es": "Persona física o jurídica habilitada para organizar, explotar o desarrollar actividades de juego.",
+      "exemples": [
+        {
+          "es": "Se entiende por operador de juego la persona física o jurídica que se encuentre habilitada para desarrollar actividades de juego.",
+          "fr": "On entend par opérateur de jeu la personne physique ou morale habilitée à exercer des activités de jeu.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "droit",
+        "opérateur"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-titulo-habilitante",
+        "apuestas-casa-de-apuestas"
+      ],
+      "confiance": "verifie",
+      "source": "Real Decreto 958/2020 de comunicaciones comerciales de las actividades de juego (BOE), art. 3 j, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2020-13495"
+    },
+    {
+      "id": "regulacion-titulo-habilitante",
+      "terme": "título habilitante",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "titre d’autorisation",
+        "titre habilitant"
+      ],
+      "definition_es": "Permiso administrativo que permite ejercer una actividad de juego: las licencias y las autorizaciones.",
+      "exemples": [
+        {
+          "es": "Son títulos habilitantes las licencias y autorizaciones de actividades de juego.",
+          "fr": "Constituent des titres d’autorisation les licences et autorisations d’activités de jeu.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "droit",
+        "licence"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-licencia-general",
+        "regulacion-licencia-singular",
+        "regulacion-autorizacion"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 9.1, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-licencia-general",
+      "terme": "licencia general",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "licence générale"
+      ],
+      "definition_es": "Licencia que habilita a un operador para una categoría de juego (por ejemplo, apuestas u otros juegos).",
+      "exemples": [
+        {
+          "es": "El operador deberá obtener una licencia general para cada modalidad de juego.",
+          "fr": "L’opérateur devra obtenir une licence générale pour chaque catégorie de jeu.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "licence"
+      ],
+      "attention": "En Espagne, la licence générale vise une catégorie ; chaque jeu précis demande ensuite une licence singulière.",
+      "voir": [
+        "regulacion-licencia-singular"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 10, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-licencia-singular",
+      "terme": "licencia singular",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "licence spécifique (par type de jeu)"
+      ],
+      "definition_es": "Licencia que autoriza a explotar un tipo de juego concreto dentro de una licencia general.",
+      "exemples": [
+        {
+          "es": "La explotación de cada tipo de juego requerirá el otorgamiento de una licencia singular.",
+          "fr": "L’exploitation de chaque type de jeu nécessitera l’octroi d’une licence spécifique.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "licence"
+      ],
+      "attention": "« Singular » veut dire ici particulier, propre à un jeu, et non « singulier » au sens d’étrange.",
+      "voir": [
+        "regulacion-licencia-general"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 11, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-autorizacion",
+      "terme": "autorización",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "autorisation"
+      ],
+      "definition_es": "En la ley española, permiso previo para juegos ocasionales o esporádicos, como algunos concursos o rifas.",
+      "exemples": [
+        {
+          "es": "La celebración de juegos ocasionales queda sometida a autorización previa.",
+          "fr": "L’organisation de jeux occasionnels est soumise à autorisation préalable.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "licence"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-titulo-habilitante"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 12, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-juego-responsable",
+      "terme": "juego responsable",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "jeu responsable"
+      ],
+      "definition_es": "Conjunto de políticas y prácticas para que el juego no cause daños: información, prevención, límites y protección de los grupos vulnerables.",
+      "exemples": [
+        {
+          "es": "Las políticas de juego responsable deberán tener en cuenta la protección de los menores y de las personas vulnerables.",
+          "fr": "Les politiques de jeu responsable devront prendre en compte la protection des mineurs et des personnes vulnérables.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "jeu responsable"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-juego-seguro",
+        "regulacion-ludopatia"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 8.1, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-juego-seguro",
+      "terme": "juego seguro",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "jeu sûr",
+        "jeu sécurisé"
+      ],
+      "definition_es": "Expresión usada por la DGOJ para el juego autorizado, con garantías para el jugador y medidas de protección.",
+      "exemples": [
+        {
+          "es": "La campaña de juego seguro recuerda que solo los operadores con licencia ofrecen garantías.",
+          "fr": "La campagne « jeu sûr » rappelle que seuls les opérateurs agréés offrent des garanties.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "jeu responsable"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-juego-responsable"
+      ],
+      "confiance": "verifie",
+      "source": "Site de la DGOJ, page RGIAJ, consulté le 17/12/2026 : https://www.ordenacionjuego.es/participantes-juego/juego-seguro/rgiaj"
+    },
+    {
+      "id": "regulacion-ludopatia",
+      "terme": "ludopatía",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "addiction au jeu",
+        "jeu pathologique"
+      ],
+      "definition_es": "Trastorno psicológico que lleva a una persona a jugar y apostar de forma repetida y sin control.",
+      "exemples": [
+        {
+          "es": "Las asociaciones de afectados por la ludopatía alertan del aumento de casos entre menores de 25 años.",
+          "fr": "Les associations de victimes de l’addiction au jeu alertent sur la hausse des cas chez les moins de 25 ans.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "jeu responsable",
+        "santé"
+      ],
+      "attention": "Synonyme : « ludomanía ». Les textes médicaux parlent plutôt de « trastorno por juego ».",
+      "voir": [
+        "regulacion-ludopata",
+        "regulacion-juego-responsable"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Ludopatía », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Ludopat%C3%ADa"
+    },
+    {
+      "id": "regulacion-ludopata",
+      "terme": "ludópata",
+      "article": "el",
+      "genre": "m/f",
+      "categorie": "nom",
+      "traductions": [
+        "joueur pathologique",
+        "personne addict au jeu"
+      ],
+      "definition_es": "Persona que siente un impulso irresistible de jugar a juegos de azar pese al daño que le causa.",
+      "exemples": [
+        {
+          "es": "El perfil del ludópata ha cambiado con el juego en el móvil.",
+          "fr": "Le profil du joueur pathologique a changé avec le jeu sur mobile.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "jeu responsable",
+        "santé"
+      ],
+      "attention": "Invariable en genre : « el ludópata, la ludópata ».",
+      "voir": [
+        "regulacion-ludopatia"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « ludópata », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/lud%C3%B3pata"
+    },
+    {
+      "id": "regulacion-autoprohibicion",
+      "terme": "autoprohibición",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "auto-interdiction (de jeu)"
+      ],
+      "definition_es": "Derecho de una persona a pedir que se le prohíba participar en las actividades de juego, mediante su inscripción en el RGIAJ.",
+      "exemples": [
+        {
+          "es": "La autoprohibición es la facultad de una persona de solicitar que le sea prohibida la participación en las actividades de juego.",
+          "fr": "L’auto-interdiction est la faculté d’une personne de demander que la participation aux activités de jeu lui soit interdite.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "jeu responsable",
+        "droit"
+      ],
+      "attention": "Piège : à ne pas confondre avec « autoexclusión », qui ne restreint que temporairement l’accès à un compte de jeu.",
+      "voir": [
+        "regulacion-autoexclusion",
+        "regulacion-rgiaj"
+      ],
+      "confiance": "verifie",
+      "source": "Real Decreto 958/2020 de comunicaciones comerciales de las actividades de juego (BOE), art. 3 e, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2020-13495 ; Site de la DGOJ, page RGIAJ, consulté le 17/12/2026 : https://www.ordenacionjuego.es/participantes-juego/juego-seguro/rgiaj"
+    },
+    {
+      "id": "regulacion-autoexclusion",
+      "terme": "autoexclusión",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "auto-exclusion (temporaire, d’un compte)"
+      ],
+      "definition_es": "Facultad de una persona de pedir que se le restrinja temporalmente el acceso a su cuenta de juego.",
+      "exemples": [
+        {
+          "es": "La autoexclusión permite al jugador restringir temporalmente el acceso a su cuenta de juego.",
+          "fr": "L’auto-exclusion permet au joueur de restreindre temporairement l’accès à son compte de jeu.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "jeu responsable",
+        "droit"
+      ],
+      "attention": "Piège : en Espagne, « autoexclusión » (temporaire, chez un opérateur) n’est pas « autoprohibición » (inscription au registre national). Ailleurs, « autoexclusión » sert souvent pour les deux.",
+      "voir": [
+        "regulacion-autoprohibicion",
+        "casino-cuenta-de-juego"
+      ],
+      "confiance": "verifie",
+      "source": "Real Decreto 958/2020 de comunicaciones comerciales de las actividades de juego (BOE), art. 3 d, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2020-13495"
+    },
+    {
+      "id": "regulacion-rgiaj",
+      "terme": "RGIAJ",
+      "article": "el",
+      "genre": "m",
+      "categorie": "sigle",
+      "traductions": [
+        "registre national des interdits de jeu (Espagne)"
+      ],
+      "definition_es": "Registro General de Interdicciones de Acceso al Juego: la inscripción impide el acceso a los juegos de ámbito estatal.",
+      "exemples": [
+        {
+          "es": "La inscripción en el RGIAJ impide el acceso del inscrito a los juegos de ámbito estatal.",
+          "fr": "L’inscription au RGIAJ empêche la personne inscrite d’accéder aux jeux de compétence nationale.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "jeu responsable",
+        "institution"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-autoprohibicion"
+      ],
+      "confiance": "verifie",
+      "source": "Site de la DGOJ, page RGIAJ, consulté le 17/12/2026 : https://www.ordenacionjuego.es/participantes-juego/juego-seguro/rgiaj ; Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 22.1 b, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-menor-de-edad",
+      "terme": "menor de edad",
+      "article": "el",
+      "genre": "m/f",
+      "categorie": "nom",
+      "traductions": [
+        "mineur"
+      ],
+      "definition_es": "Persona que no ha alcanzado la mayoría de edad; tiene prohibido participar en los juegos.",
+      "exemples": [
+        {
+          "es": "Se prohíbe la participación en los juegos a los menores de edad y a los incapacitados legalmente.",
+          "fr": "La participation aux jeux est interdite aux mineurs et aux personnes juridiquement incapables.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "protection"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 6.2 a, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-verificacion-de-identidad",
+      "terme": "verificación de identidad",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "vérification d’identité"
+      ],
+      "definition_es": "Comprobación de que el jugador es quien dice ser y es mayor de edad antes de poder jugar o cobrar.",
+      "exemples": [
+        {
+          "es": "Los operadores deben completar la verificación de identidad antes del primer cobro.",
+          "fr": "Les opérateurs doivent achever la vérification d’identité avant le premier retrait.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "protection",
+        "en ligne"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-menor-de-edad"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "regulacion-limite-de-deposito",
+      "terme": "límite de depósito",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "limite de dépôt"
+      ],
+      "definition_es": "Cantidad máxima que un jugador puede ingresar en su cuenta de juego en un periodo determinado.",
+      "exemples": [
+        {
+          "es": "El jugador puede reducir su límite de depósito en cualquier momento, pero no subirlo al instante.",
+          "fr": "Le joueur peut abaisser sa limite de dépôt à tout moment, mais pas la relever immédiatement.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "protection",
+        "en ligne"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-deposito"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "regulacion-comunicaciones-comerciales",
+      "terme": "comunicaciones comerciales",
+      "article": "las",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "communications commerciales (publicité au sens large)"
+      ],
+      "definition_es": "Toda forma de publicidad, patrocinio o promoción de un operador; término que usan la ley y el decreto españoles.",
+      "exemples": [
+        {
+          "es": "Las comunicaciones comerciales de los operadores de juego se harán con sentido de la responsabilidad social.",
+          "fr": "Les communications commerciales des opérateurs de jeu se feront avec un sens de la responsabilité sociale.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "publicité",
+        "droit"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-publicidad",
+        "regulacion-patrocinio",
+        "regulacion-promocion",
+        "regulacion-franja-horaria"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 7 bis.1, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280 ; Real Decreto 958/2020 de comunicaciones comerciales de las actividades de juego (BOE), titre, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2020-13495"
+    },
+    {
+      "id": "regulacion-publicidad",
+      "terme": "publicidad",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "publicité"
+      ],
+      "definition_es": "Comunicación destinada a dar a conocer y promover un juego o un operador.",
+      "exemples": [
+        {
+          "es": "Queda prohibida la publicidad, patrocinio o promoción de los juegos de azar sin el título habilitante correspondiente.",
+          "fr": "La publicité, le parrainage ou la promotion des jeux de hasard sans titre d’autorisation correspondant sont interdits.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "publicité"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-comunicaciones-comerciales"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 7.1, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-patrocinio",
+      "terme": "patrocinio",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "parrainage",
+        "sponsoring"
+      ],
+      "definition_es": "Apoyo económico a un club, un acontecimiento o un programa a cambio de visibilidad de la marca.",
+      "exemples": [
+        {
+          "es": "Los clubes de fútbol buscan nuevos patrocinadores tras las restricciones al patrocinio de las casas de apuestas.",
+          "fr": "Les clubs de football cherchent de nouveaux sponsors après les restrictions imposées au parrainage par les bookmakers.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "publicité",
+        "sport"
+      ],
+      "attention": "La personne ou l’entreprise qui parraine : « patrocinador ».",
+      "voir": [
+        "regulacion-comunicaciones-comerciales"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 7.2 c, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-promocion",
+      "terme": "promoción",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "promotion (bonus, offres)"
+      ],
+      "definition_es": "En el juego, bonos, bonificaciones, descuentos o regalos de apuestas o partidas que ofrece un operador.",
+      "exemples": [
+        {
+          "es": "Se consideran promociones los bonos, bonificaciones, descuentos y regalos de apuestas o partidas.",
+          "fr": "Sont considérés comme promotions les bonus, bonifications, remises et paris ou parties offerts.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "publicité",
+        "bonus"
+      ],
+      "attention": null,
+      "voir": [
+        "casino-bono-de-bienvenida",
+        "regulacion-comunicaciones-comerciales"
+      ],
+      "confiance": "verifie",
+      "source": "Real Decreto 958/2020 de comunicaciones comerciales de las actividades de juego (BOE), art. 3 b, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2020-13495"
+    },
+    {
+      "id": "regulacion-franja-horaria",
+      "terme": "franja horaria",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "tranche horaire"
+      ],
+      "definition_es": "Intervalo de horas en el que se permite o se prohíbe emitir cierta publicidad; en España, la del juego en televisión y radio se limita en general a la madrugada.",
+      "exemples": [
+        {
+          "es": "Las comunicaciones comerciales en servicios audiovisuales únicamente podrán emitirse entre la 01:00 y las 05:00 horas.",
+          "fr": "Les communications commerciales dans les services audiovisuels ne pourront être diffusées qu’entre 1 h et 5 h.",
+          "style": "reglementaire"
+        },
+        {
+          "es": "Fuera de esa franja horaria, los anuncios de apuestas han desaparecido de la televisión.",
+          "fr": "En dehors de cette tranche horaire, les publicités pour les paris ont disparu de la télévision.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "publicité",
+        "droit"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-comunicaciones-comerciales"
+      ],
+      "confiance": "verifie",
+      "source": "Real Decreto 958/2020 de comunicaciones comerciales de las actividades de juego (BOE), art. 18.1, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2020-13495"
+    },
+    {
+      "id": "regulacion-blanqueo-de-capitales",
+      "terme": "blanqueo de capitales",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "blanchiment de capitaux"
+      ],
+      "definition_es": "Operaciones para dar apariencia legal a dinero de origen ilícito; los operadores deben aplicar medidas para prevenirlo.",
+      "exemples": [
+        {
+          "es": "Los operadores deberán cumplir la normativa de prevención del blanqueo de capitales y de la financiación del terrorismo.",
+          "fr": "Les opérateurs devront respecter la réglementation sur la prévention du blanchiment de capitaux et du financement du terrorisme.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "droit",
+        "fraude"
+      ],
+      "attention": "En Amérique latine, on dit plutôt « lavado de dinero » ou « lavado de activos ».",
+      "voir": [
+        "regulacion-lavado-de-dinero"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 10.5 a, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-lavado-de-dinero",
+      "terme": "lavado de dinero",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "blanchiment d’argent"
+      ],
+      "definition_es": "En América Latina, nombre habitual del blanqueo de capitales; también se dice «lavado de activos».",
+      "exemples": [
+        {
+          "es": "La investigación por lavado de dinero alcanza a varias salas de juego de la capital.",
+          "fr": "L’enquête pour blanchiment d’argent touche plusieurs salles de jeux de la capitale.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "droit",
+        "fraude"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-blanqueo-de-capitales"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "regulacion-regimen-sancionador",
+      "terme": "régimen sancionador",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "régime des sanctions"
+      ],
+      "definition_es": "Conjunto de normas que definen las infracciones y las sanciones correspondientes.",
+      "exemples": [
+        {
+          "es": "El régimen sancionador clasifica las infracciones en muy graves, graves y leves.",
+          "fr": "Le régime des sanctions classe les infractions en très graves, graves et légères.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "droit",
+        "sanction"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-infraccion-muy-grave",
+        "regulacion-multa"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), titre VI, art. 37.2, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-infraccion-muy-grave",
+      "terme": "infracción muy grave",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "infraction très grave"
+      ],
+      "definition_es": "Categoría más alta de infracción; incluye, por ejemplo, operar sin título habilitante.",
+      "exemples": [
+        {
+          "es": "Las infracciones muy graves serán sancionadas con multa de un millón a cincuenta millones de euros.",
+          "fr": "Les infractions très graves seront sanctionnées d’une amende d’un à cinquante millions d’euros.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "sanction"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-regimen-sancionador",
+        "regulacion-multa"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 39 et 42.3, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-multa",
+      "terme": "multa",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "amende"
+      ],
+      "definition_es": "Sanción que consiste en pagar una cantidad de dinero.",
+      "exemples": [
+        {
+          "es": "La DGOJ impuso una multa millonaria a una web que ofrecía casino sin licencia.",
+          "fr": "La DGOJ a infligé une amende de plusieurs millions à un site qui proposait du casino sans licence.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "sanction"
+      ],
+      "attention": "Faux ami à éviter : « multa » ne veut pas dire « multiple ». « Millonaria » = qui se chiffre en millions.",
+      "voir": [
+        "regulacion-infraccion-muy-grave"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 42.3, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-juego-ilegal",
+      "terme": "juego ilegal",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "jeu illégal"
+      ],
+      "definition_es": "Oferta de juego sin título habilitante; en internet, webs que operan sin licencia del país.",
+      "exemples": [
+        {
+          "es": "El regulador ordenó bloquear decenas de webs de juego ilegal.",
+          "fr": "Le régulateur a ordonné le blocage de dizaines de sites de jeu illégal.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "illégal"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-titulo-habilitante",
+        "regulacion-multa"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "regulacion-homologacion",
+      "terme": "homologación",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "homologation",
+        "certification"
+      ],
+      "definition_es": "Aprobación oficial de que un material o sistema de juego cumple los requisitos técnicos.",
+      "exemples": [
+        {
+          "es": "El operador deberá obtener las homologaciones de material de juego que resulten exigibles.",
+          "fr": "L’opérateur devra obtenir les homologations du matériel de jeu qui seront exigées.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "technique",
+        "droit"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-material-de-juego",
+        "casino-generador-numeros-aleatorios"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 16.2, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-material-de-juego",
+      "terme": "material de juego",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "matériel de jeu"
+      ],
+      "definition_es": "Equipos, programas y sistemas que se usan para ofrecer juegos; su fabricación y distribución están reguladas.",
+      "exemples": [
+        {
+          "es": "Constituye infracción la comercialización de material de juego no homologado.",
+          "fr": "La commercialisation de matériel de jeu non homologué constitue une infraction.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "technique",
+        "droit"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-homologacion"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 40 l, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-juegos-suerte-envite-azar",
+      "terme": "juegos de suerte, envite o azar",
+      "article": null,
+      "genre": null,
+      "categorie": "expression",
+      "traductions": [
+        "jeux de hasard et d’argent"
+      ],
+      "definition_es": "Fórmula jurídica tradicional en España para designar todos los juegos con apuestas de dinero.",
+      "exemples": [
+        {
+          "es": "Queda prohibida la promoción de los juegos de suerte, envite o azar sin autorización.",
+          "fr": "La promotion des jeux de hasard et d’argent sans autorisation est interdite.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "droit"
+      ],
+      "attention": null,
+      "voir": [
+        "casino-envite",
+        "casino-juego-de-azar"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 7.1, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-concurso",
+      "terme": "concurso",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "concours (jeu payant)"
+      ],
+      "definition_es": "En la ley española, juego en el que se participa pagando (por ejemplo, con una llamada o un SMS) para optar a un premio, a menudo en televisión o radio.",
+      "exemples": [
+        {
+          "es": "Los concursos en los que la participación conlleve un desembolso económico quedan incluidos en el ámbito de la ley.",
+          "fr": "Les concours dont la participation implique une dépense entrent dans le champ de la loi.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "droit"
+      ],
+      "attention": "Sens juridique précis : un « concurso » payant est un jeu d’argent. Dans la langue courante, c’est aussi un jeu télévisé ou un concours de recrutement (« concurso público »).",
+      "voir": [
+        "loterias-rifa"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 3 e, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "regulacion-comunidad-autonoma",
+      "terme": "comunidad autónoma",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "communauté autonome (région espagnole)"
+      ],
+      "definition_es": "Región con autogobierno en España; las comunidades regulan el juego presencial en su territorio.",
+      "exemples": [
+        {
+          "es": "Cada comunidad autónoma fija sus propias distancias mínimas entre salones de juego y colegios.",
+          "fr": "Chaque communauté autonome fixe ses propres distances minimales entre salles de jeux et écoles.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "institution"
+      ],
+      "attention": "Abrégé « CC. AA. » au pluriel. Le jeu en ligne national relève de l’État (DGOJ), le jeu en salle des communautés.",
+      "voir": [
+        "regulacion-dgoj",
+        "economia-juego-presencial"
+      ],
+      "confiance": "verifie",
+      "source": null
+    }
+  ]
+}

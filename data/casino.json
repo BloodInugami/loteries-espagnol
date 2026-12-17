@@ -1,0 +1,1103 @@
+{
+  "theme": {
+    "id": "casino",
+    "titre_es": "Casino y juego online",
+    "titre_fr": "Casino et jeux en ligne"
+  },
+  "entrees": [
+    {
+      "id": "casino-casino",
+      "terme": "casino",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "casino"
+      ],
+      "definition_es": "Local dedicado a los juegos de azar, como la ruleta, las cartas o las máquinas.",
+      "exemples": [
+        {
+          "es": "El casino de la ciudad registró su mejor año desde la pandemia.",
+          "fr": "Le casino de la ville a enregistré sa meilleure année depuis la pandémie.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "casino",
+        "lieu"
+      ],
+      "attention": "Ancien sens, encore vivant dans certains noms : cercle, club social (« el Casino de Madrid »).",
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « casino », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/casino"
+    },
+    {
+      "id": "casino-casino-en-linea",
+      "terme": "casino en línea",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "casino en ligne"
+      ],
+      "definition_es": "Oferta de juegos de casino a través de internet.",
+      "exemples": [
+        {
+          "es": "El casino en línea ya genera más ingresos que las apuestas deportivas en varios mercados.",
+          "fr": "Le casino en ligne génère déjà plus de revenus que les paris sportifs sur plusieurs marchés.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "casino",
+        "en ligne"
+      ],
+      "attention": "On lit aussi « casino online », très fréquent dans la presse et la publicité.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "casino-tragaperras",
+      "terme": "tragaperras",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "machine à sous"
+      ],
+      "definition_es": "Máquina de juego de azar en la que se apuesta dinero para intentar ganar un premio en efectivo.",
+      "exemples": [
+        {
+          "es": "Los bares con tragaperras deberán reforzar el control de acceso de menores.",
+          "fr": "Les bars équipés de machines à sous devront renforcer le contrôle de l’accès des mineurs.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "machine"
+      ],
+      "attention": "Invariable : « una tragaperras, dos tragaperras ». Littéralement « avale-sous » (« perra » = ancienne petite pièce). En Amérique latine : « tragamonedas ».",
+      "voir": [
+        "casino-tragamonedas"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « tragaperras », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/tragaperras"
+    },
+    {
+      "id": "casino-tragamonedas",
+      "terme": "tragamonedas",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "machine à sous"
+      ],
+      "definition_es": "En América Latina, máquina de juego de azar en la que se apuesta dinero para ganar un premio en efectivo.",
+      "exemples": [
+        {
+          "es": "Las salas de tragamonedas reabrieron con aforo limitado.",
+          "fr": "Les salles de machines à sous ont rouvert avec une jauge limitée.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "machine"
+      ],
+      "attention": "Invariable, comme « tragaperras » en Espagne. On rencontre aussi le masculin (« el tragamonedas »).",
+      "voir": [
+        "casino-tragaperras"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « tragamonedas », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/tragamonedas ; Wikipedia (es), « Máquinas tragamonedas », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/M%C3%A1quina_tragamonedas"
+    },
+    {
+      "id": "casino-salon-de-juego",
+      "terme": "salón de juego",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "salle de jeux"
+      ],
+      "definition_es": "Local abierto al público con máquinas de juego y, a veces, terminales de apuestas.",
+      "exemples": [
+        {
+          "es": "Los salones de juego deberán respetar una distancia mínima respecto de los centros educativos.",
+          "fr": "Les salles de jeux devront respecter une distance minimale par rapport aux établissements scolaires.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "lieu"
+      ],
+      "attention": "Les règles d’implantation (distances, horaires) relèvent des communautés autonomes et varient de l’une à l’autre.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Máquinas tragamonedas », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/M%C3%A1quina_tragamonedas"
+    },
+    {
+      "id": "casino-crupier",
+      "terme": "crupier",
+      "article": "el",
+      "genre": "m/f",
+      "categorie": "nom",
+      "traductions": [
+        "croupier",
+        "croupière"
+      ],
+      "definition_es": "Persona que dirige el juego en una mesa de casino y controla las apuestas.",
+      "exemples": [
+        {
+          "es": "La escuela forma a crupieres para los casinos de la costa.",
+          "fr": "L’école forme des croupiers pour les casinos de la côte.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "casino",
+        "métier"
+      ],
+      "attention": "Pluriel : « crupieres ». La graphie française « croupier » se voit aussi.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « crupier », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/crupier"
+    },
+    {
+      "id": "casino-ficha",
+      "terme": "ficha",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "jeton"
+      ],
+      "definition_es": "Pieza que sustituye al dinero en las mesas de un casino.",
+      "exemples": [
+        {
+          "es": "El jugador cambió sus fichas por dinero antes de abandonar la sala.",
+          "fr": "Le joueur a échangé ses jetons contre de l’argent avant de quitter la salle.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "casino"
+      ],
+      "attention": "Autres sens très courants : fiche (« ficha técnica »), pièce d’un jeu de société.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « ficha », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/ficha"
+    },
+    {
+      "id": "casino-tapete-verde",
+      "terme": "tapete verde",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "tapis vert",
+        "table de jeu"
+      ],
+      "definition_es": "Mesa de juegos de azar; por extensión, el mundo del juego de casino.",
+      "exemples": [
+        {
+          "es": "El torneo reunió a los mejores jugadores del tapete verde.",
+          "fr": "Le tournoi a réuni les meilleurs joueurs du tapis vert.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "casino"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « tapete », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/tapete"
+    },
+    {
+      "id": "casino-ruleta",
+      "terme": "ruleta",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "roulette"
+      ],
+      "definition_es": "Juego de casino en el que una bola gira sobre una rueda numerada y se apuesta al número o al color en que caerá.",
+      "exemples": [
+        {
+          "es": "La ruleta en vivo es uno de los juegos más populares del casino en línea.",
+          "fr": "La roulette en direct est l’un des jeux les plus populaires du casino en ligne.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "casino",
+        "jeu de table"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « ruleta », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/ruleta ; Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 3 f, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "casino-pleno",
+      "terme": "pleno",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "plein (mise sur un seul numéro)"
+      ],
+      "definition_es": "En la ruleta, apuesta a un solo número, la que mejor se paga.",
+      "exemples": [
+        {
+          "es": "Ganó con un pleno al 17 y lo celebró toda la sala.",
+          "fr": "Il a gagné avec un plein sur le 17 et toute la salle l’a fêté.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "jeu de table"
+      ],
+      "attention": "Ne pas confondre avec le « pleno al quince » de la quiniela, ni avec « pleno » au sens d’assemblée plénière.",
+      "voir": [
+        "casino-ruleta",
+        "loterias-pleno-al-15"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "casino-banca",
+      "terme": "banca",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "banque (au jeu)"
+      ],
+      "definition_es": "En un juego de azar, quien recibe las apuestas y paga los premios frente a los jugadores; suele ser el casino.",
+      "exemples": [
+        {
+          "es": "En el blackjack, el jugador compite contra la banca, no contra los demás jugadores.",
+          "fr": "Au blackjack, le joueur affronte la banque, pas les autres joueurs.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "casino"
+      ],
+      "attention": "Hors du jeu, « la banca » = le secteur bancaire.",
+      "voir": [
+        "casino-la-banca-siempre-gana",
+        "casino-ventaja-de-la-casa"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « banca », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/banca"
+    },
+    {
+      "id": "casino-la-banca-siempre-gana",
+      "terme": "la banca siempre gana",
+      "article": null,
+      "genre": null,
+      "categorie": "expression",
+      "traductions": [
+        "la banque gagne toujours"
+      ],
+      "definition_es": "Frase hecha: a largo plazo, el casino o el operador siempre obtiene beneficio.",
+      "exemples": [
+        {
+          "es": "Los expertos en juego responsable lo resumen así: la banca siempre gana.",
+          "fr": "Les spécialistes du jeu responsable le résument ainsi : la banque gagne toujours.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "expression",
+        "casino"
+      ],
+      "attention": null,
+      "voir": [
+        "casino-banca",
+        "casino-ventaja-de-la-casa"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "casino-ventaja-de-la-casa",
+      "terme": "ventaja de la casa",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "avantage de la maison"
+      ],
+      "definition_es": "Porcentaje medio de lo apostado que el casino gana a largo plazo en un juego determinado.",
+      "exemples": [
+        {
+          "es": "La ventaja de la casa en la ruleta europea ronda el 2,7 %.",
+          "fr": "L’avantage de la maison à la roulette européenne est d’environ 2,7 %.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "casino",
+        "probabilité"
+      ],
+      "attention": null,
+      "voir": [
+        "casino-banca",
+        "casino-rtp"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "casino-rtp",
+      "terme": "RTP",
+      "article": "el",
+      "genre": "m",
+      "categorie": "sigle",
+      "traductions": [
+        "taux de retour au joueur (TRJ)"
+      ],
+      "definition_es": "Porcentaje teórico de lo apostado en una máquina o juego que se devuelve a los jugadores en premios, a largo plazo.",
+      "exemples": [
+        {
+          "es": "El juego anuncia un RTP del 96 %, lo que no garantiza nada en una sesión concreta.",
+          "fr": "Le jeu affiche un TRJ de 96 %, ce qui ne garantit rien sur une session donnée.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "machine",
+        "probabilité"
+      ],
+      "attention": "Sigle anglais (return to player) ; en espagnol on lit aussi « porcentaje de retorno al jugador ».",
+      "voir": [
+        "casino-ventaja-de-la-casa"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "casino-bote-progresivo",
+      "terme": "bote progresivo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "jackpot progressif"
+      ],
+      "definition_es": "Premio que crece con cada apuesta hasta que alguien lo gana, a menudo compartido entre varias máquinas o casinos.",
+      "exemples": [
+        {
+          "es": "El bote progresivo superó el millón de euros antes de caer en una sala de la costa.",
+          "fr": "Le jackpot progressif a dépassé le million d’euros avant de tomber dans une salle de la côte.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "technique",
+      "tags": [
+        "machine",
+        "gain"
+      ],
+      "attention": null,
+      "voir": [
+        "loterias-bote"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "casino-generador-numeros-aleatorios",
+      "terme": "generador de números aleatorios",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "générateur de nombres aléatoires"
+      ],
+      "definition_es": "Programa que produce los resultados de los juegos en línea y de las máquinas; debe estar homologado.",
+      "exemples": [
+        {
+          "es": "El generador de números aleatorios deberá ser certificado por un laboratorio independiente.",
+          "fr": "Le générateur de nombres aléatoires devra être certifié par un laboratoire indépendant.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "technique",
+        "en ligne"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-homologacion"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "casino-poquer",
+      "terme": "póquer",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "poker"
+      ],
+      "definition_es": "Juego de cartas en el que los jugadores apuestan entre sí según el valor de sus manos.",
+      "exemples": [
+        {
+          "es": "Otros juegos, como por ejemplo el póquer o la ruleta, requerirán licencia singular.",
+          "fr": "Les autres jeux, comme le poker ou la roulette, nécessiteront une licence spécifique.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "jeu de table",
+        "cartes"
+      ],
+      "attention": "Graphies : « póquer » (recommandée) et « póker ».",
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 3 f, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "casino-torneo",
+      "terme": "torneo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "tournoi"
+      ],
+      "definition_es": "Competición con inscripción en la que los jugadores se eliminan hasta que quedan los ganadores, como en el póquer.",
+      "exemples": [
+        {
+          "es": "El torneo de póquer en línea batió su récord de inscritos.",
+          "fr": "Le tournoi de poker en ligne a battu son record d’inscrits.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "cartes"
+      ],
+      "attention": null,
+      "voir": [
+        "casino-poquer"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "casino-bingo",
+      "terme": "bingo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "bingo",
+        "loto (jeu de salle)"
+      ],
+      "definition_es": "Juego de azar en el que se sacan bolas numeradas de un bombo y gana quien completa antes su cartón. También, el local donde se juega y el premio principal.",
+      "exemples": [
+        {
+          "es": "Las salas de bingo intentan atraer a un público más joven con el bingo electrónico.",
+          "fr": "Les salles de bingo tentent d’attirer un public plus jeune avec le bingo électronique.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "bingo"
+      ],
+      "attention": "Trois sens : le jeu, la salle (« ir al bingo ») et le gain principal (« cantar bingo »).",
+      "voir": [
+        "casino-carton",
+        "casino-linea"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « bingo », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/bingo ; Wikipedia (es), « Bingo », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Bingo"
+    },
+    {
+      "id": "casino-carton",
+      "terme": "cartón",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "carton (de bingo)"
+      ],
+      "definition_es": "Tarjeta con números que el jugador va marcando en el bingo.",
+      "exemples": [
+        {
+          "es": "El precio del cartón no ha cambiado en diez años.",
+          "fr": "Le prix du carton n’a pas changé en dix ans.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "bingo"
+      ],
+      "attention": "Sens courant : carton (matériau), cartouche (de cigarettes).",
+      "voir": [
+        "casino-bingo"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « bingo », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/bingo"
+    },
+    {
+      "id": "casino-linea",
+      "terme": "línea",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "ligne (gain au bingo)"
+      ],
+      "definition_es": "En el bingo, premio menor que gana quien completa antes una fila de su cartón.",
+      "exemples": [
+        {
+          "es": "Cantó línea en la primera partida y bingo en la tercera.",
+          "fr": "Il a fait une ligne à la première partie et bingo à la troisième.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "bingo"
+      ],
+      "attention": null,
+      "voir": [
+        "casino-bingo",
+        "casino-carton"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "casino-juego-de-azar",
+      "terme": "juego de azar",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "jeu de hasard"
+      ],
+      "definition_es": "Juego en el que el resultado depende de la suerte y no de la habilidad del jugador.",
+      "exemples": [
+        {
+          "es": "Queda prohibida la publicidad de los juegos de azar sin la correspondiente autorización.",
+          "fr": "La publicité des jeux de hasard sans autorisation correspondante est interdite.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "droit"
+      ],
+      "attention": null,
+      "voir": [
+        "casino-envite",
+        "regulacion-juegos-suerte-envite-azar"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 7.1, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "casino-envite",
+      "terme": "envite",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "mise",
+        "relance (aux cartes)"
+      ],
+      "definition_es": "Apuesta, sobre todo en los juegos de cartas; hoy aparece en la expresión legal «juegos de suerte, envite o azar».",
+      "exemples": [
+        {
+          "es": "Se prohíbe la promoción de los juegos de suerte, envite o azar sin el título habilitante correspondiente.",
+          "fr": "La promotion des jeux de hasard et d’argent sans titre d’autorisation correspondant est interdite.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "droit",
+        "cartes"
+      ],
+      "attention": "Mot vieilli dans l’usage courant, mais toujours présent dans les textes de loi.",
+      "voir": [
+        "casino-juego-de-azar",
+        "casino-ordago"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « envite », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/envite ; Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 7.1, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "casino-ordago",
+      "terme": "órdago",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "tapis (mise de tout le jeu au mus)",
+        "coup de poker (au figuré)"
+      ],
+      "definition_es": "En el mus, apuesta de todo el juego; en la prensa, desafío o ultimátum arriesgado: «lanzar un órdago».",
+      "exemples": [
+        {
+          "es": "La patronal del juego lanzó un órdago al Gobierno con la amenaza de recurrir el decreto.",
+          "fr": "Le patronat du jeu a lancé un coup de poker au gouvernement en menaçant d’attaquer le décret.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "cartes",
+        "presse"
+      ],
+      "attention": "Le sens figuré est très fréquent dans la presse politique et économique espagnole.",
+      "voir": [
+        "casino-envite"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « órdago », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/%C3%B3rdago"
+    },
+    {
+      "id": "casino-tahur",
+      "terme": "tahúr",
+      "article": "el",
+      "genre": "m/f",
+      "categorie": "nom",
+      "traductions": [
+        "joueur invétéré",
+        "tricheur au jeu"
+      ],
+      "definition_es": "Persona muy aficionada a los juegos de azar, a menudo con la idea de que hace trampas. Femenino: tahúra.",
+      "exemples": [
+        {
+          "es": "La novela retrata a un tahúr que lo pierde todo en una noche.",
+          "fr": "Le roman dépeint un joueur invétéré qui perd tout en une nuit.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "joueur"
+      ],
+      "attention": null,
+      "voir": [
+        "casino-timbero"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « timbero », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/timbero (donne « tahúr » comme synonyme)"
+    },
+    {
+      "id": "casino-timbero",
+      "terme": "timbero",
+      "article": "el",
+      "genre": "m/f",
+      "categorie": "nom",
+      "traductions": [
+        "joueur invétéré (Argentine)"
+      ],
+      "definition_es": "En Argentina y Uruguay, persona que juega habitualmente a juegos de azar.",
+      "exemples": [
+        {
+          "es": "El personaje es un timbero que apuesta el sueldo en el hipódromo.",
+          "fr": "Le personnage est un joueur invétéré qui parie son salaire à l’hippodrome.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "AR"
+      ],
+      "registre": "familier",
+      "tags": [
+        "joueur"
+      ],
+      "attention": null,
+      "voir": [
+        "casino-timba",
+        "casino-tahur"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « timbero », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/timbero"
+    },
+    {
+      "id": "casino-timba",
+      "terme": "timba",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "jeu d’argent",
+        "partie (souvent clandestine)"
+      ],
+      "definition_es": "En Argentina, el conjunto de los juegos de azar con apuestas; también, una partida de juego, a menudo ilegal.",
+      "exemples": [
+        {
+          "es": "La policía desarticuló una timba clandestina en el sótano de un bar.",
+          "fr": "La police a démantelé une partie clandestine dans le sous-sol d’un bar.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "AR",
+        "ES"
+      ],
+      "registre": "familier",
+      "tags": [
+        "joueur",
+        "illégal"
+      ],
+      "attention": null,
+      "voir": [
+        "casino-timbero"
+      ],
+      "confiance": "a_verifier",
+      "source": "Wiktionary (es), entrée « timba », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/timba (sens marqué lunfardo, argentin ; l’usage espagnol n’y est pas attesté)"
+    },
+    {
+      "id": "casino-dados",
+      "terme": "dados",
+      "article": "los",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "dés"
+      ],
+      "definition_es": "Piezas cúbicas con puntos del uno al seis que se lanzan en algunos juegos de azar.",
+      "exemples": [
+        {
+          "es": "Los dados siguen presentes en las mesas de algunos casinos americanos.",
+          "fr": "Les dés sont toujours présents sur les tables de certains casinos américains.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "jeu de table"
+      ],
+      "attention": "Singulier « el dado ». Ne pas confondre avec « dado » (participe de « dar », donné).",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "casino-apuesta-minima",
+      "terme": "apuesta mínima",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "mise minimale"
+      ],
+      "definition_es": "Cantidad más baja que se puede apostar en una mesa o en un juego.",
+      "exemples": [
+        {
+          "es": "Algunas mesas bajan la apuesta mínima a cinco euros entre semana.",
+          "fr": "Certaines tables abaissent la mise minimale à cinq euros en semaine.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "casino"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "casino-cuenta-de-juego",
+      "terme": "cuenta de juego",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "compte de jeu (compte joueur)"
+      ],
+      "definition_es": "Cuenta personal que el jugador abre con un operador en línea para depositar, apostar y cobrar.",
+      "exemples": [
+        {
+          "es": "La autoexclusión permite restringir temporalmente el acceso a la cuenta de juego.",
+          "fr": "L’auto-exclusion permet de restreindre temporairement l’accès au compte de jeu.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "en ligne"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-autoexclusion",
+        "economia-deposito"
+      ],
+      "confiance": "verifie",
+      "source": "Real Decreto 958/2020 de comunicaciones comerciales de las actividades de juego (BOE), art. 3 d, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2020-13495"
+    },
+    {
+      "id": "casino-bono-de-bienvenida",
+      "terme": "bono de bienvenida",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "bonus de bienvenue"
+      ],
+      "definition_es": "Promoción que ofrece un operador a los nuevos clientes, por ejemplo dinero extra al hacer el primer depósito.",
+      "exemples": [
+        {
+          "es": "El decreto restringió los bonos de bienvenida, una de las principales vías de captación.",
+          "fr": "Le décret a restreint les bonus de bienvenue, l’un des principaux moyens d’attirer des clients.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "bonus",
+        "publicité"
+      ],
+      "attention": "Une partie des restrictions du décret de 2020 sur les bonus a été annulée par le Tribunal suprême en 2024 : vérifier l’état du droit avant de citer une règle précise.",
+      "voir": [
+        "regulacion-promocion",
+        "casino-requisito-de-apuesta"
+      ],
+      "confiance": "verifie",
+      "source": "Real Decreto 958/2020 de comunicaciones comerciales de las actividades de juego (BOE), art. 3 b (« bonos, bonificaciones… »), consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2020-13495"
+    },
+    {
+      "id": "casino-requisito-de-apuesta",
+      "terme": "requisito de apuesta",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "exigence de mise (rollover)"
+      ],
+      "definition_es": "Número de veces que hay que apostar el importe de un bono antes de poder retirar las ganancias.",
+      "exemples": [
+        {
+          "es": "El bono tiene un requisito de apuesta de 30 veces, lo que casi impide cobrarlo.",
+          "fr": "Le bonus est assorti d’une exigence de mise de 30 fois, ce qui empêche presque de l’encaisser.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "bonus"
+      ],
+      "attention": "L’anglicisme « rollover » est très courant dans les conditions des opérateurs.",
+      "voir": [
+        "casino-bono-de-bienvenida"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "casino-giros-gratis",
+      "terme": "giros gratis",
+      "article": "los",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "tours gratuits (free spins)"
+      ],
+      "definition_es": "Tiradas en una máquina de casino en línea que el operador regala como promoción.",
+      "exemples": [
+        {
+          "es": "Las campañas de giros gratis se dirigían sobre todo a usuarios inactivos.",
+          "fr": "Les campagnes de tours gratuits visaient surtout les utilisateurs inactifs.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "bonus",
+        "machine"
+      ],
+      "attention": null,
+      "voir": [
+        "casino-bono-de-bienvenida"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "casino-maquina-recreativa",
+      "terme": "máquina recreativa con premio",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "machine de jeu à gains (bars)"
+      ],
+      "definition_es": "En España, máquina de juego con premio en dinero instalada en bares y salones, regulada por cada comunidad autónoma.",
+      "exemples": [
+        {
+          "es": "Las máquinas recreativas con premio solo podrán instalarse en los establecimientos autorizados.",
+          "fr": "Les machines de jeu à gains ne pourront être installées que dans les établissements autorisés.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "machine",
+        "droit"
+      ],
+      "attention": "Dans les textes régionaux espagnols, on parle aussi de « máquinas de tipo B ».",
+      "voir": [
+        "casino-tragaperras"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    }
+  ]
+}

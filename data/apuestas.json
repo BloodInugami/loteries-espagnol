@@ -1,0 +1,1081 @@
+{
+  "theme": {
+    "id": "apuestas",
+    "titre_es": "Apuestas deportivas",
+    "titre_fr": "Paris sportifs"
+  },
+  "entrees": [
+    {
+      "id": "apuestas-apuesta",
+      "terme": "apuesta",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "pari",
+        "mise"
+      ],
+      "definition_es": "Actividad en la que se arriesga dinero sobre el resultado de un acontecimiento incierto; también, la cantidad arriesgada.",
+      "exemples": [
+        {
+          "es": "Se entiende por apuesta aquella actividad de juego en la que se arriesgan cantidades de dinero sobre resultados inciertos.",
+          "fr": "On entend par pari toute activité de jeu dans laquelle des sommes d’argent sont risquées sur des résultats incertains.",
+          "style": "reglementaire"
+        },
+        {
+          "es": "La apuesta media por usuario apenas supera los diez euros.",
+          "fr": "La mise moyenne par utilisateur dépasse à peine dix euros.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "pari"
+      ],
+      "attention": "Désigne à la fois le pari (l’activité) et la mise (la somme). Le contexte tranche.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « apuesta », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/apuesta ; Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 3 c, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "apuestas-apostar",
+      "terme": "apostar",
+      "article": null,
+      "genre": null,
+      "categorie": "verbe",
+      "traductions": [
+        "parier",
+        "miser"
+      ],
+      "definition_es": "Arriesgar dinero sobre el resultado de algo; se construye con «a» o «por»: apostar a un caballo, apostar por la victoria local.",
+      "exemples": [
+        {
+          "es": "Cada vez más jóvenes apuestan desde el móvil durante los partidos.",
+          "fr": "De plus en plus de jeunes parient depuis leur téléphone pendant les matchs.",
+          "style": "presse"
+        },
+        {
+          "es": "Apostar durante el partido es ya la forma de juego más habitual entre los menores de 30 años.",
+          "fr": "Parier pendant le match est déjà la façon de jouer la plus courante chez les moins de 30 ans.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "pari"
+      ],
+      "attention": "« Apostar por » s’emploie aussi au figuré : miser sur, faire le choix de (« el Gobierno apuesta por la prevención »).",
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « apostar », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/apostar"
+    },
+    {
+      "id": "apuestas-apostante",
+      "terme": "apostante",
+      "article": "el",
+      "genre": "m/f",
+      "categorie": "nom",
+      "traductions": [
+        "parieur",
+        "parieuse"
+      ],
+      "definition_es": "Persona que hace una apuesta. Es el término que usa la ley española.",
+      "exemples": [
+        {
+          "es": "En la apuesta de contrapartida, el apostante apuesta contra un operador de juego.",
+          "fr": "Dans le pari à cote, le parieur joue contre un opérateur de jeu.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "pari",
+        "droit"
+      ],
+      "attention": "Dans la langue courante, on dit aussi « apostador » ; « apostante » est le terme des textes juridiques.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « apostante », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/apostante ; Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 3 c.2, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "apuestas-casa-de-apuestas",
+      "terme": "casa de apuestas",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "bookmaker",
+        "opérateur de paris"
+      ],
+      "definition_es": "Empresa que ofrece apuestas, en un local o por internet, y fija las cuotas.",
+      "exemples": [
+        {
+          "es": "Los locales de las casas de apuestas se concentran en los barrios con menor renta.",
+          "fr": "Les salles des opérateurs de paris se concentrent dans les quartiers aux revenus les plus faibles.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "pari",
+        "opérateur"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-operador"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-apuesta-deportiva",
+      "terme": "apuesta deportiva",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "pari sportif"
+      ],
+      "definition_es": "Apuesta en la que se intenta predecir el resultado de una competición deportiva.",
+      "exemples": [
+        {
+          "es": "La apuesta deportiva en línea es el segmento que más crece del mercado regulado.",
+          "fr": "Le pari sportif en ligne est le segment du marché régulé qui croît le plus vite.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "pari",
+        "sport"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Apuesta deportiva », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Apuesta_deportiva"
+    },
+    {
+      "id": "apuestas-cuota",
+      "terme": "cuota",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "cote"
+      ],
+      "definition_es": "Número que indica cuánto se gana por cada unidad apostada si se acierta.",
+      "exemples": [
+        {
+          "es": "La cuota de la victoria visitante bajó de 3,40 a 2,10 en pocas horas.",
+          "fr": "La cote de la victoire à l’extérieur est passée de 3,40 à 2,10 en quelques heures.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "pari",
+        "cote"
+      ],
+      "attention": "Piège : hors des paris, « cuota » veut dire quote-part, cotisation ou quota (« cuota de mercado » = part de marché). Au Mexique, on parle aussi de « momios » pour les cotes.",
+      "voir": [
+        "apuestas-cuota-decimal",
+        "apuestas-pagar",
+        "economia-cuota-de-mercado"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Apuesta deportiva », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Apuesta_deportiva"
+    },
+    {
+      "id": "apuestas-cuota-decimal",
+      "terme": "cuota decimal",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "cote décimale"
+      ],
+      "definition_es": "Forma de expresar la cuota como un número que, multiplicado por lo apostado, da la cantidad total que se cobra.",
+      "exemples": [
+        {
+          "es": "Con una cuota decimal de 2,50, una apuesta de diez euros devuelve veinticinco.",
+          "fr": "Avec une cote décimale de 2,50, une mise de dix euros rapporte vingt-cinq euros.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "cote"
+      ],
+      "attention": null,
+      "voir": [
+        "apuestas-cuota",
+        "apuestas-probabilidad"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-momio",
+      "terme": "momio",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "cote (Mexique)"
+      ],
+      "definition_es": "En México, cuota de una apuesta; se usa sobre todo en plural: «los momios».",
+      "exemples": [
+        {
+          "es": "Los momios dan como favorito al equipo local para la final.",
+          "fr": "Les cotes donnent l’équipe locale favorite pour la finale.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "MX"
+      ],
+      "registre": "courant",
+      "tags": [
+        "cote"
+      ],
+      "attention": "En Espagne, « momio » est un mot familier pour une aubaine, une affaire obtenue sans effort.",
+      "voir": [
+        "apuestas-cuota"
+      ],
+      "confiance": "a_verifier",
+      "source": "Wiktionary (es), entrée « momio », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/momio (n’indique pas le sens de cote, seulement celui d’aubaine)"
+    },
+    {
+      "id": "apuestas-pagar",
+      "terme": "pagar",
+      "article": null,
+      "genre": null,
+      "categorie": "verbe",
+      "traductions": [
+        "être coté à",
+        "rapporter"
+      ],
+      "definition_es": "En las apuestas, dicho de un resultado: tener una cuota determinada. «El empate se paga a 3,20».",
+      "exemples": [
+        {
+          "es": "La victoria del equipo revelación se pagaba a 5.000 contra uno al inicio de la temporada.",
+          "fr": "La victoire de l’équipe révélation était cotée à 5 000 contre un en début de saison.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "cote",
+        "presse"
+      ],
+      "attention": null,
+      "voir": [
+        "apuestas-cuota"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-probabilidad",
+      "terme": "probabilidad implícita",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "probabilité implicite"
+      ],
+      "definition_es": "Probabilidad de un resultado que se deduce de su cuota o de su precio; con cuota decimal, es 1 dividido por la cuota.",
+      "exemples": [
+        {
+          "es": "Una cuota de 4,00 equivale a una probabilidad implícita del 25 %.",
+          "fr": "Une cote de 4,00 correspond à une probabilité implicite de 25 %.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "cote",
+        "probabilité"
+      ],
+      "attention": null,
+      "voir": [
+        "apuestas-cuota-decimal",
+        "prediccion-precio"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-apuesta-simple",
+      "terme": "apuesta simple",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "pari simple"
+      ],
+      "definition_es": "Apuesta sobre un solo resultado.",
+      "exemples": [
+        {
+          "es": "La apuesta simple sigue siendo la más frecuente entre los nuevos usuarios.",
+          "fr": "Le pari simple reste le plus fréquent chez les nouveaux utilisateurs.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "pari"
+      ],
+      "attention": null,
+      "voir": [
+        "apuestas-apuesta-combinada"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-apuesta-combinada",
+      "terme": "apuesta combinada",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "pari combiné"
+      ],
+      "definition_es": "Apuesta que reúne varios pronósticos; solo se gana si se aciertan todos, y las cuotas se multiplican.",
+      "exemples": [
+        {
+          "es": "Los operadores promocionan las apuestas combinadas porque su margen es mayor.",
+          "fr": "Les opérateurs mettent en avant les paris combinés parce que leur marge est plus élevée.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "pari"
+      ],
+      "attention": null,
+      "voir": [
+        "apuestas-apuesta-simple"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-apuesta-en-directo",
+      "terme": "apuesta en directo",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "pari en direct",
+        "pari live"
+      ],
+      "definition_es": "Apuesta que se hace mientras el acontecimiento deportivo se está disputando.",
+      "exemples": [
+        {
+          "es": "Las apuestas en directo ya representan más de la mitad del volumen en fútbol.",
+          "fr": "Les paris en direct représentent déjà plus de la moitié du volume dans le football.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "pari"
+      ],
+      "attention": "En Amérique latine, on dit plutôt « apuesta en vivo ».",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-apuesta-mutua",
+      "terme": "apuesta mutua",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "pari mutuel"
+      ],
+      "definition_es": "Apuesta en la que un porcentaje de todo lo apostado se reparte entre quienes aciertan.",
+      "exemples": [
+        {
+          "es": "En la apuesta mutua, un porcentaje de la suma de las cantidades apostadas se distribuye entre los acertantes.",
+          "fr": "Dans le pari mutuel, un pourcentage de la somme des mises est réparti entre les gagnants.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "pari",
+        "droit"
+      ],
+      "attention": null,
+      "voir": [
+        "apuestas-apuesta-de-contrapartida",
+        "apuestas-apuesta-cruzada",
+        "loterias-quiniela-es"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 3 c.1, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "apuestas-apuesta-de-contrapartida",
+      "terme": "apuesta de contrapartida",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "pari à cote (fixe)"
+      ],
+      "definition_es": "Apuesta en la que el apostante juega contra el operador, que fija la cuota.",
+      "exemples": [
+        {
+          "es": "La apuesta de contrapartida es aquella en la que el apostante apuesta contra un operador de juego.",
+          "fr": "Le pari à cote est celui dans lequel le parieur joue contre un opérateur de jeu.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "pari",
+        "droit"
+      ],
+      "attention": "C’est le pari classique des bookmakers. « Contrapartida » veut dire ici contrepartie : l’opérateur est l’adversaire du parieur.",
+      "voir": [
+        "apuestas-apuesta-mutua",
+        "apuestas-apuesta-cruzada"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 3 c.2, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "apuestas-apuesta-cruzada",
+      "terme": "apuesta cruzada",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "pari croisé (bourse de paris)"
+      ],
+      "definition_es": "Apuesta entre jugadores en la que el operador solo hace de intermediario y garantiza las cantidades.",
+      "exemples": [
+        {
+          "es": "En la apuesta cruzada, el operador actúa como intermediario y garante de las cantidades apostadas.",
+          "fr": "Dans le pari croisé, l’opérateur agit comme intermédiaire et garant des sommes misées.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "pari",
+        "droit"
+      ],
+      "attention": "Correspond aux « bourses de paris » (betting exchanges) : les joueurs parient les uns contre les autres.",
+      "voir": [
+        "apuestas-apuesta-de-contrapartida",
+        "prediccion-mercado-de-prediccion"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 3 c.3, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "apuestas-pronostico",
+      "terme": "pronóstico",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "pronostic"
+      ],
+      "definition_es": "Predicción del resultado de un partido o de una competición.",
+      "exemples": [
+        {
+          "es": "Los pronósticos de la jornada dan ventaja al líder.",
+          "fr": "Les pronostics de la journée donnent l’avantage au leader.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "pari"
+      ],
+      "attention": null,
+      "voir": [
+        "apuestas-tipster"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-favorito",
+      "terme": "favorito",
+      "article": "el",
+      "genre": "m/f",
+      "categorie": "nom",
+      "traductions": [
+        "favori"
+      ],
+      "definition_es": "Equipo o participante con más posibilidades de ganar según las cuotas o los pronósticos.",
+      "exemples": [
+        {
+          "es": "El favorito cayó en la primera ronda y muchas apuestas se perdieron.",
+          "fr": "Le favori a été éliminé au premier tour et beaucoup de paris ont été perdus.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "pari"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-empate",
+      "terme": "empate",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "match nul"
+      ],
+      "definition_es": "Resultado en el que ninguno de los dos equipos gana. En las apuestas se representa con una «X».",
+      "exemples": [
+        {
+          "es": "El empate se pagaba a 3,20 antes del partido.",
+          "fr": "Le match nul était coté à 3,20 avant le match.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "résultat"
+      ],
+      "attention": null,
+      "voir": [
+        "apuestas-uno-equis-dos"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-uno-equis-dos",
+      "terme": "1X2",
+      "article": "el",
+      "genre": "m",
+      "categorie": "sigle",
+      "traductions": [
+        "1N2 (victoire domicile, nul, victoire extérieur)"
+      ],
+      "definition_es": "Apuesta sobre el resultado final: 1 gana el local, X empate, 2 gana el visitante. Se lee «uno equis dos».",
+      "exemples": [
+        {
+          "es": "El mercado 1X2 concentra todavía la mayor parte de lo apostado en fútbol.",
+          "fr": "Le marché 1N2 concentre encore l’essentiel des mises dans le football.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "résultat",
+        "marché"
+      ],
+      "attention": "En français on écrit « 1N2 » ; en espagnol, le nul s’écrit X.",
+      "voir": [
+        "apuestas-empate",
+        "apuestas-handicap-asiatico"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Hándicap asiático », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/H%C3%A1ndicap_asi%C3%A1tico"
+    },
+    {
+      "id": "apuestas-handicap-asiatico",
+      "terme": "hándicap asiático",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "handicap asiatique"
+      ],
+      "definition_es": "Apuesta en la que un equipo parte con ventaja o desventaja de goles, lo que elimina la opción del empate.",
+      "exemples": [
+        {
+          "es": "El hándicap asiático permite apostar por el favorito con una cuota más atractiva.",
+          "fr": "Le handicap asiatique permet de parier sur le favori avec une cote plus intéressante.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "marché"
+      ],
+      "attention": null,
+      "voir": [
+        "apuestas-uno-equis-dos"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Hándicap asiático », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/H%C3%A1ndicap_asi%C3%A1tico"
+    },
+    {
+      "id": "apuestas-mercado",
+      "terme": "mercado",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "marché (type de pari proposé)"
+      ],
+      "definition_es": "En las apuestas, cada tipo de apuesta que se ofrece sobre un mismo acontecimiento: resultado, goles, córneres…",
+      "exemples": [
+        {
+          "es": "Para la final se ofrecen más de 300 mercados distintos.",
+          "fr": "Pour la finale, plus de 300 marchés différents sont proposés.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "marché"
+      ],
+      "attention": "Sens spécialisé : ce n’est pas le marché économique, mais un type de pari sur un événement.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-mas-menos",
+      "terme": "más de",
+      "article": null,
+      "genre": null,
+      "categorie": "expression",
+      "traductions": [
+        "plus de (over)"
+      ],
+      "definition_es": "Apuesta a que habrá más de cierto número de goles o puntos; su contraria es «menos de». Ejemplo: más de 2,5 goles.",
+      "exemples": [
+        {
+          "es": "La apuesta a más de 2,5 goles fue la más jugada del fin de semana.",
+          "fr": "Le pari « plus de 2,5 buts » a été le plus joué du week-end.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "marché"
+      ],
+      "attention": "En anglais « over/under », souvent repris tel quel par les opérateurs.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-doble-oportunidad",
+      "terme": "doble oportunidad",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "double chance"
+      ],
+      "definition_es": "Apuesta que cubre dos de los tres resultados posibles de un partido (por ejemplo, gana el local o empate).",
+      "exemples": [
+        {
+          "es": "La doble oportunidad reduce el riesgo, pero también la cuota.",
+          "fr": "La double chance réduit le risque, mais aussi la cote.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "marché"
+      ],
+      "attention": null,
+      "voir": [
+        "apuestas-uno-equis-dos"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-resultado-exacto",
+      "terme": "resultado exacto",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "score exact"
+      ],
+      "definition_es": "Apuesta en la que hay que acertar el marcador final del partido.",
+      "exemples": [
+        {
+          "es": "Acertar el resultado exacto de la final multiplicó por diez lo apostado.",
+          "fr": "Trouver le score exact de la finale a multiplié la mise par dix.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "marché"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-ambos-marcan",
+      "terme": "ambos equipos marcan",
+      "article": null,
+      "genre": null,
+      "categorie": "expression",
+      "traductions": [
+        "les deux équipes marquent"
+      ],
+      "definition_es": "Apuesta a que los dos equipos marcarán al menos un gol cada uno.",
+      "exemples": [
+        {
+          "es": "El mercado «ambos equipos marcan» se ha popularizado en las ligas con muchos goles.",
+          "fr": "Le marché « les deux équipes marquent » s’est popularisé dans les championnats où l’on marque beaucoup.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "marché"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "apuestas-ganancia-potencial",
+      "terme": "ganancia potencial",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "gain potentiel"
+      ],
+      "definition_es": "Cantidad que se cobraría si se acierta la apuesta.",
+      "exemples": [
+        {
+          "es": "El boleto mostraba una ganancia potencial de 4.000 euros con una apuesta de diez.",
+          "fr": "Le ticket affichait un gain potentiel de 4 000 euros pour une mise de dix.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "pari",
+        "gain"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Apuesta deportiva », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Apuesta_deportiva"
+    },
+    {
+      "id": "apuestas-amano",
+      "terme": "amaño de partidos",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "trucage de matchs",
+        "match arrangé"
+      ],
+      "definition_es": "Manipulación del desarrollo o del resultado de un partido, a menudo para ganar dinero con las apuestas.",
+      "exemples": [
+        {
+          "es": "La investigación por amaño de partidos afecta a varios jugadores de categorías inferiores.",
+          "fr": "L’enquête pour trucage de matchs concerne plusieurs joueurs des divisions inférieures.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "intégrité",
+        "fraude"
+      ],
+      "attention": "On dit aussi « arreglo de partidos ». Le verbe est « amañar » (truquer).",
+      "voir": [
+        "apuestas-integridad"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Arreglo de partidos (page « Amaño de partidos ») », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Ama%C3%B1o_de_partidos"
+    },
+    {
+      "id": "apuestas-integridad",
+      "terme": "integridad",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "intégrité (des compétitions)"
+      ],
+      "definition_es": "En el deporte, garantía de que las competiciones no están manipuladas; se vigila con alertas sobre apuestas sospechosas.",
+      "exemples": [
+        {
+          "es": "Las alertas de integridad se disparan cuando las cuotas se mueven sin explicación.",
+          "fr": "Les alertes d’intégrité se déclenchent quand les cotes bougent sans explication.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "intégrité"
+      ],
+      "attention": null,
+      "voir": [
+        "apuestas-amano"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "apuestas-porra",
+      "terme": "porra",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "pronostics entre amis",
+        "cagnotte de paris"
+      ],
+      "definition_es": "Apuesta colectiva entre amigos o compañeros, en la que el que acierta se lleva todo el dinero reunido.",
+      "exemples": [
+        {
+          "es": "En muchas oficinas se organiza una porra para la final de la Copa.",
+          "fr": "Dans beaucoup de bureaux, on organise des pronostics pour la finale de la Coupe.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "familier",
+      "tags": [
+        "pari"
+      ],
+      "attention": "Autres sens : matraque, et sorte de gros beignet (churro). En Amérique latine, on dit « polla » au Chili et en Colombie.",
+      "voir": [
+        "apuestas-polla"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « porra », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/porra"
+    },
+    {
+      "id": "apuestas-polla",
+      "terme": "polla",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "pronostics collectifs",
+        "pari mutuel (Chili, Colombie)"
+      ],
+      "definition_es": "En Chile y Colombia, apuesta colectiva o juego de pronósticos; en Chile designa también un juego público de lotería.",
+      "exemples": [
+        {
+          "es": "La polla mundialista reunió a todos los empleados de la empresa.",
+          "fr": "Les pronostics de la Coupe du monde ont réuni tous les employés de l’entreprise.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "CL",
+        "CO"
+      ],
+      "registre": "familier",
+      "tags": [
+        "pari"
+      ],
+      "attention": "Piège : en Espagne et dans plusieurs pays, « polla » est un mot vulgaire (sexe masculin). À n’employer que dans les pays où le sens de pari est courant.",
+      "voir": [
+        "apuestas-porra"
+      ],
+      "confiance": "verifie",
+      "source": "Wiktionary (es), entrée « polla », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/polla"
+    },
+    {
+      "id": "apuestas-tipster",
+      "terme": "tipster",
+      "article": "el",
+      "genre": "m/f",
+      "categorie": "nom",
+      "traductions": [
+        "pronostiqueur",
+        "tipster"
+      ],
+      "definition_es": "Persona que publica o vende pronósticos de apuestas, a menudo en redes sociales.",
+      "exemples": [
+        {
+          "es": "Los tipsters que reciban una contraprestación de un operador quedarán sujetos a las normas sobre comunicaciones comerciales.",
+          "fr": "Les pronostiqueurs rémunérés par un opérateur seront soumis aux règles sur les communications commerciales.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "pari",
+        "publicité"
+      ],
+      "attention": "Anglicisme courant ; l’espagnol propose aussi « pronosticador ».",
+      "voir": [
+        "apuestas-pronostico"
+      ],
+      "confiance": "a_verifier",
+      "source": "Real Decreto 958/2020 de comunicaciones comerciales de las actividades de juego (BOE), art. 27, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2020-13495 (article lu seulement en résumé)"
+    },
+    {
+      "id": "apuestas-apuesta-hipica",
+      "terme": "apuesta hípica",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "pari hippique"
+      ],
+      "definition_es": "Apuesta sobre el resultado de carreras de caballos.",
+      "exemples": [
+        {
+          "es": "Las apuestas hípicas tienen un peso mucho menor en España que en Francia.",
+          "fr": "Les paris hippiques pèsent beaucoup moins en Espagne qu’en France.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "pari",
+        "hippisme"
+      ],
+      "attention": "« Hípico » = hippique, sans h après le p.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    }
+  ]
+}

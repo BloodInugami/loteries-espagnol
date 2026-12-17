@@ -30,9 +30,10 @@ export interface Trou {
 }
 
 export function trouverTrou(phrase: string, terme: string): Trou | null {
-  const mots = normaliserPositions(terme).split(/\s+/).filter(Boolean)
+  // La ponctuation du terme (« juegos de suerte, envite o azar ») est tolérée entre les mots.
+  const mots = normaliserPositions(terme).split(/[\s,;]+/).filter(Boolean)
   if (mots.length === 0) return null
-  const motif = new RegExp(`(?<![a-zñ])${mots.map(motifMot).join('\\s+')}(?![a-zñ])`)
+  const motif = new RegExp(`(?<![a-zñ])${mots.map(motifMot).join('[\\s,;]+')}(?![a-zñ])`)
   const m = normaliserPositions(phrase).match(motif)
   if (!m || m.index === undefined) return null
   return {

@@ -1,0 +1,1174 @@
+{
+  "theme": {
+    "id": "economia",
+    "titre_es": "Economía del sector",
+    "titre_fr": "Économie du secteur"
+  },
+  "entrees": [
+    {
+      "id": "economia-ggr",
+      "terme": "GGR",
+      "article": "el",
+      "genre": "m",
+      "categorie": "sigle",
+      "traductions": [
+        "PBJ (produit brut des jeux)",
+        "GGR"
+      ],
+      "definition_es": "Sigla inglesa de «gross gaming revenue»: lo apostado menos los premios pagados. Es el principal indicador del tamaño del sector.",
+      "exemples": [
+        {
+          "es": "El GGR del juego en línea creció un 15 % en el último trimestre.",
+          "fr": "Le PBJ des jeux en ligne a progressé de 15 % au dernier trimestre.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "indicateur"
+      ],
+      "attention": "En français : PBJ (produit brut des jeux). La loi espagnole parle d’« ingresos netos » pour cette notion, et non d’« ingresos brutos ».",
+      "voir": [
+        "economia-ingresos-netos",
+        "economia-margen-de-juego"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "economia-margen-de-juego",
+      "terme": "margen de juego",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "produit brut des jeux",
+        "marge de jeu"
+      ],
+      "definition_es": "Diferencia entre lo apostado por los jugadores y los premios pagados; equivalente al GGR.",
+      "exemples": [
+        {
+          "es": "El margen de juego de las apuestas deportivas se redujo por los buenos resultados de los favoritos.",
+          "fr": "Le produit brut des paris sportifs a baissé à cause des bons résultats des favoris.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "indicateur"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-ggr"
+      ],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "economia-ingresos-brutos",
+      "terme": "ingresos brutos",
+      "article": "los",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "recettes brutes (= total des mises, au sens de la loi)"
+      ],
+      "definition_es": "En la ley española del juego, importe total de las cantidades dedicadas a participar en el juego, es decir, todo lo apostado.",
+      "exemples": [
+        {
+          "es": "Se entienden por ingresos brutos el importe total de las cantidades que se dediquen a la participación en el juego.",
+          "fr": "On entend par recettes brutes le montant total des sommes consacrées à la participation au jeu.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "fiscalité",
+        "indicateur"
+      ],
+      "attention": "Piège : dans la loi espagnole, « ingresos brutos » = total des mises, et non le produit brut des jeux (GGR). Le GGR correspond aux « ingresos netos ».",
+      "voir": [
+        "economia-ingresos-netos",
+        "economia-ggr",
+        "economia-cantidades-apostadas"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 48.6 a, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "economia-ingresos-netos",
+      "terme": "ingresos netos",
+      "article": "los",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "recettes nettes (= mises moins gains, au sens de la loi)"
+      ],
+      "definition_es": "En la ley española del juego, lo apostado menos los premios pagados por el operador; base del impuesto para muchos juegos.",
+      "exemples": [
+        {
+          "es": "Los ingresos netos son las cantidades dedicadas a la participación en el juego, deducidos los premios satisfechos.",
+          "fr": "Les recettes nettes sont les sommes consacrées à la participation au jeu, déduction faite des gains versés.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "fiscalité",
+        "indicateur"
+      ],
+      "attention": "C’est l’équivalent juridique du GGR (produit brut des jeux), malgré le mot « netos ».",
+      "voir": [
+        "economia-ingresos-brutos",
+        "economia-ggr",
+        "economia-base-imponible"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 48.6 b, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "economia-cantidades-apostadas",
+      "terme": "cantidades apostadas",
+      "article": "las",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "sommes misées",
+        "mises"
+      ],
+      "definition_es": "Total del dinero que los jugadores arriesgan en las apuestas o en el juego.",
+      "exemples": [
+        {
+          "es": "Un porcentaje de la suma de las cantidades apostadas se distribuye entre los acertantes.",
+          "fr": "Un pourcentage de la somme des mises est réparti entre les gagnants.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "indicateur"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-ingresos-brutos",
+        "economia-premios-satisfechos"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 3 c.1, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "economia-premios-satisfechos",
+      "terme": "premios satisfechos",
+      "article": "los",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "gains versés",
+        "lots payés"
+      ],
+      "definition_es": "Premios que el operador ha pagado efectivamente a los jugadores.",
+      "exemples": [
+        {
+          "es": "De la base imponible se deducirán los premios satisfechos por el operador a los participantes.",
+          "fr": "Les gains versés par l’opérateur aux participants seront déduits de l’assiette.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "fiscalité"
+      ],
+      "attention": "« Satisfacer » a ici le sens juridique de payer, régler (une dette, un lot), et non de « satisfaire ».",
+      "voir": [
+        "economia-ingresos-netos"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 48.6 b, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "economia-deposito",
+      "terme": "depósito",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "dépôt"
+      ],
+      "definition_es": "Dinero que un jugador ingresa en su cuenta de juego; la DGOJ publica el total de depósitos del mercado en línea.",
+      "exemples": [
+        {
+          "es": "Los depósitos de los jugadores en línea aumentaron durante la Eurocopa.",
+          "fr": "Les dépôts des joueurs en ligne ont augmenté pendant l’Euro.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "indicateur",
+        "en ligne"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-retirada",
+        "regulacion-limite-de-deposito"
+      ],
+      "confiance": "verifie",
+      "source": "Site de la DGOJ, données annuelles du marché en ligne, consulté le 17/12/2026 : https://www.ordenacionjuego.es/datos-estudios/datos-juego/datos-anuales-mercado-juego-online-ambito-estatal"
+    },
+    {
+      "id": "economia-retirada",
+      "terme": "retirada",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "retrait"
+      ],
+      "definition_es": "Dinero que un jugador saca de su cuenta de juego hacia su cuenta bancaria.",
+      "exemples": [
+        {
+          "es": "Las retiradas crecieron menos que los depósitos, señal de que los jugadores pierden más de lo que cobran.",
+          "fr": "Les retraits ont moins progressé que les dépôts, signe que les joueurs perdent plus qu’ils ne gagnent.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "indicateur",
+        "en ligne"
+      ],
+      "attention": "Autres sens : retraite militaire, retrait d’un produit (« la retirada del mercado »). La retraite (pension) se dit « jubilación ».",
+      "voir": [
+        "economia-deposito"
+      ],
+      "confiance": "verifie",
+      "source": "Site de la DGOJ, données annuelles du marché en ligne, consulté le 17/12/2026 : https://www.ordenacionjuego.es/datos-estudios/datos-juego/datos-anuales-mercado-juego-online-ambito-estatal"
+    },
+    {
+      "id": "economia-impuesto-actividades-juego",
+      "terme": "impuesto sobre actividades de juego",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "impôt sur les activités de jeu (Espagne)"
+      ],
+      "definition_es": "Impuesto estatal español que grava el juego de ámbito estatal, en particular el juego en línea.",
+      "exemples": [
+        {
+          "es": "El impuesto sobre actividades de juego gravará las apuestas deportivas de contrapartida al 20 % de los ingresos netos.",
+          "fr": "L’impôt sur les activités de jeu frappera les paris sportifs à cote au taux de 20 % des recettes nettes.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "fiscalité"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-base-imponible",
+        "economia-tipo",
+        "economia-sujeto-pasivo"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 48, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "economia-base-imponible",
+      "terme": "base imponible",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "assiette (de l’impôt)"
+      ],
+      "definition_es": "Cantidad sobre la que se aplica el tipo del impuesto.",
+      "exemples": [
+        {
+          "es": "La base imponible podrá estar constituida, según cada tipo de juego, por los ingresos brutos o por los ingresos netos.",
+          "fr": "L’assiette pourra être constituée, selon chaque type de jeu, par les recettes brutes ou par les recettes nettes.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "fiscalité"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-tipo",
+        "economia-ingresos-netos"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 48.6, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "economia-tipo",
+      "terme": "tipo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "taux (d’imposition)"
+      ],
+      "definition_es": "Porcentaje que se aplica a la base imponible para calcular el impuesto; también «tipo impositivo» o «tipo de gravamen».",
+      "exemples": [
+        {
+          "es": "El tipo aplicable a las apuestas deportivas de contrapartida será del 20 por ciento.",
+          "fr": "Le taux applicable aux paris sportifs à cote sera de 20 %.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "fiscalité"
+      ],
+      "attention": "Faux ami : ici « tipo » = taux, pas « type ». Même chose pour « tipo de interés » (taux d’intérêt). En Amérique latine, on dit plutôt « tasa ».",
+      "voir": [
+        "economia-base-imponible"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 48.7, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "economia-sujeto-pasivo",
+      "terme": "sujeto pasivo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "redevable (de l’impôt)",
+        "contribuable"
+      ],
+      "definition_es": "Persona o entidad obligada a pagar un impuesto; en el impuesto sobre el juego, el operador.",
+      "exemples": [
+        {
+          "es": "Serán sujetos pasivos las personas físicas, jurídicas o entidades que operen, organicen o desarrollen las actividades gravadas.",
+          "fr": "Seront redevables les personnes physiques, morales ou entités qui exploitent, organisent ou exercent les activités imposées.",
+          "style": "reglementaire"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "fiscalité"
+      ],
+      "attention": "Rien de « passif » au sens courant : c’est celui qui doit l’impôt.",
+      "voir": [
+        "economia-impuesto-actividades-juego"
+      ],
+      "confiance": "verifie",
+      "source": "Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 48.4, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
+    },
+    {
+      "id": "economia-gravar",
+      "terme": "gravar",
+      "article": null,
+      "genre": null,
+      "categorie": "verbe",
+      "traductions": [
+        "taxer",
+        "imposer"
+      ],
+      "definition_es": "Someter algo a un impuesto: «gravar las apuestas».",
+      "exemples": [
+        {
+          "es": "El Gobierno estudia gravar más el juego en línea para financiar la prevención.",
+          "fr": "Le gouvernement envisage de taxer davantage le jeu en ligne pour financer la prévention.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "fiscalité"
+      ],
+      "attention": "Faux ami : « gravar » ne veut pas dire « graver » (qui se dit « grabar »). Le nom est « gravamen » (taxe, imposition).",
+      "voir": [
+        "economia-impuesto-actividades-juego"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-recaudacion",
+      "terme": "recaudación",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "recettes",
+        "collecte (des mises ou des impôts)"
+      ],
+      "definition_es": "Dinero que se ingresa por una actividad: las ventas de un juego, o lo que el Estado obtiene por un impuesto.",
+      "exemples": [
+        {
+          "es": "La recaudación fiscal por el juego en línea alcanzó un nuevo récord.",
+          "fr": "Les recettes fiscales tirées du jeu en ligne ont atteint un nouveau record.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "indicateur",
+        "fiscalité"
+      ],
+      "attention": "Deux sens à distinguer : recettes de ventes (« la recaudación del sorteo ») et recettes fiscales (« recaudación tributaria »).",
+      "voir": [
+        "economia-facturacion"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-facturacion",
+      "terme": "facturación",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "chiffre d’affaires"
+      ],
+      "definition_es": "Total de las ventas de una empresa o un organismo en un periodo.",
+      "exemples": [
+        {
+          "es": "El sorteo de Navidad supone en torno al 30 % de la facturación anual del operador público.",
+          "fr": "Le tirage de Noël représente environ 30 % du chiffre d’affaires annuel de l’opérateur public.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "indicateur"
+      ],
+      "attention": "Faux ami : pas « facturation » au sens d’émission de factures, mais chiffre d’affaires. Synonyme : « cifra de negocio ».",
+      "voir": [
+        "economia-cifra-de-negocio",
+        "economia-recaudacion"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Sorteo Extraordinario de Navidad », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad"
+    },
+    {
+      "id": "economia-cifra-de-negocio",
+      "terme": "cifra de negocio",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "chiffre d’affaires"
+      ],
+      "definition_es": "Importe total de las ventas de una empresa; en contabilidad, «importe neto de la cifra de negocios».",
+      "exemples": [
+        {
+          "es": "La cifra de negocio del grupo creció gracias a su filial latinoamericana.",
+          "fr": "Le chiffre d’affaires du groupe a progressé grâce à sa filiale latino-américaine.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "technique",
+      "tags": [
+        "comptabilité"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-facturacion"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-cuota-de-mercado",
+      "terme": "cuota de mercado",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "part de marché"
+      ],
+      "definition_es": "Porcentaje de las ventas de un mercado que corresponde a una empresa.",
+      "exemples": [
+        {
+          "es": "Los tres primeros operadores concentran más de la mitad de la cuota de mercado.",
+          "fr": "Les trois premiers opérateurs concentrent plus de la moitié des parts de marché.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "marché"
+      ],
+      "attention": "Piège : dans les paris, « cuota » seule veut dire « cote ».",
+      "voir": [
+        "apuestas-cuota"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-beneficio",
+      "terme": "beneficio",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "bénéfice",
+        "profit"
+      ],
+      "definition_es": "Ganancia de una empresa una vez descontados los gastos.",
+      "exemples": [
+        {
+          "es": "El operador triplicó su beneficio neto en el primer semestre.",
+          "fr": "L’opérateur a triplé son bénéfice net au premier semestre.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "comptabilité"
+      ],
+      "attention": "Aussi « bienfait, avantage » (« en beneficio de los jugadores »).",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-ejercicio",
+      "terme": "ejercicio",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "exercice (comptable)"
+      ],
+      "definition_es": "Periodo contable, normalmente de un año, al que se refieren las cuentas de una empresa.",
+      "exemples": [
+        {
+          "es": "La compañía cerró el ejercicio con pérdidas por primera vez en una década.",
+          "fr": "L’entreprise a clôturé l’exercice en perte pour la première fois en dix ans.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "comptabilité"
+      ],
+      "attention": "Autres sens : exercice physique, exercice scolaire, exercice d’un droit.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-interanual",
+      "terme": "interanual",
+      "article": null,
+      "genre": null,
+      "categorie": "adjectif",
+      "traductions": [
+        "sur un an",
+        "en glissement annuel"
+      ],
+      "definition_es": "Que compara un periodo con el mismo periodo del año anterior.",
+      "exemples": [
+        {
+          "es": "Los depósitos registraron un aumento interanual del 12 %.",
+          "fr": "Les dépôts ont enregistré une hausse de 12 % sur un an.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "indicateur",
+        "presse"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-deposito"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-cuenta-de-resultados",
+      "terme": "cuenta de resultados",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "compte de résultat"
+      ],
+      "definition_es": "Documento contable que muestra los ingresos, los gastos y el beneficio o la pérdida de un periodo.",
+      "exemples": [
+        {
+          "es": "El gasto en publicidad pesa cada vez más en la cuenta de resultados de los operadores.",
+          "fr": "Les dépenses publicitaires pèsent de plus en plus dans le compte de résultat des opérateurs.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "technique",
+      "tags": [
+        "comptabilité"
+      ],
+      "attention": "En Amérique latine, on dit plutôt « estado de resultados ».",
+      "voir": [
+        "economia-beneficio"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-gasto-publicitario",
+      "terme": "gasto publicitario",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "dépenses publicitaires"
+      ],
+      "definition_es": "Dinero que una empresa dedica a publicidad en un periodo.",
+      "exemples": [
+        {
+          "es": "El gasto publicitario del sector cayó tras la entrada en vigor del decreto de 2020.",
+          "fr": "Les dépenses publicitaires du secteur ont baissé après l’entrée en vigueur du décret de 2020.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "publicité",
+        "indicateur"
+      ],
+      "attention": null,
+      "voir": [
+        "regulacion-comunicaciones-comerciales"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-afiliacion",
+      "terme": "afiliación",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "affiliation (marketing d’affiliation)"
+      ],
+      "definition_es": "Sistema en el que webs o personas cobran una comisión por cada cliente que llevan a un operador.",
+      "exemples": [
+        {
+          "es": "Los gastos en afiliación superan ya a los de patrocinio deportivo.",
+          "fr": "Les dépenses d’affiliation dépassent déjà celles du parrainage sportif.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "publicité"
+      ],
+      "attention": "Sens courant : affiliation à la sécurité sociale ou à un parti.",
+      "voir": [],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "economia-jugador-activo",
+      "terme": "jugador activo",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "joueur actif"
+      ],
+      "definition_es": "Jugador que ha participado al menos una vez en el periodo considerado; indicador habitual de los informes del mercado.",
+      "exemples": [
+        {
+          "es": "El número de jugadores activos se mantuvo estable, pero el gasto medio por jugador subió.",
+          "fr": "Le nombre de joueurs actifs est resté stable, mais la dépense moyenne par joueur a augmenté.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "indicateur"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "a_verifier",
+      "source": null
+    },
+    {
+      "id": "economia-juego-presencial",
+      "terme": "juego presencial",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "jeu physique (en salle, en point de vente)"
+      ],
+      "definition_es": "Juego que se practica en un local físico (casino, bingo, salón, administración de loterías), por oposición al juego en línea.",
+      "exemples": [
+        {
+          "es": "El juego presencial todavía no ha recuperado los niveles anteriores a la pandemia.",
+          "fr": "Le jeu physique n’a pas encore retrouvé ses niveaux d’avant la pandémie.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "marché"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-juego-en-linea",
+        "regulacion-comunidad-autonoma"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-juego-en-linea",
+      "terme": "juego en línea",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "jeu en ligne"
+      ],
+      "definition_es": "Juego que se practica a través de internet; en la prensa se dice mucho «juego online».",
+      "exemples": [
+        {
+          "es": "El juego en línea ya supone una parte creciente del gasto de los jugadores jóvenes.",
+          "fr": "Le jeu en ligne représente déjà une part croissante des dépenses des jeunes joueurs.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "marché",
+        "en ligne"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-juego-presencial"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-monopolio",
+      "terme": "monopolio",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "monopole"
+      ],
+      "definition_es": "Situación en la que una sola entidad tiene el derecho exclusivo de ofrecer un producto o un juego.",
+      "exemples": [
+        {
+          "es": "Las loterías siguen en régimen de monopolio, mientras que las apuestas en línea están abiertas a la competencia.",
+          "fr": "Les loteries restent sous monopole, tandis que les paris en ligne sont ouverts à la concurrence.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "marché"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-concesion"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-concesion",
+      "terme": "concesión",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "concession"
+      ],
+      "definition_es": "Derecho que el Estado otorga a una entidad para explotar una actividad, como un juego, durante un tiempo y con condiciones.",
+      "exemples": [
+        {
+          "es": "La entidad tiene reconocida una concesión estatal para comercializar loterías y financiar su labor social.",
+          "fr": "L’organisme bénéficie d’une concession d’État pour commercialiser des loteries et financer son action sociale.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "marché",
+        "droit"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-monopolio",
+        "economia-labor-social"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Organización Nacional de Ciegos Españoles », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Nacional_de_Ciegos_Espa%C3%B1oles"
+    },
+    {
+      "id": "economia-labor-social",
+      "terme": "labor social",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "action sociale",
+        "œuvre sociale"
+      ],
+      "definition_es": "Actividades de ayuda a la sociedad que una entidad financia, por ejemplo con los beneficios del juego.",
+      "exemples": [
+        {
+          "es": "Los ingresos de sus loterías permiten financiar su labor social con personas ciegas.",
+          "fr": "Les recettes de ses loteries permettent de financer son action sociale auprès des personnes aveugles.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "institution"
+      ],
+      "attention": "« Labor » est féminin : « la labor ». Faux ami : pas « labeur » au sens pénible, mais travail, action.",
+      "voir": [
+        "economia-concesion",
+        "loterias-once"
+      ],
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Organización Nacional de Ciegos Españoles », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Nacional_de_Ciegos_Espa%C3%B1oles"
+    },
+    {
+      "id": "economia-canon",
+      "terme": "canon",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "redevance"
+      ],
+      "definition_es": "Cantidad que se paga periódicamente por usar o explotar algo, por ejemplo una licencia o una concesión.",
+      "exemples": [
+        {
+          "es": "La empresa abona un canon a la Administración por explotar la concesión.",
+          "fr": "L’entreprise verse une redevance à l’Administration pour exploiter la concession.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "juridique",
+      "tags": [
+        "fiscalité"
+      ],
+      "attention": "Faux ami : rien à voir avec un « canon » (arme, « cañón ») ni avec « canon de beauté », sauf dans ce dernier sens (« canon de belleza »).",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-salida-a-bolsa",
+      "terme": "salida a bolsa",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "introduction en Bourse"
+      ],
+      "definition_es": "Momento en que una empresa empieza a cotizar en el mercado de valores.",
+      "exemples": [
+        {
+          "es": "El grupo de apuestas aplaza su salida a bolsa por la incertidumbre regulatoria.",
+          "fr": "Le groupe de paris reporte son introduction en Bourse en raison de l’incertitude réglementaire.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-fusion"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-fusion",
+      "terme": "fusión",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "fusion"
+      ],
+      "definition_es": "Unión de dos empresas en una sola; en la prensa económica se habla de «fusiones y adquisiciones».",
+      "exemples": [
+        {
+          "es": "La fusión de dos operadores europeos crea el mayor grupo de apuestas en línea del continente.",
+          "fr": "La fusion de deux opérateurs européens crée le plus grand groupe de paris en ligne du continent.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-consolidacion",
+        "economia-salida-a-bolsa"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-consolidacion",
+      "terme": "consolidación",
+      "article": "la",
+      "genre": "f",
+      "categorie": "nom",
+      "traductions": [
+        "consolidation (concentration d’un secteur)"
+      ],
+      "definition_es": "Proceso por el que un sector se concentra en menos empresas, más grandes, mediante fusiones y compras.",
+      "exemples": [
+        {
+          "es": "Los analistas prevén una consolidación del sector tras la subida de impuestos.",
+          "fr": "Les analystes prévoient une consolidation du secteur après la hausse des impôts.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "finance"
+      ],
+      "attention": null,
+      "voir": [
+        "economia-fusion"
+      ],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-ebitda",
+      "terme": "ebitda",
+      "article": "el",
+      "genre": "m",
+      "categorie": "sigle",
+      "traductions": [
+        "EBITDA",
+        "excédent brut d’exploitation (approx.)"
+      ],
+      "definition_es": "Resultado de explotación antes de intereses, impuestos, depreciaciones y amortizaciones.",
+      "exemples": [
+        {
+          "es": "El ebitda del grupo mejoró gracias al recorte de los gastos de marketing.",
+          "fr": "L’EBITDA du groupe s’est amélioré grâce à la baisse des dépenses marketing.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "technique",
+      "tags": [
+        "comptabilité"
+      ],
+      "attention": "La presse espagnole l’écrit souvent en minuscules (« el ebitda »), à la manière d’un nom commun.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-repuntar",
+      "terme": "repuntar",
+      "article": null,
+      "genre": null,
+      "categorie": "verbe",
+      "traductions": [
+        "remonter",
+        "rebondir"
+      ],
+      "definition_es": "Empezar a subir de nuevo, sobre todo un indicador económico.",
+      "exemples": [
+        {
+          "es": "Las ventas de lotería repuntaron en diciembre tras un otoño flojo.",
+          "fr": "Les ventes de loterie ont rebondi en décembre après un automne morose.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES",
+        "LATAM"
+      ],
+      "registre": "courant",
+      "tags": [
+        "presse"
+      ],
+      "attention": "Nom : « repunte » (rebond). Très fréquent dans les titres économiques.",
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    },
+    {
+      "id": "economia-tesoro-publico",
+      "terme": "Tesoro Público",
+      "article": "el",
+      "genre": "m",
+      "categorie": "nom",
+      "traductions": [
+        "Trésor public"
+      ],
+      "definition_es": "Conjunto de los recursos económicos del Estado; recibe parte de los beneficios de las loterías públicas.",
+      "exemples": [
+        {
+          "es": "El operador público ingresó cientos de millones en el Tesoro Público el año pasado.",
+          "fr": "L’opérateur public a versé des centaines de millions au Trésor public l’an dernier.",
+          "style": "presse"
+        }
+      ],
+      "variantes": [
+        "ES"
+      ],
+      "registre": "courant",
+      "tags": [
+        "institution",
+        "fiscalité"
+      ],
+      "attention": null,
+      "voir": [],
+      "confiance": "verifie",
+      "source": null
+    }
+  ]
+}
