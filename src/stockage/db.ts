@@ -3,8 +3,9 @@
  * Magasins :
  *  - cartes     : état FSRS de chaque mot (clé : idMot)
  *  - reponses   : historique de toutes les réponses (pour la fiche, la série de jours, les stats)
- *  - mots_perso : mots ajoutés ou modifiés depuis l'interface (utilisé à l'étape 6)
+ *  - mots_perso : mots ajoutés ou modifiés depuis l'interface
  */
+import type { Mot } from '../donnees/types.ts'
 import type { EtatCarte, Note } from '../revision/fsrs.ts'
 
 export type Mode = 'flash-es-fr' | 'flash-fr-es' | 'qcm' | 'saisie' | 'trous'
@@ -81,4 +82,55 @@ export async function reponsesDuMot(idMot: string): Promise<Reponse[]> {
 
 export async function toutesLesReponses(): Promise<Reponse[]> {
   return attendre<Reponse[]>((await magasin('reponses')).getAll())
+}
+
+// ---------- Mots ajoutés ou modifiés depuis l'interface ----------
+
+
+export async function lireMotsPerso(): Promise<Mot[]> {
+  return attendre<Mot[]>((await magasin('mots_perso')).getAll())
+}
+
+export async function ecrireMotPerso(m: Mot): Promise<void> {
+  await attendre((await magasin('mots_perso', 'readwrite')).put(m))
+}
+
+export async function supprimerMotPerso(id: string): Promise<void> {
+  await attendre((await magasin('mots_perso', 'readwrite')).delete(id))
+}
+
+// ---------- Sauvegarde complète (export / import) ----------
+
+export interface Contenu {
+  cartes: EtatCarte[]
+  reponses: Reponse[]
+  mots_perso: Mot[]
+}
+
+export async function toutLire(): Promise<Contenu> {
+  const [cartes, reponses, mots_perso] = await Promise.all([
+    lireCartes().then((m) => [...m.values()]),
+    toutesLesReponses(),
+    lireMotsPerso(),
+  ])
+  return { cartes, reponses, mots_perso }
+}
+
+/** Remplace tout le contenu de la base par celui donné, en une seule transaction. */
+export async function toutRemplacer(c: Contenu): Promise<void> {
+  const tx = (await ouvrir()).transaction(['cartes', 'reponses', 'mots_perso'], 'readwrite')
+  const cartes = tx.objectStore('cartes')
+  const reponses = tx.objectStore('reponses')
+  const mots = tx.objectStore('mots_perso')
+  cartes.clear()
+  reponses.clear()
+  mots.clear()
+  for (const x of c.cartes) cartes.put(x)
+  // Les identifiants des réponses sont renumérotés par la base.
+  for (const { id: _id, ...r } of c.reponses) reponses.add(r)
+  for (const m of c.mots_perso) mots.put(m)
+  await new Promise<void>((resoudre, rejeter) => {
+    tx.oncomplete = () => resoudre()
+    tx.onerror = () => rejeter(tx.error)
+  })
 }

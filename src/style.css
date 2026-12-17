@@ -174,3 +174,56 @@ dd { margin: 0; }
 .historique li { padding: 0.25rem 0; border-bottom: 1px solid var(--bord); }
 .pastille { display: inline-block; min-width: 5.5em; text-align: center; font-size: 0.78rem; padding: 0.05rem 0.4rem; border-radius: 999px; border: 1px solid var(--c); color: var(--c); }
 .saisie { color: var(--discret); }
+
+/* Navigation principale : sous le titre, quatre liens qui tiennent sur un téléphone. */
+header { flex-wrap: wrap; row-gap: 0.3rem; }
+.nav { display: flex; gap: 0.2rem; width: 100%; }
+.nav a {
+  flex: 1; text-align: center; text-decoration: none; font-size: 0.9rem; font-weight: 600;
+  padding: 0.45rem 0.2rem; border-radius: 8px; color: var(--discret);
+}
+.nav a.actif { color: var(--texte); background: var(--surface-2); }
+
+.barre-fiche { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+.barre-fiche h1 { margin-bottom: 0.5rem; }
+.bouton-petit {
+  font: inherit; font-size: 0.9rem; font-weight: 600; text-decoration: none; white-space: nowrap; cursor: pointer;
+  padding: 0.45rem 0.8rem; border-radius: 999px; border: 1px solid var(--bord); background: var(--surface-2); color: var(--texte);
+}
+.badge-perso { display: inline-block; margin: 0 0 0.6rem; font-size: 0.85rem; color: var(--accent); }
+.bouton.danger { border-color: var(--faux); color: var(--faux); background: transparent; }
+.bouton.danger[data-confirme] { background: var(--faux); color: #1a0000; }
+.deux-boutons.egaux { grid-template-columns: 1fr 1fr; }
+.ligne { display: flex; gap: 0.5rem; align-items: center; }
+.ligne select { flex: 1; min-width: 0; }
+.ligne .bouton { width: auto; }
+.message:empty { display: none; }
+h3 { font-size: 1rem; margin: 1.2rem 0 0.3rem; }
+input[type='file'] { max-width: 100%; color: var(--discret); }
+
+/* Formulaire d'édition */
+.editer form { display: grid; gap: 0.8rem; }
+.champ-formulaire { display: grid; gap: 0.25rem; }
+.champ-formulaire > span { font-weight: 600; font-size: 0.95rem; }
+.champ-formulaire small { color: var(--discret); }
+.champ-formulaire input, .champ-formulaire textarea, .champ-formulaire select { width: 100%; }
+.deux-colonnes { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+fieldset { border: 1px solid var(--bord); border-radius: var(--rayon); padding: 0.6rem 0.8rem; display: grid; gap: 0.6rem; margin: 0; }
+legend { color: var(--discret); padding: 0 0.3rem; }
+.erreurs:empty { display: none; }
+.erreurs { border-left: 4px solid var(--faux); background: #3a2020; padding: 0.4rem 0.9rem; border-radius: 6px; }
+
+/* Statistiques */
+.tuiles { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.8rem; }
+.tuile { display: grid; padding: 0.8rem; border-radius: var(--rayon); background: var(--surface); border: 1px solid var(--bord); }
+.tuile strong { font-size: 1.8rem; line-height: 1.1; }
+.tuile span { color: var(--discret); font-size: 0.9rem; }
+.stats-themes { list-style: none; padding: 0; display: grid; gap: 0.9rem; }
+.barre { position: relative; height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; margin-top: 0.3rem; }
+.barre span { position: absolute; inset: 0 auto 0 0; border-radius: 999px; }
+.barre .vus { background: color-mix(in srgb, var(--accent) 35%, var(--surface-2)); }
+.barre .maitrises { background: var(--juste); }
+.legende { color: var(--discret); font-size: 0.85rem; }
+.pastille-vus, .pastille-maitrises { display: inline-block; width: 0.8em; height: 0.8em; border-radius: 50%; vertical-align: middle; }
+.pastille-vus { background: color-mix(in srgb, var(--accent) 35%, var(--surface-2)); }
+.pastille-maitrises { background: var(--juste); }

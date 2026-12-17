@@ -42,7 +42,7 @@ export function liste([themeParam]: string[]): HTMLElement {
   return h(
     'main',
     {},
-    h('h1', {}, 'Mots'),
+    h('div', { class: 'barre-fiche' }, h('h1', {}, 'Mots'), h('a', { class: 'bouton-petit', href: '#/ajouter' }, '+ Ajouter')),
     h('input', {
       type: 'search',
       class: 'recherche',

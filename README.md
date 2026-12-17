@@ -14,6 +14,18 @@ Le site est 100 % statique (Vite + TypeScript) et hébergé sur GitHub Pages. La
 - **Mots nouveaux** : 10 par jour par défaut, réglable sur l'écran Réviser.
 - **Progression** : elle est stockée dans IndexedDB, dans le navigateur. La fiche de chaque mot affiche la prochaine révision et les dernières réponses.
 
+## Statistiques, mots perso, sauvegarde
+
+- **Stats** : mots vus, mots maîtrisés (la révision espacée estime qu'ils tiennent au moins 21 jours), mots à revoir aujourd'hui, série de jours consécutifs, taux de réussite et avancement par thème.
+- **Ajouter ou modifier un mot** : bouton « + Ajouter » sur la liste, « ✏️ Modifier » sur chaque fiche. Le formulaire applique les mêmes règles que les fichiers de `data/`. Ces mots sont stockés dans le navigateur seulement : une version modifiée remplace la version d'origine sans toucher au fichier, et elle peut être annulée depuis le formulaire (« Revenir à la version d'origine »).
+- **Sauvegarde** (écran Sauvegarde) :
+  - *Exporter ma progression* télécharge un fichier JSON avec les cartes de révision, l'historique des réponses et les mots ajoutés ou modifiés ;
+  - *Importer* relit ce fichier, par exemple pour passer de l'ordinateur au téléphone. On peut **fusionner** (pour chaque mot, la révision la plus récente l'emporte et les historiques s'additionnent) ou **remplacer** toute la progression locale ;
+  - *Exporter un thème* télécharge `data/<theme>.json` avec tes ajouts et modifications intégrés, au format exact du dépôt.
+- **Hors ligne** : pas pour l'instant. Le site demande une connexion pour se charger ; la progression, elle, reste dans le navigateur.
+
+Les données de progression ne quittent jamais le navigateur, sauf quand tu télécharges toi-même un fichier de sauvegarde. Effacer les données du site dans le navigateur efface aussi la progression : exporte-la de temps en temps.
+
 ## Lancer en local
 
 Il faut Node.js 24 ou plus récent.
@@ -80,6 +92,8 @@ git push
 
 Le push sur `main` lance le workflow GitHub Actions (`.github/workflows/deploy.yml`) : tests, build, puis déploiement. Le site est à jour en deux ou trois minutes, ce qui se suit dans l'onglet **Actions** du dépôt. Si un fichier est invalide, les tests échouent et le site en ligne reste tel qu'il était.
 
+Pour verser dans le dépôt des mots ajoutés depuis l'application : écran Sauvegarde › *Exporter un thème*, remplacer `data/<theme>.json` par le fichier téléchargé, puis `npm test`, commit et push comme ci-dessus. Une fois le mot publié, la version perso stockée dans le navigateur peut être supprimée (elle reste prioritaire tant qu'elle existe).
+
 Pour ajouter un thème, il suffit de créer un nouveau fichier dans `data/` : il apparaît tout seul dans l'application.
 
 ## Déploiement
@@ -97,9 +111,9 @@ data/                vocabulaire (un JSON par thème)
 src/main.ts          point d'entrée et déclaration des écrans
 src/routeur.ts       navigation par hash (#/liste, #/mot/…), qui évite les 404 sur GitHub Pages
 src/donnees/         types, chargement et validation du vocabulaire
-src/revision/        FSRS, file du jour, tolérance aux accents, recherche des phrases à trous
+src/revision/        FSRS, file du jour, tolérance aux accents, phrases à trous, statistiques
 src/exercices/       flashcards, QCM, saisie libre, phrase à trous
-src/stockage/        IndexedDB (cartes FSRS, historique des réponses)
+src/stockage/        IndexedDB (cartes FSRS, réponses, mots perso), export et import des sauvegardes
 src/ecrans/          un fichier par écran
 src/audio.ts         prononciation (Web Speech API, es-ES ou es-MX)
 tests/               tests unitaires (node --test)

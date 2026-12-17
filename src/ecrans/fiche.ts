@@ -2,7 +2,7 @@
 import { themeDe } from '../donnees/charger.ts'
 import { VARIANTES_CONNUES } from '../donnees/types.ts'
 import { h } from '../dom.ts'
-import { motParId } from '../mots.ts'
+import { motParId, statutPerso } from '../mots.ts'
 import { badges, boutonAudio, genreLisible, termeComplet } from '../presentation.ts'
 import { delaiLisible, NOTES } from '../revision/fsrs.ts'
 import { lireCarte, reponsesDuMot, type Mode } from '../stockage/db.ts'
@@ -67,7 +67,14 @@ export async function fiche([id]: string[]): Promise<HTMLElement> {
   return h(
     'main',
     { class: 'fiche' },
-    h('a', { class: 'retour', href: '#/liste' }, '← Liste'),
+    h(
+      'div',
+      { class: 'barre-fiche' },
+      h('a', { class: 'retour', href: '#/liste' }, '← Liste'),
+      h('a', { class: 'bouton-petit', href: `#/editer/${encodeURIComponent(m.id)}` }, '✏️ Modifier'),
+    ),
+    statutPerso(m.id) &&
+      h('p', { class: 'badge-perso' }, statutPerso(m.id) === 'ajoute' ? 'Mot ajouté par toi' : 'Version modifiée par toi'),
     h('h1', {}, termeComplet(m), ' ', boutonAudio(termeComplet(m))),
     h('p', { class: 'nature' }, `${genreLisible(m)} · ${theme?.titre_es ?? m.themeId}`),
     badges(m),
