@@ -67,40 +67,8 @@
         "loterie"
       ],
       "attention": null,
-      "voir": [
-        "loterias-loteria-nacional"
-      ],
-      "confiance": "verifie",
-      "source": null
-    },
-    {
-      "id": "loterias-loteria-nacional",
-      "terme": "Lotería Nacional",
-      "article": "la",
-      "genre": "f",
-      "categorie": "nom",
-      "traductions": [
-        "Loterie nationale (espagnole)"
-      ],
-      "definition_es": "Lotería pública española de números de cinco cifras, con sorteos los jueves y los sábados y varios sorteos extraordinarios.",
-      "exemples": [
-        {
-          "es": "La Lotería Nacional sigue siendo el juego preferido de los mayores de 55 años.",
-          "fr": "La Loterie nationale reste le jeu préféré des plus de 55 ans.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES"
-      ],
-      "registre": "courant",
-      "tags": [
-        "loterie",
-        "institution"
-      ],
-      "attention": "Plusieurs pays d’Amérique latine ont aussi une « Lotería Nacional » (Mexique, par exemple) : le nom seul ne dit pas de quel pays il s’agit.",
       "voir": [],
-      "confiance": "a_verifier",
+      "confiance": "verifie",
       "source": null
     },
     {
@@ -610,7 +578,7 @@
       "definition_es": "Establecimiento autorizado para vender los juegos de la lotería pública y pagar premios.",
       "exemples": [
         {
-          "es": "La administración que vendió el Gordo ya ha colgado el cartel con el número premiado.",
+          "es": "La administración de loterías que vendió el Gordo ya ha colgado el cartel con el número premiado.",
           "fr": "Le point de vente qui a vendu le gros lot a déjà affiché le numéro gagnant.",
           "style": "presse"
         }
@@ -773,8 +741,13 @@
       "definition_es": "Dicho de un premio: ser vendido en un lugar determinado. «El Gordo ha caído en Soria».",
       "exemples": [
         {
-          "es": "El tercer premio ha caído íntegramente en una pequeña localidad del interior.",
-          "fr": "Le troisième prix est tombé en totalité dans une petite commune de l’intérieur.",
+          "es": "El Gordo cae en una pequeña localidad del interior.",
+          "fr": "Le gros lot tombe dans une petite commune de l’intérieur.",
+          "style": "presse"
+        },
+        {
+          "es": "El tercer premio ha caído íntegramente en la capital.",
+          "fr": "Le troisième prix est tombé en totalité dans la capitale.",
           "style": "presse"
         }
       ],
@@ -854,46 +827,12 @@
         "prix",
         "loto"
       ],
-      "attention": "Autres sens : boîte de conserve, bocal, canot, bond. En Amérique latine, on dit plutôt « pozo ».",
+      "attention": "Autres sens : boîte de conserve, bocal, canot, bond.",
       "voir": [
-        "loterias-pozo",
         "loterias-acertante"
       ],
       "confiance": "verifie",
       "source": "Wiktionary (es), entrée « bote », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/bote"
-    },
-    {
-      "id": "loterias-pozo",
-      "terme": "pozo",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "cagnotte",
-        "jackpot"
-      ],
-      "definition_es": "En América Latina, dinero acumulado del premio mayor de un juego cuando nadie lo gana.",
-      "exemples": [
-        {
-          "es": "El pozo del próximo sorteo llegará a una cifra récord.",
-          "fr": "La cagnotte du prochain tirage atteindra un montant record.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "LATAM"
-      ],
-      "registre": "courant",
-      "tags": [
-        "prix",
-        "loto"
-      ],
-      "attention": "Sens premier : « puits ». En Espagne, on dit « bote ».",
-      "voir": [
-        "loterias-bote"
-      ],
-      "confiance": "a_verifier",
-      "source": "Wiktionary (es), entrée « bote », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/bote (donne « pozo » comme synonyme, sans préciser les pays)"
     },
     {
       "id": "loterias-premio-mayor",
@@ -938,7 +877,7 @@
         "bulletin (de jeu)",
         "ticket"
       ],
-      "definition_es": "Papel o resguardo con el que se participa en un juego de azar como la Primitiva o la quiniela.",
+      "definition_es": "Papel o comprobante con el que se participa en un juego de azar como la Primitiva o la quiniela.",
       "exemples": [
         {
           "es": "Un único boleto validado en Valencia se lleva el bote de la Primitiva.",
@@ -957,42 +896,9 @@
       ],
       "attention": "En Espagne, on joue la loterie nationale avec un « décimo », mais le loto (Primitiva, Euromillones) avec un « boleto ». En Amérique latine, « boleto » sert aussi pour les billets de transport ou de spectacle.",
       "voir": [
-        "loterias-decimo",
-        "loterias-resguardo"
+        "loterias-decimo"
       ],
       "confiance": "verifie",
-      "source": null
-    },
-    {
-      "id": "loterias-resguardo",
-      "terme": "resguardo",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "reçu (de jeu)",
-        "récépissé"
-      ],
-      "definition_es": "Comprobante que entrega el punto de venta al validar una apuesta y que se necesita para cobrar el premio.",
-      "exemples": [
-        {
-          "es": "Para el cobro del premio será imprescindible presentar el resguardo original.",
-          "fr": "La présentation du reçu original sera indispensable pour encaisser le lot.",
-          "style": "reglementaire"
-        }
-      ],
-      "variantes": [
-        "ES"
-      ],
-      "registre": "technique",
-      "tags": [
-        "support"
-      ],
-      "attention": null,
-      "voir": [
-        "loterias-boleto"
-      ],
-      "confiance": "a_verifier",
       "source": null
     },
     {
@@ -1040,7 +946,7 @@
       "definition_es": "Número extra que se extrae en algunos juegos de lotería y que da acceso a una categoría de premio especial.",
       "exemples": [
         {
-          "es": "Los acertantes de cinco números y el complementario percibirán el premio de segunda categoría.",
+          "es": "Los acertantes de cinco números y el número complementario percibirán el premio de segunda categoría.",
           "fr": "Les gagnants ayant cinq numéros et le complémentaire toucheront le lot du deuxième rang.",
           "style": "reglementaire"
         }
@@ -1090,8 +996,8 @@
         "loterias-euromillones",
         "loterias-numero-complementario"
       ],
-      "confiance": "a_verifier",
-      "source": null
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « La Primitiva », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/La_Primitiva"
     },
     {
       "id": "loterias-bonoloto",
@@ -1102,7 +1008,7 @@
       "traductions": [
         "la Bonoloto (loto espagnol quotidien)"
       ],
-      "definition_es": "Juego de lotería pública española parecido a la Primitiva, con sorteos casi diarios y apuesta más barata.",
+      "definition_es": "Juego de lotería pública española parecido a la Primitiva (seis números del 1 al 49), con un sorteo cada día y una apuesta más barata.",
       "exemples": [
         {
           "es": "La Bonoloto deja un premio de primera categoría en un municipio de Toledo.",
@@ -1122,8 +1028,8 @@
       "voir": [
         "loterias-primitiva"
       ],
-      "confiance": "a_verifier",
-      "source": null
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Bonoloto », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Bonoloto"
     },
     {
       "id": "loterias-euromillones",
@@ -1234,7 +1140,7 @@
       "traductions": [
         "quinzième pronostic de la quiniela"
       ],
-      "definition_es": "En la quiniela española, pronóstico del partido número quince, que se hace sobre el número de goles de cada equipo.",
+      "definition_es": "En la quiniela española, pronóstico del partido número quince: hay que acertar los goles de cada equipo (0, 1, 2 o M, tres o más).",
       "exemples": [
         {
           "es": "Ningún boleto acertó los catorce resultados y el pleno al quince.",
@@ -1254,8 +1160,8 @@
       "voir": [
         "loterias-quiniela-es"
       ],
-      "confiance": "a_verifier",
-      "source": null
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Quiniela (España) », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Quiniela_(Espa%C3%B1a)"
     },
     {
       "id": "loterias-prode",
@@ -1266,7 +1172,7 @@
       "traductions": [
         "pronostics de football (Argentine)"
       ],
-      "definition_es": "En Argentina, juego oficial de pronósticos sobre resultados de partidos de fútbol.",
+      "definition_es": "En Argentina, juego oficial de pronósticos deportivos sobre partidos de fútbol (local, empate o visitante); su último sorteo fue en 2018.",
       "exemples": [
         {
           "es": "El Prode fue durante décadas el juego de pronósticos más popular del país.",
@@ -1282,13 +1188,13 @@
         "pronostics",
         "football"
       ],
-      "attention": "Équivalent argentin de la quiniela espagnole, alors que la « quiniela » argentine est une loterie.",
+      "attention": "Équivalent argentin de la quiniela espagnole, alors que la « quiniela » argentine est une loterie. Le jeu n’existe plus depuis 2018 : le mot se rencontre surtout dans des textes historiques.",
       "voir": [
         "loterias-quiniela-es",
         "loterias-quiniela-ar"
       ],
-      "confiance": "a_verifier",
-      "source": "Wiktionary (es), entrée « quiniela », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/quiniela (donne « prode » comme synonyme, sans préciser le pays)"
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Prode », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Prode"
     },
     {
       "id": "loterias-raspadita",
@@ -1333,7 +1239,7 @@
       "traductions": [
         "ticket à gratter (familier)"
       ],
-      "definition_es": "En España, nombre coloquial del billete de lotería instantánea que se raspa («rasca y gana»).",
+      "definition_es": "En España, billete de lotería instantánea que se raspa para ver si tiene premio; la ONCE llama «rascas» a sus juegos de este tipo.",
       "exemples": [
         {
           "es": "Los rascas se han convertido en el regalo de última hora más vendido.",
@@ -1344,17 +1250,17 @@
       "variantes": [
         "ES"
       ],
-      "registre": "familier",
+      "registre": "courant",
       "tags": [
         "grattage"
       ],
-      "attention": "Ce sens n’apparaît pas dans le Wiktionnaire consulté. En Argentine, « rasca » est un adjectif qui veut dire radin.",
+      "attention": "En Argentine, « rasca » est un adjectif qui veut dire radin ; on y dit « raspadita » pour le ticket à gratter.",
       "voir": [
         "loterias-raspadita",
         "loterias-loteria-instantanea"
       ],
-      "confiance": "a_verifier",
-      "source": null
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Organización Nacional de Ciegos Españoles », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Nacional_de_Ciegos_Espa%C3%B1oles (« en 2006 creó El Rasca, su primera lotería instantánea ») ; https://www.juegosonce.es/ (rubrique « Lotería instantánea - Rascas »)"
     },
     {
       "id": "loterias-loteria-instantanea",
@@ -1419,8 +1325,8 @@
       "voir": [
         "loterias-cupon"
       ],
-      "confiance": "a_verifier",
-      "source": null
+      "confiance": "verifie",
+      "source": "Wikipedia (es), « Organización Nacional de Ciegos Españoles », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Nacional_de_Ciegos_Espa%C3%B1oles ; site officiel des jeux : https://www.juegosonce.es/"
     },
     {
       "id": "loterias-cupon",
@@ -1532,8 +1438,8 @@
       "definition_es": "Recibir el dinero de un premio ganado.",
       "exemples": [
         {
-          "es": "Los premios superiores a 2.000 euros se cobrarán en las entidades bancarias autorizadas.",
-          "fr": "Les lots supérieurs à 2 000 euros seront payés dans les banques agréées.",
+          "es": "Para cobrar un premio de cuantía elevada, el portador deberá presentar el décimo en una entidad bancaria colaboradora.",
+          "fr": "Pour encaisser un lot d’un montant élevé, le porteur devra présenter le dixième dans une banque partenaire.",
           "style": "reglementaire"
         }
       ],

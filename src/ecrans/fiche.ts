@@ -4,6 +4,49 @@ import { VARIANTES_CONNUES } from '../donnees/types.ts'
 import { h } from '../dom.ts'
 import { motParId } from '../mots.ts'
 import { badges, boutonAudio, genreLisible, termeComplet } from '../presentation.ts'
+import { delaiLisible, NOTES } from '../revision/fsrs.ts'
+import { lireCarte, reponsesDuMot, type Mode } from '../stockage/db.ts'
+
+const MODES: Record<Mode, string> = {
+  'flash-es-fr': 'Flashcard ES → FR',
+  'flash-fr-es': 'Flashcard FR → ES',
+  qcm: 'QCM',
+  saisie: 'Saisie',
+  trous: 'Phrase à trous',
+}
+const dateCourte = (iso: string) =>
+  new Date(iso).toLocaleString('fr-FR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })
+
+/** Bloc « Ma progression » : état FSRS et dernières réponses. */
+async function progression(idMot: string): Promise<HTMLElement> {
+  const [carte, reponses] = await Promise.all([lireCarte(idMot), reponsesDuMot(idMot)])
+  if (!carte) return h('p', { class: 'discret' }, 'Pas encore révisé.')
+  const maintenant = new Date()
+  const due = new Date(carte.due)
+  return h(
+    'div',
+    {},
+    h(
+      'p',
+      {},
+      due <= maintenant ? 'À revoir maintenant' : `Prochaine révision dans ${delaiLisible(maintenant, due)} (${dateCourte(carte.due)})`,
+      ` · ${carte.reps} révision${carte.reps > 1 ? 's' : ''}, ${carte.lapses} oubli${carte.lapses > 1 ? 's' : ''}`,
+    ),
+    h(
+      'ul',
+      { class: 'historique' },
+      reponses.slice(0, 10).map((r) =>
+        h(
+          'li',
+          {},
+          h('span', { class: `pastille note-${r.note}` }, NOTES[r.note - 1].libelle),
+          ` ${dateCourte(r.date)} · ${MODES[r.mode]}`,
+          r.saisie !== undefined ? h('span', { class: 'saisie' }, ` · « ${r.saisie || '—'} »`) : null,
+        ),
+      ),
+    ),
+  )
+}
 
 /** Transforme les URL d'une source en liens cliquables. */
 function sourceAvecLiens(source: string): (string | HTMLElement)[] {
@@ -16,7 +59,7 @@ function sourceAvecLiens(source: string): (string | HTMLElement)[] {
     )
 }
 
-export function fiche([id]: string[]): HTMLElement {
+export async function fiche([id]: string[]): Promise<HTMLElement> {
   const m = motParId(id)
   if (!m) return h('main', {}, h('p', {}, 'Mot introuvable.'), h('a', { href: '#/liste' }, '← Retour à la liste'))
   const theme = themeDe(m.themeId)
@@ -68,7 +111,7 @@ export function fiche([id]: string[]): HTMLElement {
           return h('li', {}, h('a', { href: `#/mot/${encodeURIComponent(v)}` }, lie ? `${termeComplet(lie)} (${lie.variantes.join(', ')})` : v))
         }),
       ),
-    h('h2', {}, 'Mes dernières réponses'),
-    h('p', { class: 'discret' }, 'L’historique des réponses arrive avec la révision espacée.'),
+    h('h2', {}, 'Ma progression'),
+    await progression(m.id),
   )
 }

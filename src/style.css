@@ -111,11 +111,66 @@ dd { margin: 0; }
 .exemple-court { margin: 0.4rem 0; }
 .fin { font-size: 1.2rem; }
 
-/* Sélecteur de sens des flashcards (ES → FR / FR → ES). */
-.choix-sens { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; margin-bottom: 0.8rem; }
-.choix-sens button {
-  font: inherit; font-weight: 600; min-height: 44px; cursor: pointer;
+/* Choix du mode d'exercice. */
+.choix-mode { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; margin-bottom: 0.8rem; }
+.choix-mode button {
+  font: inherit; font-weight: 600; min-height: 44px; cursor: pointer; padding: 0.4rem;
   border-radius: var(--rayon); border: 1px solid var(--bord);
   background: var(--surface); color: var(--discret);
 }
-.choix-sens button.actif { background: var(--surface-2); color: var(--texte); border-color: var(--accent); }
+.choix-mode button.actif { background: var(--surface-2); color: var(--texte); border-color: var(--accent); }
+.info-seance { margin: 0.8rem 0 0; font-size: 1.05rem; }
+.bouton:disabled { opacity: 0.55; cursor: default; }
+
+/* Séance */
+:root { --juste: #6fd08c; --presque: #f2c94c; --faux: #ff7a7a; }
+.barre-seance { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; }
+.lien { font: inherit; background: none; border: none; color: var(--lien); cursor: pointer; padding: 0.4rem 0; text-decoration: underline; }
+.type-exercice, .consigne { color: var(--discret); font-size: 0.9rem; margin: 0 0 0.3rem; }
+.carte .recto { overflow-wrap: anywhere; }
+.carte .consigne + .recto { margin-top: 0.2rem; }
+
+.options { display: grid; gap: 0.5rem; margin-top: 0.8rem; }
+.option {
+  font: inherit; text-align: left; cursor: pointer; min-height: 48px; padding: 0.7rem 0.9rem;
+  border-radius: var(--rayon); border: 1px solid var(--bord); background: var(--surface-2); color: var(--texte);
+}
+.option.juste { border-color: var(--juste); background: #1d3326; }
+.option.faux { border-color: var(--faux); background: #3a2020; }
+.option:disabled { cursor: default; }
+
+.verdict { font-weight: 700; margin: 0.9rem 0 0.4rem; }
+.verdict.juste { color: var(--juste); }
+.verdict.presque { color: var(--presque); }
+.verdict.faux { color: var(--faux); }
+.orthographe mark { background: var(--presque); color: #1a1300; border-radius: 3px; padding: 0 1px; }
+.verdict + .verso { border-top: none; margin-top: 0; padding-top: 0; }
+
+.formulaire-reponse { display: grid; gap: 0.5rem; margin-top: 0.8rem; }
+.champ { width: 100%; font-size: 1.15rem !important; padding: 0.7rem 0.8rem !important; }
+.deux-boutons { display: grid; grid-template-columns: 2fr 1fr; gap: 0.5rem; }
+.phrase-trou { font-size: 1.15rem; }
+.blanc { display: inline-block; min-width: 4em; border-bottom: 2px solid var(--accent); text-align: center; color: var(--accent); }
+.blanc.rempli { font-weight: 700; min-width: 0; padding: 0 0.2em; }
+
+.notation { margin-top: 1rem; }
+.boutons-notes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.35rem; }
+.note {
+  display: grid; gap: 0.1rem; justify-items: center;
+  font: inherit; font-weight: 600; font-size: 0.85rem; cursor: pointer;
+  min-height: 56px; padding: 0.4rem 0.2rem;
+  border-radius: var(--rayon); border: 2px solid var(--bord); background: var(--surface-2); color: var(--texte);
+}
+.note small { font-weight: 400; color: var(--discret); }
+.note-1 { --c: var(--faux); } .note-2 { --c: var(--presque); } .note-3 { --c: var(--juste); } .note-4 { --c: var(--lien); }
+.note:hover, .note.suggeree { border-color: var(--c); }
+.note.suggeree { background: color-mix(in srgb, var(--c) 22%, var(--surface-2)); }
+
+.bilan { list-style: none; padding: 0; }
+.bilan li { padding: 0.2rem 0; color: var(--c); }
+
+/* Fiche : historique des réponses */
+.historique { list-style: none; padding: 0; margin: 0.4rem 0 0; font-size: 0.92rem; }
+.historique li { padding: 0.25rem 0; border-bottom: 1px solid var(--bord); }
+.pastille { display: inline-block; min-width: 5.5em; text-align: center; font-size: 0.78rem; padding: 0.05rem 0.4rem; border-radius: 999px; border: 1px solid var(--c); color: var(--c); }
+.saisie { color: var(--discret); }

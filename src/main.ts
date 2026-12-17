@@ -4,14 +4,19 @@ import { accentChoisi, choisirAccent, type Accent } from './audio.ts'
 import { h } from './dom.ts'
 import { accueil } from './ecrans/accueil.ts'
 import { fiche } from './ecrans/fiche.ts'
-import { flashcards } from './ecrans/flashcards.ts'
 import { liste } from './ecrans/liste.ts'
-import { afficher, route } from './routeur.ts'
+import { reviser } from './ecrans/reviser.ts'
+import { afficher, aller, route } from './routeur.ts'
 
 route(/^\/$/, accueil)
 route(/^\/liste(?:\/([^/]+))?$/, liste)
 route(/^\/mot\/([^/]+)$/, fiche)
-route(/^\/flashcards$/, flashcards)
+route(/^\/reviser$/, reviser)
+// Ancienne adresse des flashcards (étape 2) : redirigée vers la révision.
+route(/^\/flashcards$/, () => {
+  aller('/reviser')
+  return document.createElement('main')
+})
 
 // En-tête commun : retour à l'accueil et choix de l'accent pour l'audio.
 const entete = h(

@@ -6,6 +6,14 @@ Application web pour apprendre le vocabulaire espagnol du secteur des jeux d'arg
 
 Le site est 100 % statique (Vite + TypeScript) et hébergé sur GitHub Pages. La progression reste dans le navigateur de chaque visiteur : aucune donnée n'est envoyée à un serveur.
 
+## Révision
+
+- **Révision espacée FSRS** (bibliothèque `ts-fsrs`). Après chaque exercice, quatre boutons sont proposés : à revoir, difficile, bien, facile. Sous chaque bouton s'affiche la date de la prochaine révision qu'il déclenche. Un mot raté revient dans la même séance.
+- **Exercices** : flashcards ES → FR et FR → ES, QCM (le sens est tiré au hasard, les distracteurs viennent du même thème), saisie libre FR → ES, phrase à trous construite à partir des exemples. Le mode « Mélange » alterne les exercices.
+- **Saisie tolérante** : une réponse sans accents ni ñ est acceptée, mais la bonne orthographe s'affiche, les lettres fautives surlignées, et la note proposée est « difficile ». L'article est facultatif.
+- **Mots nouveaux** : 10 par jour par défaut, réglable sur l'écran Réviser.
+- **Progression** : elle est stockée dans IndexedDB, dans le navigateur. La fiche de chaque mot affiche la prochaine révision et les dernières réponses.
+
 ## Lancer en local
 
 Il faut Node.js 24 ou plus récent.
@@ -89,7 +97,9 @@ data/                vocabulaire (un JSON par thème)
 src/main.ts          point d'entrée et déclaration des écrans
 src/routeur.ts       navigation par hash (#/liste, #/mot/…), qui évite les 404 sur GitHub Pages
 src/donnees/         types, chargement et validation du vocabulaire
-src/revision/        normalisation des réponses (accents), puis révision espacée
+src/revision/        FSRS, file du jour, tolérance aux accents, recherche des phrases à trous
+src/exercices/       flashcards, QCM, saisie libre, phrase à trous
+src/stockage/        IndexedDB (cartes FSRS, historique des réponses)
 src/ecrans/          un fichier par écran
 src/audio.ts         prononciation (Web Speech API, es-ES ou es-MX)
 tests/               tests unitaires (node --test)

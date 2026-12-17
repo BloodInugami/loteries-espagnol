@@ -2,9 +2,14 @@
 import { themes } from '../donnees/charger.ts'
 import { h } from '../dom.ts'
 import { tousLesMots } from '../mots.ts'
+import { aRevoirAujourdhui } from '../revision/file.ts'
+import { lireCartes } from '../stockage/db.ts'
 
-export function accueil(): HTMLElement {
+export async function accueil(): Promise<HTMLElement> {
   const mots = tousLesMots()
+  const cartes = await lireCartes()
+  const dus = aRevoirAujourdhui(cartes.values(), new Date())
+  const vus = cartes.size
   return h(
     'main',
     {},
@@ -13,9 +18,10 @@ export function accueil(): HTMLElement {
     h(
       'nav',
       { class: 'actions' },
-      h('a', { class: 'bouton principal', href: '#/flashcards' }, 'Flashcards'),
+      h('a', { class: 'bouton principal', href: '#/reviser' }, dus > 0 ? `Réviser · ${dus} à revoir aujourd’hui` : 'Réviser'),
       h('a', { class: 'bouton', href: '#/liste' }, 'Tous les mots'),
     ),
+    h('p', { class: 'discret' }, `${vus} mot${vus > 1 ? 's' : ''} déjà vu${vus > 1 ? 's' : ''} sur ${mots.length}.`),
     h('h2', {}, 'Thèmes'),
     h(
       'ul',
