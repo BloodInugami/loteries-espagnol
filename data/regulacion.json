@@ -593,39 +593,6 @@
       "source": null
     },
     {
-      "id": "regulacion-limite-de-deposito",
-      "terme": "límite de depósito",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "limite de dépôt"
-      ],
-      "definition_es": "Cantidad máxima que un jugador puede ingresar en su cuenta de juego en un periodo determinado.",
-      "exemples": [
-        {
-          "es": "El jugador puede reducir su límite de depósito en cualquier momento, pero no subirlo al instante.",
-          "fr": "Le joueur peut abaisser sa limite de dépôt à tout moment, mais pas la relever immédiatement.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "protection",
-        "en ligne"
-      ],
-      "attention": null,
-      "voir": [
-        "economia-deposito"
-      ],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
       "id": "regulacion-comunicaciones-comerciales",
       "terme": "comunicaciones comerciales",
       "article": "las",

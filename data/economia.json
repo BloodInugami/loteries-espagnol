@@ -6,73 +6,6 @@
   },
   "entrees": [
     {
-      "id": "economia-ggr",
-      "terme": "GGR",
-      "article": "el",
-      "genre": "m",
-      "categorie": "sigle",
-      "traductions": [
-        "PBJ (produit brut des jeux)",
-        "GGR"
-      ],
-      "definition_es": "Sigla inglesa de «gross gaming revenue»: lo apostado menos los premios pagados. Es el principal indicador del tamaño del sector.",
-      "exemples": [
-        {
-          "es": "El GGR del juego en línea creció un 15 % en el último trimestre.",
-          "fr": "Le PBJ des jeux en ligne a progressé de 15 % au dernier trimestre.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "indicateur"
-      ],
-      "attention": "En français : PBJ (produit brut des jeux). La loi espagnole parle d’« ingresos netos » pour cette notion, et non d’« ingresos brutos ».",
-      "voir": [
-        "economia-ingresos-netos",
-        "economia-margen-de-juego"
-      ],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
-      "id": "economia-margen-de-juego",
-      "terme": "margen de juego",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "produit brut des jeux",
-        "marge de jeu"
-      ],
-      "definition_es": "Diferencia entre lo apostado por los jugadores y los premios pagados; equivalente al GGR.",
-      "exemples": [
-        {
-          "es": "El margen de juego de las apuestas deportivas se redujo por los buenos resultados de los favoritos.",
-          "fr": "Le produit brut des paris sportifs a baissé à cause des bons résultats des favoris.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "indicateur"
-      ],
-      "attention": null,
-      "voir": [
-        "economia-ggr"
-      ],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
       "id": "economia-ingresos-brutos",
       "terme": "ingresos brutos",
       "article": "los",
@@ -100,7 +33,6 @@
       "attention": "Piège : dans la loi espagnole, « ingresos brutos » = total des mises, et non le produit brut des jeux (GGR). Le GGR correspond aux « ingresos netos ».",
       "voir": [
         "economia-ingresos-netos",
-        "economia-ggr",
         "economia-cantidades-apostadas"
       ],
       "confiance": "verifie",
@@ -134,7 +66,6 @@
       "attention": "C’est l’équivalent juridique du GGR (produit brut des jeux), malgré le mot « netos ».",
       "voir": [
         "economia-ingresos-brutos",
-        "economia-ggr",
         "economia-base-imponible"
       ],
       "confiance": "verifie",
@@ -235,8 +166,7 @@
       ],
       "attention": null,
       "voir": [
-        "economia-retirada",
-        "regulacion-limite-de-deposito"
+        "economia-retirada"
       ],
       "confiance": "verifie",
       "source": "Site de la DGOJ, données annuelles du marché en ligne, consulté le 17/12/2026 : https://www.ordenacionjuego.es/datos-estudios/datos-juego/datos-anuales-mercado-juego-online-ambito-estatal"
@@ -724,66 +654,6 @@
         "regulacion-comunicaciones-comerciales"
       ],
       "confiance": "verifie",
-      "source": null
-    },
-    {
-      "id": "economia-afiliacion",
-      "terme": "afiliación",
-      "article": "la",
-      "genre": "f",
-      "categorie": "nom",
-      "traductions": [
-        "affiliation (marketing d’affiliation)"
-      ],
-      "definition_es": "Sistema en el que webs o personas cobran una comisión por cada cliente que llevan a un operador.",
-      "exemples": [
-        {
-          "es": "Los gastos en afiliación superan ya a los de patrocinio deportivo.",
-          "fr": "Les dépenses d’affiliation dépassent déjà celles du parrainage sportif.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "publicité"
-      ],
-      "attention": "Sens courant : affiliation à la sécurité sociale ou à un parti.",
-      "voir": [],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
-      "id": "economia-jugador-activo",
-      "terme": "jugador activo",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "joueur actif"
-      ],
-      "definition_es": "Jugador que ha participado al menos una vez en el periodo considerado; indicador habitual de los informes del mercado.",
-      "exemples": [
-        {
-          "es": "El número de jugadores activos se mantuvo estable, pero el gasto medio por jugador subió.",
-          "fr": "Le nombre de joueurs actifs est resté stable, mais la dépense moyenne par joueur a augmenté.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "indicateur"
-      ],
-      "attention": null,
-      "voir": [],
-      "confiance": "a_verifier",
       "source": null
     },
     {

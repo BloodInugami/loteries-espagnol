@@ -200,7 +200,7 @@
         "pari",
         "cote"
       ],
-      "attention": "Piège : hors des paris, « cuota » veut dire quote-part, cotisation ou quota (« cuota de mercado » = part de marché). Au Mexique, on parle aussi de « momios » pour les cotes.",
+      "attention": "Piège : hors des paris, « cuota » veut dire quote-part, cotisation ou quota (« cuota de mercado » = part de marché).",
       "voir": [
         "apuestas-cuota-decimal",
         "apuestas-pagar",
@@ -241,37 +241,6 @@
       ],
       "confiance": "verifie",
       "source": null
-    },
-    {
-      "id": "apuestas-momio",
-      "terme": "momio",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "cote (Mexique)"
-      ],
-      "definition_es": "En México, cuota de una apuesta; se usa sobre todo en plural: «los momios».",
-      "exemples": [
-        {
-          "es": "Los momios dan como favorito al equipo local para la final.",
-          "fr": "Les cotes donnent l’équipe locale favorite pour la finale.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "MX"
-      ],
-      "registre": "courant",
-      "tags": [
-        "cote"
-      ],
-      "attention": "En Espagne, « momio » est un mot familier pour une aubaine, une affaire obtenue sans effort.",
-      "voir": [
-        "apuestas-cuota"
-      ],
-      "confiance": "a_verifier",
-      "source": "Wiktionary (es), entrée « momio », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/momio (n’indique pas le sens de cote, seulement celui d’aubaine)"
     },
     {
       "id": "apuestas-pagar",
@@ -564,9 +533,7 @@
         "pari"
       ],
       "attention": null,
-      "voir": [
-        "apuestas-tipster"
-      ],
+      "voir": [],
       "confiance": "verifie",
       "source": null
     },
@@ -821,36 +788,6 @@
       "source": null
     },
     {
-      "id": "apuestas-ambos-marcan",
-      "terme": "ambos equipos marcan",
-      "article": null,
-      "genre": null,
-      "categorie": "expression",
-      "traductions": [
-        "les deux équipes marquent"
-      ],
-      "definition_es": "Apuesta a que los dos equipos marcarán al menos un gol cada uno.",
-      "exemples": [
-        {
-          "es": "El mercado «ambos equipos marcan» se ha popularizado en las ligas con muchos goles.",
-          "fr": "Le marché « les deux équipes marquent » s’est popularisé dans les championnats où l’on marque beaucoup.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "marché"
-      ],
-      "attention": null,
-      "voir": [],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
       "id": "apuestas-ganancia-potencial",
       "terme": "ganancia potencial",
       "article": "la",
@@ -1011,40 +948,6 @@
       ],
       "confiance": "verifie",
       "source": "Wiktionary (es), entrée « polla », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/polla"
-    },
-    {
-      "id": "apuestas-tipster",
-      "terme": "tipster",
-      "article": "el",
-      "genre": "m/f",
-      "categorie": "nom",
-      "traductions": [
-        "pronostiqueur",
-        "tipster"
-      ],
-      "definition_es": "Persona que publica o vende pronósticos de apuestas, a menudo en redes sociales.",
-      "exemples": [
-        {
-          "es": "Los tipsters que reciban una contraprestación de un operador quedarán sujetos a las normas sobre comunicaciones comerciales.",
-          "fr": "Les pronostiqueurs rémunérés par un opérateur seront soumis aux règles sur les communications commerciales.",
-          "style": "reglementaire"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "pari",
-        "publicité"
-      ],
-      "attention": "Anglicisme courant ; l’espagnol propose aussi « pronosticador ».",
-      "voir": [
-        "apuestas-pronostico"
-      ],
-      "confiance": "a_verifier",
-      "source": "Real Decreto 958/2020 de comunicaciones comerciales de las actividades de juego (BOE), art. 27, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2020-13495 (article lu seulement en résumé)"
     },
     {
       "id": "apuestas-apuesta-hipica",

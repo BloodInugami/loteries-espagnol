@@ -97,78 +97,10 @@
       ],
       "attention": "Ce n’est pas une action d’entreprise : la part ne vaut quelque chose que si le résultat se réalise.",
       "voir": [
-        "prediccion-contrato-de-evento",
         "prediccion-precio"
       ],
       "confiance": "verifie",
       "source": "Wikipedia (es), « Polymarket », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Polymarket"
-    },
-    {
-      "id": "prediccion-contrato-de-evento",
-      "terme": "contrato de evento",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "contrat sur événement (event contract)"
-      ],
-      "definition_es": "Contrato que paga según se produzca o no un acontecimiento determinado, como el resultado de unas elecciones.",
-      "exemples": [
-        {
-          "es": "El regulador estadounidense estudia si los contratos de evento deportivos son apuestas encubiertas.",
-          "fr": "Le régulateur américain examine si les contrats sur événements sportifs sont des paris déguisés.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "marché",
-        "droit"
-      ],
-      "attention": "Calque de l’anglais « event contract », surtout employé à propos du débat réglementaire aux États-Unis.",
-      "voir": [
-        "prediccion-accion",
-        "prediccion-contrato-binario"
-      ],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
-      "id": "prediccion-contrato-binario",
-      "terme": "contrato binario",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "contrat binaire"
-      ],
-      "definition_es": "Contrato con solo dos resultados posibles: paga una cantidad fija o no paga nada.",
-      "exemples": [
-        {
-          "es": "Cada contrato binario se liquida a un dólar si el resultado es «sí» y a cero si es «no».",
-          "fr": "Chaque contrat binaire est réglé un dollar si le résultat est « oui » et zéro si c’est « non ».",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "marché"
-      ],
-      "attention": null,
-      "voir": [
-        "prediccion-contrato-de-evento",
-        "prediccion-liquidar"
-      ],
-      "confiance": "a_verifier",
-      "source": null
     },
     {
       "id": "prediccion-precio",
@@ -296,8 +228,7 @@
       ],
       "attention": null,
       "voir": [
-        "prediccion-liquidez",
-        "prediccion-horquilla"
+        "prediccion-liquidez"
       ],
       "confiance": "verifie",
       "source": null
@@ -367,138 +298,6 @@
       "source": null
     },
     {
-      "id": "prediccion-horquilla",
-      "terme": "horquilla",
-      "article": "la",
-      "genre": "f",
-      "categorie": "nom",
-      "traductions": [
-        "fourchette (écart achat-vente, spread)"
-      ],
-      "definition_es": "Diferencia entre el mejor precio de compra y el mejor precio de venta de un contrato.",
-      "exemples": [
-        {
-          "es": "En los mercados menos negociados, la horquilla supera a menudo los cinco centavos.",
-          "fr": "Sur les marchés les moins actifs, la fourchette dépasse souvent cinq cents.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES"
-      ],
-      "registre": "technique",
-      "tags": [
-        "finance"
-      ],
-      "attention": "Sens premier : fourche. On lit aussi « diferencial » et l’anglicisme « spread », plus fréquent en Amérique latine.",
-      "voir": [
-        "prediccion-creador-de-mercado"
-      ],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
-      "id": "prediccion-resolucion",
-      "terme": "resolución",
-      "article": "la",
-      "genre": "f",
-      "categorie": "nom",
-      "traductions": [
-        "résolution (d’un marché)"
-      ],
-      "definition_es": "Momento en que se determina oficialmente qué resultado se ha producido y qué contratos cobran.",
-      "exemples": [
-        {
-          "es": "La resolución del mercado se retrasó porque el recuento electoral seguía abierto.",
-          "fr": "La résolution du marché a été retardée parce que le dépouillement était toujours en cours.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "marché"
-      ],
-      "attention": "Faux ami partiel : ce n’est pas une « résolution » au sens de décision prise, mais le dénouement du contrat. « Resolución » veut aussi dire décision administrative ou judiciaire.",
-      "voir": [
-        "prediccion-oraculo",
-        "prediccion-liquidar",
-        "prediccion-disputa"
-      ],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
-      "id": "prediccion-oraculo",
-      "terme": "oráculo",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "oracle"
-      ],
-      "definition_es": "En las plataformas basadas en cadena de bloques, sistema que aporta un dato del mundo real (por ejemplo, un resultado) para resolver los contratos.",
-      "exemples": [
-        {
-          "es": "La disputa se originó porque el oráculo validó un resultado que muchos usuarios consideraban dudoso.",
-          "fr": "Le litige est né parce que l’oracle a validé un résultat que beaucoup d’utilisateurs jugeaient douteux.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "crypto",
-        "marché"
-      ],
-      "attention": null,
-      "voir": [
-        "prediccion-resolucion",
-        "prediccion-cadena-de-bloques"
-      ],
-      "confiance": "a_verifier",
-      "source": "Wiktionary (es), entrée « oráculo », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/or%C3%A1culo (sans ce sens technique)"
-    },
-    {
-      "id": "prediccion-disputa",
-      "terme": "disputa",
-      "article": "la",
-      "genre": "f",
-      "categorie": "nom",
-      "traductions": [
-        "contestation",
-        "litige"
-      ],
-      "definition_es": "Procedimiento por el que los usuarios impugnan la resolución de un mercado.",
-      "exemples": [
-        {
-          "es": "Los titulares de acciones del «no» abrieron una disputa sobre la redacción de la pregunta.",
-          "fr": "Les détenteurs de parts « non » ont contesté la formulation de la question.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "marché"
-      ],
-      "attention": null,
-      "voir": [
-        "prediccion-resolucion"
-      ],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
       "id": "prediccion-liquidar",
       "terme": "liquidar",
       "article": null,
@@ -525,9 +324,7 @@
         "finance"
       ],
       "attention": "Autres sens : liquider (une entreprise), solder, et familièrement « tuer ».",
-      "voir": [
-        "prediccion-resolucion"
-      ],
+      "voir": [],
       "confiance": "verifie",
       "source": null
     },
@@ -684,8 +481,7 @@
       ],
       "attention": null,
       "voir": [
-        "prediccion-cadena-de-bloques",
-        "prediccion-moneda-estable"
+        "prediccion-cadena-de-bloques"
       ],
       "confiance": "verifie",
       "source": "Wikipedia (es), « Polymarket », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Polymarket"
@@ -717,43 +513,9 @@
       ],
       "attention": "L’anglicisme « blockchain » est plus fréquent dans la presse que « cadena de bloques ».",
       "voir": [
-        "prediccion-criptomoneda",
-        "prediccion-oraculo"
-      ],
-      "confiance": "verifie",
-      "source": null
-    },
-    {
-      "id": "prediccion-moneda-estable",
-      "terme": "moneda estable",
-      "article": "la",
-      "genre": "f",
-      "categorie": "nom",
-      "traductions": [
-        "stablecoin",
-        "cryptomonnaie stable"
-      ],
-      "definition_es": "Criptomoneda cuyo valor está ligado a una moneda tradicional, normalmente el dólar.",
-      "exemples": [
-        {
-          "es": "Las apuestas se realizan en una moneda estable vinculada al dólar.",
-          "fr": "Les paris se font dans une cryptomonnaie stable adossée au dollar.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "crypto"
-      ],
-      "attention": "L’anglicisme « stablecoin » domine dans la presse spécialisée.",
-      "voir": [
         "prediccion-criptomoneda"
       ],
-      "confiance": "a_verifier",
+      "confiance": "verifie",
       "source": null
     },
     {
@@ -830,7 +592,7 @@
       "traductions": [
         "position"
       ],
-      "definition_es": "Conjunto de contratos que tiene un participante a favor de un resultado; se puede cerrar vendiéndolos antes de la resolución.",
+      "definition_es": "Conjunto de contratos que tiene un participante a favor de un resultado; se puede cerrar vendiéndolos antes de que se conozca el resultado.",
       "exemples": [
         {
           "es": "Un solo usuario acumulaba una posición de varios millones a favor del «sí».",
@@ -849,67 +611,6 @@
       "attention": null,
       "voir": [],
       "confiance": "verifie",
-      "source": null
-    },
-    {
-      "id": "prediccion-interes-abierto",
-      "terme": "interés abierto",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "intérêt ouvert (open interest)",
-        "positions ouvertes"
-      ],
-      "definition_es": "Número o valor total de contratos todavía abiertos en un mercado, sin liquidar.",
-      "exemples": [
-        {
-          "es": "El interés abierto en el mercado sobre la final superaba los veinte millones.",
-          "fr": "L’intérêt ouvert sur le marché de la finale dépassait les vingt millions.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "finance"
-      ],
-      "attention": null,
-      "voir": [],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
-      "id": "prediccion-sabiduria-de-las-masas",
-      "terme": "sabiduría de las masas",
-      "article": "la",
-      "genre": "f",
-      "categorie": "nom",
-      "traductions": [
-        "sagesse des foules"
-      ],
-      "definition_es": "Idea de que la estimación conjunta de muchas personas suele ser más acertada que la de un experto aislado.",
-      "exemples": [
-        {
-          "es": "Sus defensores invocan la sabiduría de las masas para justificar el valor informativo de los precios.",
-          "fr": "Leurs défenseurs invoquent la sagesse des foules pour justifier la valeur informative des prix.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "courant",
-      "tags": [
-        "théorie"
-      ],
-      "attention": "On trouve aussi « sabiduría de los grupos » ou « de las multitudes ».",
-      "voir": [],
-      "confiance": "a_verifier",
       "source": null
     },
     {
@@ -938,9 +639,7 @@
         "marché"
       ],
       "attention": "Dans l’usage soigné espagnol, on préfère parfois « acontecimiento » ; « evento » est très courant, surtout en Amérique latine.",
-      "voir": [
-        "prediccion-contrato-de-evento"
-      ],
+      "voir": [],
       "confiance": "verifie",
       "source": null
     },

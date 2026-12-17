@@ -283,39 +283,6 @@
       "source": "Wiktionary (es), entrée « ruleta », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/ruleta ; Ley 13/2011, de 27 de mayo, de regulación del juego (texte consolidé, BOE), art. 3 f, consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2011-9280"
     },
     {
-      "id": "casino-pleno",
-      "terme": "pleno",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "plein (mise sur un seul numéro)"
-      ],
-      "definition_es": "En la ruleta, apuesta a un solo número, la que mejor se paga.",
-      "exemples": [
-        {
-          "es": "Ganó con un pleno al 17 y lo celebró toda la sala.",
-          "fr": "Il a gagné avec un plein sur le 17 et toute la salle l’a fêté.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "jeu de table"
-      ],
-      "attention": "Ne pas confondre avec le « pleno al quince » de la quiniela, ni avec « pleno » au sens d’assemblée plénière.",
-      "voir": [
-        "casino-ruleta",
-        "loterias-pleno-al-15"
-      ],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
       "id": "casino-banca",
       "terme": "banca",
       "article": "la",
@@ -410,75 +377,9 @@
       ],
       "attention": null,
       "voir": [
-        "casino-banca",
-        "casino-rtp"
+        "casino-banca"
       ],
       "confiance": "verifie",
-      "source": null
-    },
-    {
-      "id": "casino-rtp",
-      "terme": "RTP",
-      "article": "el",
-      "genre": "m",
-      "categorie": "sigle",
-      "traductions": [
-        "taux de retour au joueur (TRJ)"
-      ],
-      "definition_es": "Porcentaje teórico de lo apostado en una máquina o juego que se devuelve a los jugadores en premios, a largo plazo.",
-      "exemples": [
-        {
-          "es": "El juego anuncia un RTP del 96 %, lo que no garantiza nada en una sesión concreta.",
-          "fr": "Le jeu affiche un TRJ de 96 %, ce qui ne garantit rien sur une session donnée.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "machine",
-        "probabilité"
-      ],
-      "attention": "Sigle anglais (return to player) ; en espagnol on lit aussi « porcentaje de retorno al jugador ».",
-      "voir": [
-        "casino-ventaja-de-la-casa"
-      ],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
-      "id": "casino-bote-progresivo",
-      "terme": "bote progresivo",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "jackpot progressif"
-      ],
-      "definition_es": "Premio que crece con cada apuesta hasta que alguien lo gana, a menudo compartido entre varias máquinas o casinos.",
-      "exemples": [
-        {
-          "es": "El bote progresivo superó el millón de euros antes de caer en una sala de la costa.",
-          "fr": "Le jackpot progressif a dépassé le million d’euros avant de tomber dans une salle de la côte.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES"
-      ],
-      "registre": "technique",
-      "tags": [
-        "machine",
-        "gain"
-      ],
-      "attention": null,
-      "voir": [
-        "loterias-bote"
-      ],
-      "confiance": "a_verifier",
       "source": null
     },
     {
@@ -605,8 +506,7 @@
       ],
       "attention": "Trois sens : le jeu, la salle (« ir al bingo ») et le gain principal (« cantar bingo »).",
       "voir": [
-        "casino-carton",
-        "casino-linea"
+        "casino-carton"
       ],
       "confiance": "verifie",
       "source": "Wiktionary (es), entrée « bingo », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/bingo ; Wikipedia (es), « Bingo », consulté le 17/12/2026 : https://es.wikipedia.org/wiki/Bingo"
@@ -642,38 +542,6 @@
       ],
       "confiance": "verifie",
       "source": "Wiktionary (es), entrée « bingo », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/bingo"
-    },
-    {
-      "id": "casino-linea",
-      "terme": "línea",
-      "article": "la",
-      "genre": "f",
-      "categorie": "nom",
-      "traductions": [
-        "ligne (gain au bingo)"
-      ],
-      "definition_es": "En el bingo, premio menor que gana quien completa antes una fila de su cartón.",
-      "exemples": [
-        {
-          "es": "Cantó línea en la primera partida y bingo en la tercera.",
-          "fr": "Il a fait une ligne à la première partie et bingo à la troisième.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES"
-      ],
-      "registre": "courant",
-      "tags": [
-        "bingo"
-      ],
-      "attention": null,
-      "voir": [
-        "casino-bingo",
-        "casino-carton"
-      ],
-      "confiance": "a_verifier",
-      "source": null
     },
     {
       "id": "casino-juego-de-azar",
@@ -835,45 +703,10 @@
       ],
       "attention": null,
       "voir": [
-        "casino-timba",
         "casino-tahur"
       ],
       "confiance": "verifie",
       "source": "Wiktionary (es), entrée « timbero », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/timbero"
-    },
-    {
-      "id": "casino-timba",
-      "terme": "timba",
-      "article": "la",
-      "genre": "f",
-      "categorie": "nom",
-      "traductions": [
-        "jeu d’argent",
-        "partie (souvent clandestine)"
-      ],
-      "definition_es": "En Argentina, el conjunto de los juegos de azar con apuestas; también, una partida de juego, a menudo ilegal.",
-      "exemples": [
-        {
-          "es": "La policía desarticuló una timba clandestina en el sótano de un bar.",
-          "fr": "La police a démantelé une partie clandestine dans le sous-sol d’un bar.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "AR",
-        "ES"
-      ],
-      "registre": "familier",
-      "tags": [
-        "joueur",
-        "illégal"
-      ],
-      "attention": null,
-      "voir": [
-        "casino-timbero"
-      ],
-      "confiance": "a_verifier",
-      "source": "Wiktionary (es), entrée « timba », consulté le 17/12/2026 : https://es.wiktionary.org/wiki/timba (sens marqué lunfardo, argentin ; l’usage espagnol n’y est pas attesté)"
     },
     {
       "id": "casino-dados",
@@ -996,108 +829,10 @@
       ],
       "attention": "Une partie des restrictions du décret de 2020 sur les bonus a été annulée par le Tribunal suprême en 2024 : vérifier l’état du droit avant de citer une règle précise.",
       "voir": [
-        "regulacion-promocion",
-        "casino-requisito-de-apuesta"
+        "regulacion-promocion"
       ],
       "confiance": "verifie",
       "source": "Real Decreto 958/2020 de comunicaciones comerciales de las actividades de juego (BOE), art. 3 b (« bonos, bonificaciones… »), consulté le 17/12/2026 : https://www.boe.es/buscar/act.php?id=BOE-A-2020-13495"
-    },
-    {
-      "id": "casino-requisito-de-apuesta",
-      "terme": "requisito de apuesta",
-      "article": "el",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "exigence de mise (rollover)"
-      ],
-      "definition_es": "Número de veces que hay que apostar el importe de un bono antes de poder retirar las ganancias.",
-      "exemples": [
-        {
-          "es": "El bono tiene un requisito de apuesta de 30 veces, lo que casi impide cobrarlo.",
-          "fr": "Le bonus est assorti d’une exigence de mise de 30 fois, ce qui empêche presque de l’encaisser.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "bonus"
-      ],
-      "attention": "L’anglicisme « rollover » est très courant dans les conditions des opérateurs.",
-      "voir": [
-        "casino-bono-de-bienvenida"
-      ],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
-      "id": "casino-giros-gratis",
-      "terme": "giros gratis",
-      "article": "los",
-      "genre": "m",
-      "categorie": "nom",
-      "traductions": [
-        "tours gratuits (free spins)"
-      ],
-      "definition_es": "Tiradas en una máquina de casino en línea que el operador regala como promoción.",
-      "exemples": [
-        {
-          "es": "Las campañas de giros gratis se dirigían sobre todo a usuarios inactivos.",
-          "fr": "Les campagnes de tours gratuits visaient surtout les utilisateurs inactifs.",
-          "style": "presse"
-        }
-      ],
-      "variantes": [
-        "ES",
-        "LATAM"
-      ],
-      "registre": "technique",
-      "tags": [
-        "bonus",
-        "machine"
-      ],
-      "attention": null,
-      "voir": [
-        "casino-bono-de-bienvenida"
-      ],
-      "confiance": "a_verifier",
-      "source": null
-    },
-    {
-      "id": "casino-maquina-recreativa",
-      "terme": "máquina recreativa con premio",
-      "article": "la",
-      "genre": "f",
-      "categorie": "nom",
-      "traductions": [
-        "machine de jeu à gains (bars)"
-      ],
-      "definition_es": "En España, máquina de juego con premio en dinero instalada en bares y salones, regulada por cada comunidad autónoma.",
-      "exemples": [
-        {
-          "es": "Las máquinas recreativas con premio solo podrán instalarse en los establecimientos autorizados.",
-          "fr": "Les machines de jeu à gains ne pourront être installées que dans les établissements autorisés.",
-          "style": "reglementaire"
-        }
-      ],
-      "variantes": [
-        "ES"
-      ],
-      "registre": "juridique",
-      "tags": [
-        "machine",
-        "droit"
-      ],
-      "attention": "Dans les textes régionaux espagnols, on parle aussi de « máquinas de tipo B ».",
-      "voir": [
-        "casino-tragaperras"
-      ],
-      "confiance": "a_verifier",
-      "source": null
     }
   ]
 }
